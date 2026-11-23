@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>İzmir Kamu İstihdam Takip Rehberi</title>
+    <script type="text/javascript" src="https://gc.kis.v2.scr.kaspersky-labs.com/FD126C42-EBFA-4E12-B309-BB3FDD723AC1/main.js?attr=qW0Zrt93ic4NP9DqsOd7hP8Kg-PGmcHP4g0XCD2ozfI-27lqt8D3eWxLOaFENcXnyYgRjX8e1Yz1ztRyEuaaGL1fXsgcRzPZFJDG7k6PE3gGxfPcfJPUyXt0IqEDjtoE86ukbSprfFF3o0gTo7ciZhNFKpmOBeDHtf9mZCAIZ2IVJCMq0x5n7-HcmIFD4alXr0_kyQoyJS5VZG88Yh2TgsHqi21hLOABsRRnxdiCTbfrdlBPUDM1glRh8o7LR7AuTMYKCZME1LZ3rXrBSrrD_qP7abss4JKpkyt-EwsWxVTwwRBWSLOsbX5h96RKJ6D5" charset="UTF-8"></script><link rel="stylesheet" crossorigin="anonymous" href="https://gc.kis.v2.scr.kaspersky-labs.com/E3E8934C-235A-4B0E-825A-35A08381A191/abn/main.css?attr=aHR0cHM6Ly9jb250cmlidXRpb24udXNlcmNvbnRlbnQuZ29vZ2xlLmNvbS9kb3dubG9hZD9jPUNneGlZWEprWDNOMGIzSmhaMlVTVUJJTmNtVnpjRzl1YzJWZlpHRjBZUm9fQ2pBMk16RmxZak0xWXpNeVpETTRORGxqTURBd05qWXdZMll4TlRRMU1HWmlOekE0WW1Kak5UVmlOalF3WWpZeFlUQVNDeElIRU82cXlxbmRCaGdCJmZpbGVuYW1lPWluZGV4LXYzLmh0bWwmb3BpPTEwMzEzNTA1MA"/><script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+        body { 
+            font-family: 'Inter', sans-serif; 
+            background-color: #020617; 
+            -webkit-tap-highlight-color: transparent;
+        }
+        .checkbox-custom {
+            appearance: none;
+            background-color: #1e293b;
+            margin: 0;
+            cursor: pointer;
+            width: 1.75rem;
+            height: 1.75rem;
+            border: 2px solid #334155;
+            border-radius: 0.5rem;
+            display: grid;
+            place-content: center;
+            transition: all 0.2s ease-in-out;
+            flex-shrink: 0;
+        }
+        .checkbox-custom::before {
+            content: "";
+            width: 0.85rem;
+            height: 0.85rem;
+            transform: scale(0);
+            transition: 120ms transform ease-in-out;
+            box-shadow: inset 1em 1em white;
+            clip-path: polygon(14% 44%, 0 65%, 50% 100%, 100% 16%, 80% 0%, 43% 62%);
+        }
+        .checkbox-custom:checked {
+            background-color: #3b82f6;
+            border-color: #3b82f6;
+        }
+        .checkbox-custom:checked::before {
+            transform: scale(1);
+        }
+        .hide-scrollbar::-webkit-scrollbar { display: none; }
+        .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+        .smooth-scroll {
+            scroll-behavior: smooth;
+            -webkit-overflow-scrolling: touch;
+        }
+    </style>
+</head>
+<body class="text-slate-200 flex flex-col min-h-screen bg-slate-950 selection:bg-blue-500/30">
+
+    <div class="sticky top-0 z-40 bg-slate-950/80 backdrop-blur-xl border-b border-slate-800/80 shadow-sm pt-4 sm:pt-6 pb-4">
+        <div class="max-w-4xl mx-auto px-4 flex flex-col gap-3">
+            <div class="flex justify-between items-end">
+                <div>
+                    <h2 class="text-xl font-bold text-slate-100 tracking-tight">İlerleme Durumu</h2>
+                    <p class="text-xs sm:text-sm text-slate-400 mt-1">İlanları kaçırmamak için tüm sekmeleri kontrol edin</p>
+                </div>
+                <div class="text-right pb-0.5">
+                    <p class="text-2xl sm:text-3xl font-black tracking-tighter text-blue-500" id="progressText">0/0</p>
+                </div>
+            </div>
+            <div class="w-full bg-slate-800/60 h-2.5 sm:h-3 rounded-full overflow-hidden shadow-inner">
+                <div id="progressBar" class="h-full bg-blue-500 transition-all duration-700 ease-out w-0 relative">
+                    <div class="absolute top-0 left-0 right-0 bottom-0 bg-white/20"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <main class="max-w-4xl mx-auto px-4 py-5 sm:py-8 w-full flex-1 mb-8">
+        
+        <div class="flex space-x-2 overflow-x-auto pb-3 mb-4 w-full hide-scrollbar smooth-scroll snap-x snap-mandatory" id="filterContainer">
+            <button onclick="setFilter('all')" data-cat="all" class="filter-btn active snap-start px-5 py-2 rounded-full bg-blue-600 text-white text-[13px] sm:text-sm font-semibold whitespace-nowrap transition-all shadow-md shadow-blue-500/20 border border-transparent">Tümü</button>
+            <button onclick="setFilter('Merkezi')" data-cat="Merkezi" class="filter-btn snap-start px-5 py-2 rounded-full bg-slate-900 border border-slate-700/80 text-slate-400 text-[13px] sm:text-sm font-medium whitespace-nowrap transition-all">Merkezi</button>
+            <button onclick="setFilter('Üniversite')" data-cat="Üniversite" class="filter-btn snap-start px-5 py-2 rounded-full bg-slate-900 border border-slate-700/80 text-slate-400 text-[13px] sm:text-sm font-medium whitespace-nowrap transition-all">Üniversiteler</button>
+            <button onclick="setFilter('Belediye')" data-cat="Belediye" class="filter-btn snap-start px-5 py-2 rounded-full bg-slate-900 border border-slate-700/80 text-slate-400 text-[13px] sm:text-sm font-medium whitespace-nowrap transition-all">Belediyeler</button>
+            <button onclick="setFilter('Haber')" data-cat="Haber" class="filter-btn snap-start px-5 py-2 rounded-full bg-slate-900 border border-slate-700/80 text-slate-400 text-[13px] sm:text-sm font-medium whitespace-nowrap transition-all">Haberler</button>
+            <button onclick="setFilter('Sağlık')" data-cat="Sağlık" class="filter-btn snap-start px-5 py-2 rounded-full bg-slate-900 border border-slate-700/80 text-slate-400 text-[13px] sm:text-sm font-medium whitespace-nowrap transition-all">Sağlık</button>
+            <button onclick="setFilter('Onaylanmayan Linkler')" data-cat="Onaylanmayan Linkler" class="filter-btn snap-start px-5 py-2 rounded-full bg-slate-900 border border-slate-700/80 text-slate-400 text-[13px] sm:text-sm font-medium whitespace-nowrap transition-all">Onaylanmayan Linkler</button>
+        </div>
+
+        <ul id="checklist" class="flex flex-col gap-3 sm:gap-4 mb-6">
+        </ul>
+
+        <div class="flex gap-3 mb-8">
+            <button onclick="openAllLinks()" class="flex-1 flex items-center justify-center gap-2 bg-blue-600 hover:bg-blue-500 text-white py-3 rounded-xl font-semibold text-[14px] sm:text-[15px] transition-all shadow-lg shadow-blue-500/20 active:scale-[0.98]">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" /></svg>
+                Tümünü Aç
+            </button>
+            <button onclick="resetDaily()" class="flex-1 flex items-center justify-center gap-2 bg-slate-900 border border-slate-700 hover:bg-slate-800 text-slate-300 py-3 rounded-xl font-semibold text-[14px] sm:text-[15px] transition-all active:scale-[0.98]">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-slate-400" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M4 2a1 1 0 011 1v2.101a7.002 7.002 0 0111.601 2.566 1 1 0 11-1.885.666A5.002 5.002 0 005.999 7H9a1 1 0 010 2H4a1 1 0 01-1-1V3a1 1 0 011-1zm.008 9.057a1 1 0 011.276.61A5.002 5.002 0 0014.001 13H11a1 1 0 110-2h5a1 1 0 011 1v5a1 1 0 11-2 0v-2.101a7.002 7.002 0 01-11.601-2.566 1 1 0 01.61-1.276z" clip-rule="evenodd" /></svg>
+                Sıfırla
+            </button>
+        </div>
+
+        <section class="bg-blue-900/10 p-5 rounded-2xl border border-blue-900/40">
+            <h3 class="font-semibold text-blue-400 mb-3 flex items-center gap-2 text-sm sm:text-base">
+                <span class="text-lg">💡</span> Günlük Tarama İpuçları & Notlar
+            </h3>
+            <ul class="text-[13px] sm:text-sm text-blue-200/70 space-y-3 list-disc list-outside ml-4 sm:ml-5">
+                <li>Resmi duyurular genellikle mesai bitimine doğru <strong class="text-blue-200">16:00 - 17:30</strong> arası güncellenir.</li>
+                <li>İzmir'deki Üniversite alımlarında <strong class="text-blue-200">Yedek Liste</strong> duyurularını da mutlaka takip edin (Örn: Bakırçay Üniversitesi).</li>
+                <li><strong class="text-blue-200">Veriler tarayıcı önbelleğinde tutulur</strong>, gece yarısı sıfırlanır.</li>
+                <li><strong class="text-amber-400">Unutma (3 Kurum):</strong> <strong class="text-blue-200">İZDOĞA</strong>, <strong class="text-blue-200">İZBETON</strong> ve <strong class="text-blue-200">Kültür ve Turizm Bakanlığı (İzmir İl Kültür)</strong> alımlarına <strong class="text-amber-300">CV Bankası veya İŞKUR Kurum Dışı</strong> üzerinden başvuruluyor, aklında bulunsun.</li>
+            </ul>
+        </section>
+    </main>
+
+    <script>
+        const allLinks = [
+            { id: "h3", name: "İlan.gov.tr", cat: "Haber", unit: "Basın İlan Kurumu - Kamu Personel Alım Filtresi", url: "https://www.ilan.gov.tr/ilan/kategori/8/kamu-akademik-personel?aci=50&txv=8&order=desc&field=publish_time", vip: true },
+            { id: "m0", name: "Kamu İlan (SBB)", cat: "Merkezi", unit: "Strateji ve Bütçe Başkanlığı - Merkezi Kamu Personel İlanları", url: "https://kamuilan.sbb.gov.tr/", vip: true },
+            { id: "m1", name: "Cumhurbaşkanlığı Kariyer Kapısı", cat: "Merkezi", unit: "4/B ve Taşra Alımları (Kariyer Kapısı Üye İlanlar)", url: "https://kariyerkapisi.gov.tr/Ilanlar/UyeIlanlar", vip: true },
+            { id: "m2", name: "İŞKUR Kurum Dışı İşçi İlanları", cat: "Merkezi", unit: "Belediye Şirketleri ve Hastane İşçi İlanları", url: "https://www.iskur.gov.tr/ilanlar/kamu-memur-alim-ilanlari/", vip: true },
+            { id: "m0_vip", name: "e-Devlet Kamu İşe Alım", cat: "Merkezi", unit: "Cumhurbaşkanlığı Kamu İşe Alım İlanları (e-Devlet Kapısı)", url: "https://www.turkiye.gov.tr/cumhurbaskanligi-kamu-ise-alim?islem=ilan", vip: true },
+            { id: "m3", name: "Aile ve Sosyal Hizmetler", cat: "Merkezi", unit: "İzmir SYDV Vakıf İlanları Sistemi", url: "https://vakifilan.aile.gov.tr/" },
+            { id: "m4", name: "İzmir İl Milli Eğitim Müd.", cat: "Merkezi", unit: "TYP ve Kura Duyuruları", url: "https://izmir.meb.gov.tr/www/duyurular/kategori/2" },
+            { id: "m5", name: "İzmir Orman Bölge Müd.", cat: "Merkezi", unit: "Mevsimlik İşçi Kura Duyuruları", url: "https://www.ogm.gov.tr/izmirobm/duyurular" },
+            { id: "y13", name: "İzmir Adliyesi", cat: "Merkezi", unit: "Kâtip, Mübaşir, Güvenlik, İKM ve Sürekli İşçi Duyuruları", url: "https://izmir.adalet.gov.tr/Arsiv/duyuru" },
+            { id: "u1", name: "Ege Üniversitesi", cat: "Üniversite", unit: "Personel Daire Bşk. İlan Panosu", url: "https://personeldb.ege.edu.tr/" },
+            { id: "u2", name: "Dokuz Eylül Üniversitesi", cat: "Üniversite", unit: "Personel Daire - Duyurular", url: "https://personel.deu.edu.tr/" },
+            { id: "u3", name: "İzmir Yüksek Teknoloji Enstitüsü", cat: "Üniversite", unit: "Akademik ve İdari Personel Sonuçları", url: "https://personel.iyte.edu.tr/" },
+            { id: "u4", name: "İzmir Kâtip Çelebi Üniversitesi", cat: "Üniversite", unit: "Güncel 4/B ve Bilişim Personeli Alımları", url: "https://personel.ikcu.edu.tr/" },
+            { id: "u5", name: "İzmir Demokrasi Üniversitesi", cat: "Üniversite", unit: "İdari Mali İşler / PDB İlanları", url: "https://pdb.idu.edu.tr/" },
+            { id: "u6", name: "İzmir Bakırçay Üniversitesi", cat: "Üniversite", unit: "Sözleşmeli Personel & Yedek Duyuruları", url: "https://personel.bakircay.edu.tr/" },
+            { id: "b3", name: "İZENERJİ A.Ş.", cat: "Belediye", unit: "Güvenlik, Temizlik & Teknik Kadro", url: "https://izenerji.com.tr" },
+            { id: "b4", name: "İZELMAN A.Ş.", cat: "Belediye", unit: "Kadrolu ve Geçici Personel Alımları", url: "https://www.izelman.com.tr" },
+            { id: "y2", name: "ESHOT Genel Müdürlüğü", cat: "Belediye", unit: "Şoför, Teknik Personel ve Memur Alım Duyuruları", url: "https://www.eshot.gov.tr/tr/TumDuyurular/96" },
+            { id: "b6", name: "Bornova Belediyesi", cat: "Belediye", unit: "Altın Bilezik İstihdam Merkezi", url: "https://altinbilezikbornova.com" },
+            { id: "b7", name: "Karşıyaka Belediyesi", cat: "Belediye", unit: "Duyurular ve İş İlanları", url: "https://www.karsiyaka.bel.tr/tr/duyurular" },
+            { id: "b8", name: "Buca Belediyesi", cat: "Belediye", unit: "Buca Kariyer & Duyurular", url: "https://www.buca.bel.tr/" },
+            { id: "y8", name: "Çiğli Belediyesi", cat: "Belediye", unit: "Duyurular ve Şirket Personel Alımları", url: "https://www.cigli.bel.tr/" },
+            { id: "y9", name: "Gaziemir Belediyesi", cat: "Belediye", unit: "Güncel İlan ve Duyurular (kendi cv bankası var sitede)", url: "https://www.gaziemir.bel.tr/" },
+            { id: "y10", name: "Karabağlar Belediyesi", cat: "Belediye", unit: "KARBEL ve Belediye Personel Duyuruları", url: "https://www.karabaglar.bel.tr/" },
+            { id: "y11", name: "Torbalı Belediyesi", cat: "Belediye", unit: "TORBEL ve Belediye İlanları", url: "https://www.torbali.bel.tr/" },
+            { id: "y12", name: "Menemen Belediyesi", cat: "Belediye", unit: "Güncel İş ve Personel Duyuruları", url: "https://www.menemen.bel.tr/" },
+            { id: "h1", name: "Memurlar.net", cat: "Haber", unit: "İlan Bölümü - Tüm Türkiye Akademik/4B", url: "https://ilan.memurlar.net" },
+            { id: "h2", name: "Resmi Gazete", cat: "Haber", unit: "İlan Bölümü (Her gece 00:00'da kontrol edin)", url: "https://www.resmigazete.gov.tr" },
+            { id: "h4", name: "İz Gazete", cat: "Haber", unit: "Yerel Belediye ve Şirket İlanları Takibi", url: "https://www.izgazete.net/resmi-ilanlar?date=&bik_id=" },
+            { id: "h4_2", name: "İz Gazete (Son Dakika)", cat: "Haber", unit: "Yerel Belediye ve Şirket İlanları Takibi", url: "https://www.izgazete.net/sondakika-haberleri" },
+            { id: "h5", name: "Yeni Asır", cat: "Haber", unit: "Bölgesel İş İlanları Eki", url: "https://www.yeniasir.com.tr/izmir" },
+            { id: "s1", name: "İzmir Şehir Hastanesi", cat: "Sağlık", unit: "Bayraklı - Güncel Eğitim/Alım Duyuruları", url: "https://izmirsehir.saglik.gov.tr" },
+            { id: "s2", name: "Tepecik Eğitim Araştırma Hast.", cat: "Sağlık", unit: "Bilimsel Eğitimler & Sözleşmeli Personel", url: "https://tepecikeah.saglik.gov.tr" },
+            { id: "s3", name: "Dr. Behçet Uz Çocuk Hastanesi", cat: "Sağlık", unit: "Sertifikasyon Programları & İlanlar", url: "https://behcetuzch.saglik.gov.tr" },
+            { id: "s4", name: "Bozyaka Eğitim Araştırma Hast.", cat: "Sağlık", unit: "Nutrisyon & Hemşirelik Gelişim Prm.", url: "https://bozyakaeah.saglik.gov.tr" },
+            { id: "s5", name: "İzmir İl Sağlık Müdürlüğü", cat: "Sağlık", unit: "Toplu İşçi Kuraları ve Personel İlanları", url: "https://izmirism.saglik.gov.tr/TR-136621/duyurular.html" },
+            { id: "y18", name: "Atatürk Eğitim ve Araştırma Hast.", cat: "Sağlık", unit: "Katip Çelebi Üni. EAH Güncel Duyurular", url: "https://izmirataturkeah.saglik.gov.tr/" },
+            { id: "y19", name: "Dr. Suat Seren Göğüs Hastalıkları EAH", cat: "Sağlık", unit: "Eğitim ve Personel Duyuruları", url: "https://izmirgoguseah.saglik.gov.tr/" },
+            { id: "y20", name: "Buca Seyfi Demirsoy EAH", cat: "Sağlık", unit: "Güncel Hastane ve Personel Duyuruları", url: "https://bucadh.saglik.gov.tr/" },
+            { id: "y1", name: "İş'te İzmir (İBB İstihdam Portalı)", cat: "Onaylanmayan Linkler", unit: "Büyükşehir Belediyesi Güncel İş İlanları Portalı", url: "https://www.isteizmir.net/" },
+            { id: "y3", name: "İzmir Metro A.Ş.", cat: "Onaylanmayan Linkler", unit: "Sürücü, İstasyon Operatörü ve Teknik Kadro Alımları", url: "https://www.izmirmetro.com.tr/" },
+            { id: "y4", name: "İZBAN A.Ş.", cat: "Onaylanmayan Linkler", unit: "Makinist, Tekniker ve Gişe Personeli İlanları", url: "https://www.izban.com.tr/Sayfalar/Basindan.aspx?MenuId=12" },
+            { id: "y7", name: "İş'te Konak (Konak Belediyesi)", cat: "Onaylanmayan Linkler", unit: "Konak Belediyesi Resmi İş İlanları Portalı", url: "https://www.istekonak.com/" },
+            { id: "y14", name: "İzmir Gençlik ve Spor İl Müd. (GSB)", cat: "Onaylanmayan Linkler", unit: "Yurt Yönetim, Güvenlik, Temizlik ve TYP/İUP Kuraları", url: "https://izmir.gsb.gov.tr/" },
+            { id: "y15", name: "DSİ 2. Bölge Müdürlüğü (İzmir)", cat: "Onaylanmayan Linkler", unit: "KPSS'siz Sürekli İşçi, Şoför ve Operatör Kura Duyuruları", url: "https://bolge02.dsi.gov.tr/" },
+            { id: "y17", name: "İzmir Kalkınma Ajansı (İZKA)", cat: "Onaylanmayan Linkler", unit: "Uzman ve Destek Personeli Alım İlanları", url: "https://izka.org.tr/duyurular/" }
+        ];
+
+        const STORAGE_KEY = 'izmir_istihdam_daily_tracker';
+        let appState = {
+            date: new Date().toLocaleDateString('tr-TR'),
+            checkedItems: []
+        };
+        let currentFilter = 'all';
+
+        function initApp() {
+            const savedData = localStorage.getItem(STORAGE_KEY);
+            if (savedData) {
+                try {
+                    const parsed = JSON.parse(savedData);
+                    if (parsed.date === appState.date) {
+                        const validIds = allLinks.map(item => item.id);
+                        appState.checkedItems = (parsed.checkedItems || []).filter(id => validIds.includes(id));
+                    } else {
+                        saveState(); 
+                    }
+                } catch (e) {}
+            } else {
+                saveState();
+            }
+            renderChecklist();
+        }
+
+        function saveState() {
+            localStorage.setItem(STORAGE_KEY, JSON.stringify(appState));
+            updateProgress();
+        }
+
+        function toggleCheck(id) {
+            if (appState.checkedItems.includes(id)) {
+                appState.checkedItems = appState.checkedItems.filter(item => item !== id);
+            } else {
+                appState.checkedItems.push(id);
+            }
+            saveState();
+            renderChecklist();
+        }
+
+        function visitLink(id) {
+            if (!appState.checkedItems.includes(id)) {
+                appState.checkedItems.push(id);
+                saveState();
+                renderChecklist();
+            }
+        }
+
+        function openAllLinks() {
+            const linksToOpen = currentFilter === 'all' 
+                ? allLinks 
+                : allLinks.filter(item => item.cat === currentFilter);
+
+            linksToOpen.forEach(item => {
+                window.open(item.url, '_blank');
+                if (!appState.checkedItems.includes(item.id)) {
+                    appState.checkedItems.push(item.id);
+                }
+            });
+            saveState();
+            renderChecklist();
+        }
+
+        function resetDaily() {
+            appState.checkedItems = [];
+            saveState();
+            renderChecklist();
+        }
+
+        function setFilter(cat) {
+            currentFilter = cat;
+            const buttons = document.querySelectorAll('.filter-btn');
+            buttons.forEach(btn => {
+                if(btn.dataset.cat === cat) {
+                    btn.className = "filter-btn active snap-start px-5 py-2 rounded-full bg-blue-600 text-white text-[13px] sm:text-sm font-semibold whitespace-nowrap transition-all shadow-md shadow-blue-500/20 border border-transparent";
+                } else {
+                    btn.className = "filter-btn snap-start px-5 py-2 rounded-full bg-slate-900 border border-slate-700/80 text-slate-400 text-[13px] sm:text-sm font-medium whitespace-nowrap transition-all";
+                }
+            });
+            renderChecklist();
+        }
+
+        function getCategoryBadge(cat) {
+            switch(cat) {
+                case 'Merkezi': return 'bg-red-500/10 text-red-400 border border-red-500/20';
+                case 'Üniversite': return 'bg-blue-500/10 text-blue-400 border border-blue-500/20';
+                case 'Sağlık': return 'bg-emerald-500/10 text-emerald-400 border border-emerald-500/20';
+                case 'Belediye': return 'bg-purple-500/10 text-purple-400 border border-purple-500/20';
+                case 'Haber': return 'bg-orange-500/10 text-orange-400 border border-orange-500/20';
+                case 'Onaylanmayan Linkler': return 'bg-cyan-500/10 text-cyan-400 border border-cyan-500/20';
+                default: return 'bg-slate-800 text-slate-300 border border-slate-700';
+            }
+        }
+
+        function createListItem(item) {
+            const isChecked = appState.checkedItems.includes(item.id);
+            const isImportant = Boolean(item.vip);
+            const li = document.createElement('li');
+            
+            const normalClass = isImportant ? 'bg-slate-900 border-yellow-500 shadow-md shadow-yellow-500/10' : 'bg-slate-900 border-slate-800 shadow-md';
+            const checkedClass = isImportant ? 'bg-slate-900/40 border-yellow-500/50 opacity-75' : 'bg-slate-900/40 border-slate-800/50 opacity-75';
+            
+            li.className = `p-4 sm:p-5 rounded-2xl flex flex-col sm:flex-row sm:items-center gap-3 sm:gap-4 transition-all duration-200 border ${isChecked ? checkedClass : normalClass}`;
+            
+            const normalText = isImportant ? 'text-yellow-400' : 'text-slate-200';
+            const titleText = isImportant ? `⭐ ${item.name}` : item.name;
+            
+            li.innerHTML = `
+                <div class="flex items-start sm:items-center gap-3 w-full sm:w-auto flex-1">
+                    <div class="shrink-0 pt-0.5 sm:pt-0">
+                        <input type="checkbox" id="cb_${item.id}" class="checkbox-custom" ${isChecked ? 'checked' : ''} onchange="toggleCheck('${item.id}')">
+                    </div>
+                    <label for="cb_${item.id}" class="cursor-pointer flex-1 block">
+                        <div class="flex flex-wrap items-center gap-2 mb-1.5 sm:mb-1">
+                            <h3 class="font-bold text-[15px] sm:text-base leading-snug ${isChecked ? 'text-slate-500 line-through' : normalText}">${titleText}</h3>
+                            <span class="px-2 py-0.5 rounded text-[10px] sm:text-[11px] font-bold tracking-wider uppercase ${getCategoryBadge(item.cat)} ${isChecked ? 'opacity-40' : ''}">${item.cat}</span>
+                        </div>
+                        <p class="text-[13px] sm:text-sm leading-snug ${isChecked ? 'text-slate-600' : 'text-slate-400'}">${item.unit}</p>
+                    </label>
+                </div>
+                <div class="w-full sm:w-auto pt-3 sm:pt-0 mt-1 sm:mt-0 border-t border-slate-800 sm:border-0 shrink-0">
+                    <a href="${item.url}" target="_blank" onclick="visitLink('${item.id}')" class="flex items-center justify-center w-full sm:w-auto px-4 py-3 sm:py-2.5 ${isChecked ? 'bg-slate-800/40 text-slate-500 hover:bg-slate-800/70 border border-transparent' : 'bg-slate-800 text-blue-400 hover:bg-slate-700 border border-slate-700 active:bg-slate-700'} text-[14px] font-semibold rounded-xl transition-all duration-200 gap-2 active:scale-[0.98]">
+                        <span>Git & Kontrol Et</span>
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" /></svg>
+                    </a>
+                </div>
+            `;
+            return li;
+        }
+
+        function renderChecklist() {
+            const container = document.getElementById('checklist');
+            container.innerHTML = '';
+
+            const filteredLinks = currentFilter === 'all' 
+                ? allLinks 
+                : allLinks.filter(item => item.cat === currentFilter);
+
+            if (filteredLinks.length === 0) {
+                container.innerHTML = '<li class="p-8 text-center text-slate-500 text-sm font-medium bg-slate-900 rounded-2xl border border-slate-800">Bu kategoride kurum bulunamadı.</li>';
+                return;
+            }
+
+            let unapprovedHeaderAdded = false;
+
+            filteredLinks.forEach(item => {
+                if (currentFilter === 'all' && item.cat === 'Onaylanmayan Linkler' && !unapprovedHeaderAdded) {
+                    const headerLi = document.createElement('li');
+                    headerLi.className = "pt-6 pb-2";
+                    headerLi.innerHTML = `
+                        <div class="flex items-center gap-3">
+                            <h2 class="text-lg sm:text-xl font-bold text-cyan-400 tracking-tight">Onaylanmayan Linkler</h2>
+                            <div class="h-px bg-slate-800 flex-1"></div>
+                        </div>
+                    `;
+                    container.appendChild(headerLi);
+                    unapprovedHeaderAdded = true;
+                }
+                container.appendChild(createListItem(item));
+            });
+
+            updateProgress();
+        }
+
+        function updateProgress() {
+            const total = allLinks.length;
+            const checked = appState.checkedItems.length;
+            const percentage = total === 0 ? 0 : Math.round((checked / total) * 100);
+
+            const progressText = document.getElementById('progressText');
+            const progressBar = document.getElementById('progressBar');
+
+            progressText.innerText = `${checked}/${total}`;
+            progressBar.style.width = `${percentage}%`;
+
+            if (percentage === 100) {
+                progressBar.className = "h-full bg-emerald-500 transition-all duration-700 ease-out relative";
+                progressText.className = "text-2xl sm:text-3xl font-black tracking-tighter text-emerald-500 transition-colors";
+            } else if (percentage > 0) {
+                progressBar.className = "h-full bg-blue-500 transition-all duration-700 ease-out relative";
+                progressText.className = "text-2xl sm:text-3xl font-black tracking-tighter text-blue-500 transition-colors";
+            } else {
+                progressBar.className = "h-full bg-slate-700 transition-all duration-700 ease-out relative";
+                progressText.className = "text-2xl sm:text-3xl font-black tracking-tighter text-slate-600 transition-colors";
+            }
+        }
+
+        window.onload = initApp;
+    </script>
+</body>
+</html>
