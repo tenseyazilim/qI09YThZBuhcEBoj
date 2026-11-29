@@ -62,16 +62,16 @@
 <body class="text-slate-200 flex flex-col min-h-screen bg-slate-950 selection:bg-blue-500/30">
 <header class="sticky top-0 z-40 bg-slate-950/85 backdrop-blur-xl border-b border-slate-800/80 shadow-sm pt-4 sm:pt-5 pb-3.5">
         <div class="max-w-4xl mx-auto px-4 flex flex-col gap-2.5">
-            <div class="flex justify-between items-end gap-3">
-                <div class="min-w-0">
+            <div class="flex justify-between items-start sm:items-end gap-3">
+                <div class="min-w-0 flex-1">
                     <div class="flex flex-wrap items-center gap-2">
-                        <h1 id="headerTitle" class="text-lg sm:text-xl font-bold text-slate-100 tracking-tight">Acil &amp; Güncel İlanlar</h1>
+                        <h1 id="headerTitle" class="text-lg sm:text-xl font-bold text-slate-100 tracking-tight">İlerleme Durumu</h1>
                         <span id="headerUpdateBadge" class="hidden px-2 py-0.5 rounded-full text-[10px] sm:text-[11px] font-medium bg-slate-800 text-slate-300 border border-slate-700"></span>
                     </div>
-                    <p id="headerSubtitle" class="text-xs sm:text-sm text-slate-400 mt-0.5 truncate">Başvurusu süren ve yaklaşan acil İzmir ilanları</p>
+                    <p id="headerSubtitle" class="text-xs sm:text-sm text-slate-400 mt-1 leading-snug">İlanları kaçırmamak için tüm sekmeleri kontrol edin</p>
                 </div>
-                <div class="text-right shrink-0 pb-0.5">
-                    <p class="text-xl sm:text-3xl font-black tracking-tighter text-amber-400 transition-colors" id="headerStatText">0</p>
+                <div class="text-right shrink-0 pt-0.5 sm:pb-0.5">
+                    <p class="text-xl sm:text-3xl font-black tracking-tighter text-blue-500 transition-colors whitespace-nowrap" id="headerStatText">0/0</p>
                 </div>
             </div>
             <div id="headerProgressWrap" class="hidden w-full bg-slate-800/60 h-2.5 sm:h-3 rounded-full overflow-hidden shadow-inner">
