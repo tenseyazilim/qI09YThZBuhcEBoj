@@ -74,6 +74,37 @@
     </div>
 
     <main class="max-w-4xl mx-auto px-4 py-5 sm:py-8 w-full flex-1 mb-8">
+
+        <!-- 🔥 ACİL & GÜNCEL AÇIK İLANLAR ŞERİDİ -->
+        <section id="urgentBanner" class="mb-6 bg-gradient-to-br from-amber-500/10 via-slate-900 to-slate-900 border border-amber-500/35 rounded-2xl p-4 sm:p-5 shadow-lg shadow-amber-500/5">
+            <div class="flex items-center gap-2.5">
+                <span class="relative flex h-3 w-3 shrink-0">
+                    <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-amber-400 opacity-75"></span>
+                    <span class="relative inline-flex rounded-full h-3 w-3 bg-amber-500"></span>
+                </span>
+                <div>
+                    <div class="flex flex-wrap items-center gap-2">
+                        <h2 class="text-sm sm:text-base font-bold text-amber-300 tracking-tight">Acil &amp; Güncel Açık İlanlar</h2>
+                        <span id="urgentCountBadge" class="px-2 py-0.5 rounded-full text-[11px] font-bold bg-amber-500/20 text-amber-300 border border-amber-500/30">0 İlan</span>
+                        <span id="urgentUpdateBadge" class="hidden px-2 py-0.5 rounded-full text-[11px] font-medium bg-slate-800 text-slate-300 border border-slate-700"></span>
+                    </div>
+                    <p class="text-[11px] sm:text-xs text-slate-400 mt-0.5">Yapay zeka taramasıyla bulunan, başvurusu süren / yaklaşan acil İzmir ilanları</p>
+                </div>
+            </div>
+
+            <div class="mt-4 space-y-3">
+                <!-- İlan Kartları (Alt Alta) -->
+                <div id="urgentCardsContainer" class="flex flex-col gap-2.5"></div>
+
+                <!-- Yaklaşan Beklenti Alt Bandı -->
+                <div id="urgentUpcomingBox" class="hidden flex-col sm:flex-row sm:items-center justify-between gap-2 bg-slate-950/70 border border-slate-800 rounded-xl px-3.5 py-2.5 text-[11px] sm:text-xs text-slate-400">
+                    <div>
+                        <span class="text-amber-400 font-semibold">📅 Yaklaşan Beklenti:</span> <span id="urgentUpcomingText" class="text-slate-200"></span>
+                    </div>
+                    <a id="urgentUpcomingLink" href="#" target="_blank" rel="noopener noreferrer" class="shrink-0 text-amber-400 hover:text-amber-300 font-semibold underline"></a>
+                </div>
+            </div>
+        </section>
         
         <div class="flex space-x-2 overflow-x-auto pb-3 mb-4 w-full hide-scrollbar smooth-scroll snap-x snap-mandatory" id="filterContainer">
             <button onclick="setFilter('all')" data-cat="all" class="filter-btn active snap-start px-5 py-2 rounded-full bg-blue-600 text-white text-[13px] sm:text-sm font-semibold whitespace-nowrap transition-all shadow-md shadow-blue-500/20 border border-transparent">Tümü</button>
@@ -83,6 +114,7 @@
             <button onclick="setFilter('Haber')" data-cat="Haber" class="filter-btn snap-start px-5 py-2 rounded-full bg-slate-900 border border-slate-700/80 text-slate-400 text-[13px] sm:text-sm font-medium whitespace-nowrap transition-all">Haberler</button>
             <button onclick="setFilter('Sağlık')" data-cat="Sağlık" class="filter-btn snap-start px-5 py-2 rounded-full bg-slate-900 border border-slate-700/80 text-slate-400 text-[13px] sm:text-sm font-medium whitespace-nowrap transition-all">Sağlık</button>
             <button onclick="setFilter('Onaylanmayan Linkler')" data-cat="Onaylanmayan Linkler" class="filter-btn snap-start px-5 py-2 rounded-full bg-slate-900 border border-slate-700/80 text-slate-400 text-[13px] sm:text-sm font-medium whitespace-nowrap transition-all">Onaylanmayan Linkler</button>
+            <button onclick="setFilter('Yeni Linkler (Kontrol Edilecekler)')" data-cat="Yeni Linkler (Kontrol Edilecekler)" class="filter-btn snap-start px-5 py-2 rounded-full bg-slate-900 border border-slate-700/80 text-slate-400 text-[13px] sm:text-sm font-medium whitespace-nowrap transition-all">Yeni Linkler (Kontrol Edilecekler)</button>
         </div>
 
         <ul id="checklist" class="flex flex-col gap-3 sm:gap-4 mb-6">
@@ -120,6 +152,7 @@
             { id: "m2", name: "İŞKUR Kurum Dışı İşçi İlanları", cat: "Merkezi", unit: "Belediye Şirketleri ve Hastane İşçi İlanları", url: "https://www.iskur.gov.tr/ilanlar/kamu-memur-alim-ilanlari/", vip: true },
             { id: "m2_izmir", name: "İŞKUR Kurum Dışı Kamu İşçi İlanları (İzmir)", cat: "Merkezi", unit: "İzmir Filtreli Güncel Kurum Dışı Kamu İşçi Alım İlanları", url: "https://www.iskur.gov.tr/ilanlar/kurumdisi-kamu-isci-alim-ilanlari/?il=izmir&idId=izmir", vip: true },
             { id: "m0_vip", name: "e-Devlet Kamu İşe Alım", cat: "Merkezi", unit: "Cumhurbaşkanlığı Kamu İşe Alım İlanları (e-Devlet Kapısı)", url: "https://www.turkiye.gov.tr/cumhurbaskanligi-kamu-ise-alim?islem=ilan", vip: true },
+            { id: "n116", name: "SeriQ — İzmir Kamu Takvimi", cat: "Haber", unit: "İzmir'de şu an açık ilanlar ve başvurusu yakında açılacak kamu kadroları geri sayım takvimi", url: "https://www.seriq.com.tr/kamu-ilanlari/alim/izmir/", vip: true },
             { id: "m3", name: "Aile ve Sosyal Hizmetler", cat: "Merkezi", unit: "İzmir SYDV Vakıf İlanları Sistemi", url: "https://vakifilan.aile.gov.tr/" },
             { id: "m4", name: "İzmir İl Milli Eğitim Müd.", cat: "Merkezi", unit: "TYP ve Kura Duyuruları", url: "https://izmir.meb.gov.tr/www/duyurular/kategori/2" },
             { id: "m5", name: "İzmir Orman Bölge Müd.", cat: "Merkezi", unit: "Mevsimlik İşçi Kura Duyuruları", url: "https://www.ogm.gov.tr/izmirobm/duyurular" },
@@ -160,7 +193,194 @@
             { id: "y7", name: "İş'te Konak (Konak Belediyesi)", cat: "Onaylanmayan Linkler", unit: "Konak Belediyesi Resmi İş İlanları Portalı", url: "https://www.istekonak.com/" },
             { id: "y14", name: "İzmir Gençlik ve Spor İl Müd. (GSB)", cat: "Onaylanmayan Linkler", unit: "Yurt Yönetim, Güvenlik, Temizlik ve TYP/İUP Kuraları", url: "https://izmir.gsb.gov.tr/" },
             { id: "y15", name: "DSİ 2. Bölge Müdürlüğü (İzmir)", cat: "Onaylanmayan Linkler", unit: "KPSS'siz Sürekli İşçi, Şoför ve Operatör Kura Duyuruları", url: "https://bolge02.dsi.gov.tr/" },
-            { id: "y17", name: "İzmir Kalkınma Ajansı (İZKA)", cat: "Onaylanmayan Linkler", unit: "Uzman ve Destek Personeli Alım İlanları", url: "https://izka.org.tr/duyurular/" }
+            { id: "y17", name: "İzmir Kalkınma Ajansı (İZKA)", cat: "Onaylanmayan Linkler", unit: "Uzman ve Destek Personeli Alım İlanları", url: "https://izka.org.tr/duyurular/" },
+
+            // === YENİ LİNKLER (KONTROL EDİLECEKLER) - 119 Yeni Kaynak ===
+            { id: "n1", name: "İŞKUR e-Şube (İzmir Açık İşler)", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Merkezi • Günlük VIP] il=35 filtreli özel sektör ve kamu daimi/kısmi zamanlı tüm açık iş ilanları.", url: "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanAra.aspx?mid=&il=35" },
+            { id: "n2", name: "İŞKUR İUP Arama Ekranı", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Merkezi • Günlük VIP] KPSS'siz kamu kurumu İşgücü Uyum Programları (2026 cep harçlığı: 1.375 TL/gün).", url: "https://esube.iskur.gov.tr/Istihdam/IstIupArama.aspx" },
+            { id: "n3", name: "İŞKUR TYP Arama Ekranı", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Merkezi • Günlük VIP] MEB, Kaymakamlık ve kamu kurumlarının Toplum Yararına Program başvuruları.", url: "https://esube.iskur.gov.tr/Typ/TypArama.aspx" },
+            { id: "n4", name: "İŞKUR Gençlik Programı", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Merkezi • Haftalık] İzmir devlet üniversiteleri öğrencileri için kampüs içi kısmi zamanlı çalışma programı.", url: "https://esube.iskur.gov.tr/Istihdam/IstIskurGenclikProgramArama.aspx" },
+            { id: "n5", name: "İzmir Valiliği Duyurular", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Merkezi • Günlük VIP] İçişleri Bakanlığı 4/B sözleşmeli, nüfus ve taşra sınav/yerleştirme duyuruları.", url: "https://www.izmir.gov.tr/duyurular" },
+            { id: "n6", name: "TCDD Genel Müdürlüğü", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Merkezi • Haftalık] İzmir 3. Bölge ve Alsancak Limanı sürekli işçi kura ve yedek listeleri.", url: "https://www.tcdd.gov.tr/duyurular" },
+            { id: "n7", name: "TCDD Taşımacılık A.Ş.", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Merkezi • Haftalık] Makinist, tren teşkil işçisi ve daimi işçi alım/kura duyuruları.", url: "https://www.tcddtasimacilik.gov.tr/tr/ise_alim_ilanlari" },
+            { id: "n8", name: "Karayolları Gen. Müd. (KGM)", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Merkezi • Haftalık] İzmir 2. Bölge (Bornova) dahil sözleşmeli tekniker ve noter kuralı işçi alımları.", url: "https://www.kgm.gov.tr/Sayfalar/KGM/SiteTr/Root/Duyurular.aspx" },
+            { id: "n9", name: "Gençlik ve Spor Bak. (GSB)", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Merkezi • Haftalık] Erişilemeyen il sitesi yerine: Yurt yönetim, güvenlik, temizlik, antrenör ve işçi alımları.", url: "https://gsb.gov.tr/tr/duyurular/" },
+            { id: "n10", name: "Adalet Bakanlığı (PGM)", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Merkezi • Haftalık] Zabıt kâtibi, mübaşir, güvenlik ve destek personeli merkezi ilan ve sonuçları.", url: "https://pgm.adalet.gov.tr/" },
+            { id: "n11", name: "Ceza ve Tevkifevleri (CTE)", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Merkezi • Haftalık] İKM, şoför, aşçı, kaloriferci ve sağlık/teknik sözleşmeli personel ilanları.", url: "https://cte.adalet.gov.tr/Home/TumHaberler/1" },
+            { id: "n12", name: "SGK Duyurular", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Merkezi • Haftalık] Taşra denetmen yardımcısı, büro/destek, bilişim personeli ve işçi alımları.", url: "https://www.sgk.gov.tr/duyuru" },
+            { id: "n13", name: "Gelir İdaresi Bşk. (GİB)", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Merkezi • Haftalık] Taşra birimleri uzman yrd. ve 4/B sözleşmeli (hizmetli, tekniker, şoför, güvenlik) alımları.", url: "https://www.gib.gov.tr/" },
+            { id: "n14", name: "DHMİ Duyurular", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Merkezi • Haftalık] Adnan Menderes Havalimanı dahil ARFF, hava trafik, teknik ve memur kadroları.", url: "https://dhmi.gov.tr/Sayfalar/DuyurularListesi.aspx" },
+            { id: "n15", name: "AFAD Merkez Duyurular", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Merkezi • Haftalık] Sözleşmeli arama-kurtarma teknikeri/teknisyeni ve personel alım sonuçları.", url: "https://www.afad.gov.tr/duyurular" },
+            { id: "n16", name: "Vakıflar Gen. Müd. (VGM)", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Merkezi • Haftalık] Merkez ve İzmir bölge müdürlüğü 4/B güvenlik, şoför ve uzman yrd. alımları.", url: "https://www.vgm.gov.tr/duyurular" },
+            { id: "n17", name: "Ege Gümrük ve Dış Ticaret BM", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Merkezi • Haftalık] Alsancak merkezli bölge duyuruları ve bağlantı gümrük idaresi bilgilendirmeleri.", url: "https://ege.ticaret.gov.tr/duyurular" },
+            { id: "n18", name: "Tapu ve Kadastro III. (İzmir) BM", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Merkezi • Haftalık] Bölge duyuruları ve Ulusal Staj Programı bilgilendirmeleri.", url: "https://www.tkgm.gov.tr/izmir-bm/duyurular" },
+            { id: "n19", name: "İzmir İl Kültür ve Turizm Müd.", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Merkezi • Haftalık] Yerel müze/kültür duyuruları ve TYP bilgilendirmeleri.", url: "https://izmir.ktb.gov.tr/" },
+            { id: "n20", name: "İzmir İl Müftülüğü", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Merkezi • Haftalık] Geçici Kur'an Kursu öğreticisi, belletmen ve vekil din görevlisi sınavları.", url: "https://izmir.diyanet.gov.tr/" },
+            { id: "n21", name: "İzmir İl Göç İdaresi Müd.", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Merkezi • Haftalık] İUP evrak/kura duyuruları ve üniversite öğrencisi staj başvuruları.", url: "https://izmir.goc.gov.tr/duyurular" },
+            { id: "n22", name: "TSE Aday Özgeçmiş Havuzu", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Merkezi • CV Havuzu] Türk Standardları Enstitüsü açık aday özgeçmiş havuzu kaydı.", url: "https://aday.tse.org.tr/" },
+            { id: "n23", name: "PTT Duyurular", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Merkezi • Haftalık] Dönemsel personel alımı resmi duyuru sayfası.", url: "https://www.ptt.gov.tr/duyurular" },
+            { id: "n24", name: "Cumhurbaşkanlığı Yetenek Kapısı", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Merkezi • CV Havuzu] Üniversite öğrencisi ve yeni mezunlar için Ege Kariyer Fuarı, kamu/özel iş ve stajlar.", url: "https://www.yetenekkapisi.org/" },
+
+            { id: "n25", name: "İBB CV Bankası (Ana Havuz)", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[İBB & İştirak • CV Havuzu] SMS doğrulamalı tekil CV havuzu; İZDOĞA ve İzmir Metro başvuruları buraya yönlendiriliyor.", url: "https://www.izmir.bel.tr/tr/insankaynaklari/259" },
+            { id: "n26", name: "İBB Resmi Duyurular", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[İBB & İştirak • Günlük VIP] 657 memur, zabıta, itfaiye eri ve Şehir Tiyatroları sınav duyuruları.", url: "https://www.izmir.bel.tr/tr/TumDuyurular/160" },
+            { id: "n27", name: "Bizİzmir İstihdam / Askıda İş", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[İBB & İştirak • Haftalık] Destekli istihdam, mesleki eğitim, staj ve İZFAŞ'ın yönlendirdiği kariyer portalı.", url: "https://www.bizizmir.com/tr/Askidais" },
+            { id: "n28", name: "İBB Meslek Fabrikası", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[İBB & İştirak • Haftalık] Ücretsiz meslek edindirme kursları (sertifika + İş'te İzmir istihdam yönlendirmesi).", url: "https://www.ibbmeslekfabrikasi.com/" },
+            { id: "n29", name: "İZSU Genel Müdürlüğü", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[İBB & İştirak • Haftalık] Su ve kanalizasyon idaresi resmi duyuruları.", url: "https://izsu.gov.tr/duyurular" },
+            { id: "n30", name: "İBB İtfaiye Duyurular", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[İBB & İştirak • Haftalık] İtfaiye eri alımı, sınav/parkur listeleri ve eğitim duyuruları.", url: "https://itfaiye.izmir.bel.tr/tr/TumDuyurular/1/62" },
+            { id: "n31", name: "İZULAŞ A.Ş. İş Başvurusu", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[İBB & İştirak • Haftalık] Otobüs şoförü online başvuru formu + İŞKUR ilanları.", url: "https://www.izulas.com.tr/is-basvurusu.html" },
+            { id: "n32", name: "İZDOĞA A.Ş. İş Başvurusu", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[İBB & İştirak • Haftalık] Çevre ve sürdürülebilirlik projeleri; İBB CV Bankası ve İŞKUR Kurum Dışı yönlendirmesi.", url: "https://www.izdoga.com.tr/insan-kaynaklari/is-basvurusu" },
+            { id: "n33", name: "İZFAŞ İnsan Kaynakları", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[İBB & İştirak • Haftalık] Fuar İzmir / fuarcılık ve organizasyon; Bizİzmir başvuru formu yönlendirmeli.", url: "https://www.izfas.com.tr/insan-kaynaklari-insan-kaynaklari" },
+            { id: "n34", name: "İzmir Teknoloji (İZTEKNOLOJİ)", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[İBB & İştirak • Haftalık] Yazılım, akıllı şehir, İzmirim Kart bilişim kadroları ve üniversite stajı.", url: "https://www.izmirteknoloji.com.tr/insan-kaynaklari/is-basvurusu" },
+            { id: "n35", name: "İZTARIM A.Ş.", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[İBB & İştirak • Haftalık] Tarım, İZMAR marketler ve gıda tesisleri (İK E-posta: ik@iztarim.com.tr).", url: "https://www.iztarim.com.tr/" },
+            { id: "n36", name: "İZBETON A.Ş.", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[İBB & İştirak • Haftalık] Asfalt, beton, park ve altyapı (İK E-posta: insankaynaklari@izbeton.com.tr).", url: "https://www.izbeton.com.tr/" },
+            { id: "n37", name: "Grand Plaza A.Ş.", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[İBB & İştirak • Haftalık] Belediye kafe, restoran ve sosyal tesisleri (İK E-posta: cv@grandplaza.com.tr).", url: "https://www.grandplaza.com.tr/" },
+            { id: "n38", name: "İZDENİZ A.Ş. & Egeşehir A.Ş.", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[İBB & İştirak • Haftalık] Denizcilik/iskele ve şehir planlama/mühendislik (İK E-posta: ik@izdeniz.com.tr).", url: "https://www.kariyer.net/firma-profil/izdeniz-67183-141795" },
+
+            { id: "n39", name: "Buca Kariyer (İstihdam Ofisi)", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[İlçe • Haftalık] Buca direkt kariyer portalı (BUCAMAR E-posta: info@bucamar.com.tr).", url: "https://www.bucakariyer.com/" },
+            { id: "n40", name: "İş'te Çiğli", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[İlçe • Haftalık] Çiğli direkt ilan portalı (Çiğli, Menemen ve Bayraklı özel sektör ilanları).", url: "https://www.istecigli.com/" },
+            { id: "n41", name: "Gaziemir CV Bank", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[İlçe • CV Havuzu] Direkt CV kayıt ekranı; özgeçmişleri ESBAŞ ve Sarnıç sanayi firmalarıyla paylaşıyor.", url: "https://cvbank.gaziemir.bel.tr/" },
+            { id: "n42", name: "Karabağlar BİO", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[İlçe • Haftalık] Karabağlar Belediyesi İstihdam Ofisi ilan portalı (Şirket: kar-bel.com.tr).", url: "https://www.karabaglarbio.com/" },
+            { id: "n43", name: "İş'te Torbalı", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[İlçe • Haftalık] Torbalı direkt kariyer portalı; sanayi firmaları ve kariyer fuarları.", url: "https://www.istetorbali.com/" },
+            { id: "n44", name: "Balçova İstihdam Ofisi", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[İlçe • Haftalık] Balçova Belediyesi'nin kendi açık iş ilanları ve eşleştirme platformu.", url: "https://www.balcova.bel.tr/istihdam/jobs" },
+            { id: "n45", name: "Narlıdere İstihdam Ofisi", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[İlçe • Haftalık] Beyaz yaka, mavi yaka, kadın, engelli ve stajyer kategorili özel kariyer portalı.", url: "https://www.narlidereistihdam.com/" },
+            { id: "n46", name: "Bayraklı İstihdam Merkezi", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[İlçe • Haftalık] Bayraklı Belediyesi istihdam yönlendirme sayfası ve resmi duyurular.", url: "https://www.bayrakli.bel.tr/istihdam-merkezi" },
+            { id: "n47", name: "İş'te Aliağa", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[İlçe • Haftalık] Aliağa bölgesi sanayi ve hizmet sektörü odaklı belediye kariyer platformu.", url: "https://www.istealiaga.com/" },
+            { id: "n48", name: "Kemalpaşa Kariyer", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[İlçe • Haftalık] Kemalpaşa ve KOSBİ fabrikaları (üretim, CNC, depo, kalite, teknik) ilan portalı.", url: "https://www.kemalpasakariyer.com/" },
+            { id: "n49", name: "Çeşme Kariyer", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[İlçe • Haftalık] Çeşme marina, turizm, teknik, güvenlik ve ofis ilanları.", url: "https://www.cesmekariyer.com/" },
+            { id: "n50", name: "İş'te Tire", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[İlçe • Haftalık] Tire Belediyesi kariyer platformu ve ilçe iş ilanları.", url: "https://www.istetire.com/" },
+            { id: "n51", name: "MERBEL A.Ş. CV Bankası", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[İlçe • CV Havuzu] Konak Belediyesi şirketi MERBEL'in kendi online İK bilgi bankası.", url: "https://mer-bel.com.tr/cvbank.aspx" },
+            { id: "n52", name: "Foça Belediyesi Duyurular", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[İlçe • Haftalık] Belediye şirketi BAĞ-KENT kurum dışı işçi ilanlarını doğrudan burada yayınlıyor.", url: "https://www.foca.bel.tr/guncel/duyurular" },
+            { id: "n53", name: "Menderes Belediyesi Duyurular", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[İlçe • Haftalık] Güncel belediye duyuruları ve resmi personel ilanları.", url: "https://www.menderes.bel.tr/duyurular/" },
+            { id: "n54", name: "Urla Belediyesi Duyurular", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[İlçe • Haftalık] Resmi belediye duyuru panosu.", url: "https://www.urla.bel.tr/Duyurular.aspx" },
+            { id: "n55", name: "Seferihisar Belediyesi Duyurular", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[İlçe • Haftalık] Güncel duyurular, kura ve ihale ilanları.", url: "https://www.seferihisar.bel.tr/duyurular" },
+            { id: "n56", name: "Güzelbahçe Belediyesi Duyurular", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[İlçe • Haftalık] Resmi duyurular kategorisi.", url: "https://www.guzelbahce.bel.tr/category/duyurular/" },
+            { id: "n57", name: "Ödemiş Belediyesi Duyurular", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[İlçe • Haftalık] Güncel duyuru ve ilan sayfası.", url: "https://www.odemis.bel.tr/duyurular" },
+            { id: "n58", name: "Bergama Belediyesi Duyurular", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[İlçe • Haftalık] Belge arşivi ve güncel resmi duyurular.", url: "https://bergama.bel.tr/belge-arsivi/duyurular/" },
+            { id: "n59", name: "Selçuk Belediyesi Duyurular", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[İlçe • Haftalık] Resmi duyuru sayfası.", url: "https://www.selcuk.bel.tr/duyurular" },
+
+            { id: "n60", name: "Sağlık Bakanlığı YHGM", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Sağlık • Günlük VIP] İlk defa/yeniden atama kuraları ve bakanlık personel duyurularının ana merkezi.", url: "https://yhgm.saglik.gov.tr/" },
+            { id: "n61", name: "Çiğli Eğitim ve Araştırma Hast.", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Sağlık • Haftalık] Kuzey aksındaki büyük eğitim ve araştırma hastanesi (AOSB ve Karşıyaka poliklinikleri dahil).", url: "https://cigliegitimh.saglik.gov.tr/" },
+            { id: "n62", name: "Bornova Türkan Özilhan DH", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Sağlık • Haftalık] Merkez Bornova devlet hastanesi duyuru ve eğitimleri.", url: "https://bornovadh.saglik.gov.tr/" },
+            { id: "n63", name: "Alsancak Nevvar Salih İşgören DH", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Sağlık • Haftalık] Konak/Alsancak merkez devlet hastanesi duyuru ekranı.", url: "https://alsancakdh.saglik.gov.tr/" },
+            { id: "n64", name: "İBB Eşrefpaşa Hastanesi", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Sağlık • Haftalık] Büyükşehir Belediyesi bünyesindeki hastane.", url: "https://esrefpasahastanesi.izmir.bel.tr/" },
+            { id: "n65", name: "Ege Duyuru (Ege Üni. / Hastane)", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Sağlık • Günlük VIP] Sözleşmeli personel yedek çağrıları, İŞKUR Gençlik ve üniversite/hastane duyuruları.", url: "https://egeduyuru.ege.edu.tr/" },
+            { id: "n66", name: "Dokuz Eylül Üni. Hastanesi", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Sağlık • Günlük VIP] 4/B sözleşmeli sağlık/destek personeli ilan ekleri ve hastane duyuruları.", url: "https://hastane.deu.edu.tr/" },
+            { id: "n67", name: "İzmir Eğitim Diş Hastanesi", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Sağlık • Haftalık] Diş hekimliği ve hastane duyuruları.", url: "https://izmiredh.saglik.gov.tr/" },
+            { id: "n68", name: "Alsancak Ağız ve Diş Sağlığı Mrk.", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Sağlık • Haftalık] ADSM duyuru ve eğitim panosu.", url: "https://alsancakadsm.saglik.gov.tr/TR-744729/duyurular.html" },
+            { id: "n69", name: "Bornova Ağız ve Diş Sağlığı Mrk.", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Sağlık • Haftalık] ADSM duyuru panosu.", url: "https://bornovaadsm.saglik.gov.tr/TR-103895/duyurular.html" },
+            { id: "n70", name: "Karşıyaka Ağız ve Diş Sağlığı Mrk.", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Sağlık • Haftalık] ADSM haber ve duyuruları.", url: "https://karsiyakaadsm.saglik.gov.tr/" },
+            { id: "n71", name: "Torbalı Devlet Hastanesi", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Sağlık • Haftalık] Güney aksındaki ilçe devlet hastanesi.", url: "https://torbalidh.saglik.gov.tr/" },
+            { id: "n72", name: "Menemen Devlet Hastanesi", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Sağlık • Haftalık] Kuzey aksı ilçe devlet hastanesi.", url: "https://menemendh.saglik.gov.tr/" },
+            { id: "n73", name: "Urla Devlet Hastanesi", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Sağlık • Haftalık] Yarımada bölgesi ve Güzelbahçe semt polikliniği duyuruları.", url: "https://urladh.saglik.gov.tr/" },
+            { id: "n74", name: "Aliağa Devlet Hastanesi", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Sağlık • Haftalık] Aliağa ilçe devlet hastanesi duyuru ekranı.", url: "https://aliagadh.saglik.gov.tr/" },
+
+            { id: "n75", name: "İzmir Ekonomi Üniversitesi İK", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Üni & Teknopark • Haftalık] İdari, teknik ve akademik açık pozisyonlar (Güzelbahçe kampüsü dahil).", url: "https://ik.ieu.edu.tr/" },
+            { id: "n76", name: "Yaşar Üniversitesi İK", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Üni & Teknopark • Günlük VIP] İdari ve akademik personel alımları.", url: "https://ik.yasar.edu.tr/" },
+            { id: "n77", name: "İzmir Tınaztepe Üniversitesi İK", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Üni & Teknopark • Haftalık] Sağlık bilimleri odaklı üniversite + Tınaztepe Sağlık Grubu ekosistemi.", url: "https://tinaztepe.edu.tr/tr/p/insan-kaynaklari" },
+            { id: "n78", name: "İzmir Konak MYO (Eski Kavram)", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Üni & Teknopark • Haftalık] Vakıf MYO akademik ve resmi duyuruları.", url: "https://www.konak.edu.tr/duyurular" },
+            { id: "n79", name: "Teknopark İzmir Kariyer (İYTE)", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Üni & Teknopark • Haftalık] Urla kampüsündeki Ar-Ge ve yazılım firmalarının doğrudan ilan panosu.", url: "https://teknoparkizmir.com.tr/tr/kariyer/" },
+            { id: "n80", name: "DEPARK / DEPORTAL (DEÜ)", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Üni & Teknopark • Haftalık] Dokuz Eylül Teknopark iş/staj portalı.", url: "https://www.depark.com/kariyer-deportal/" },
+            { id: "n81", name: "Ege Teknopark Tekno-Kariyer", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Üni & Teknopark • CV Havuzu] Bölgedeki teknoloji firmaları için ortak CV başvuru formu.", url: "https://egeteknopark.com.tr/tr/tekno-kariyer-basvuru" },
+            { id: "n82", name: "İlan.gov.tr Akademik Filtresi", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Üni & Teknopark • Haftalık] Tüm devlet ve vakıf üniversitelerinin resmi akademik kadro ilanları.", url: "https://www.ilan.gov.tr/ilan/kategori/73/akademik-personel-alimlari" },
+            { id: "n83", name: "YÖK Duyurular", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Üni & Teknopark • Haftalık] Merkezi sözleşmeli personel, bilişim kadroları ve yükseköğretim duyuruları.", url: "https://www.yok.gov.tr/announcements" },
+
+            { id: "n84", name: "İAOSB Özel İstihdam Bürosu", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[OSB & Odalar • CV Havuzu] Çiğli Atatürk OSB fabrikalarına direkt yönlendirme (İzmir ikameti ve belgeli kayıt şart).", url: "https://www.iaosb.org.tr/ozel-istihdam-burosu" },
+            { id: "n85", name: "ALOSBİ Kariyer Portalı", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[OSB & Odalar • CV Havuzu] Aliağa Kimya ve Karma OSB firmalarına online CV yükleme.", url: "https://www.alosbi.org.tr/kariyer" },
+            { id: "n86", name: "İTOB OSB İş İlanları", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[OSB & Odalar • CV Havuzu] Menderes OSB içi açık pozisyonlar, online CV yükleme ve staj başvurusu.", url: "https://itob.org.tr/Kariyer/Isilanlari" },
+            { id: "n87", name: "KOSBİ (Kemalpaşa OSB)", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[OSB & Odalar • Haftalık] Bölge müdürlüğü kendi ilanları (mühendis, mimar, destek).", url: "https://www.kosbi.org.tr/" },
+            { id: "n88", name: "Torbalı OSB İK & İŞKUR", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[OSB & Odalar • Haftalık] Torbalı Karma ve Mobilya OSB içi İŞKUR temsilciliği ve İK yönlendirmesi.", url: "https://www.torbaliosb.org.tr/insan-kaynaklari-iskur-temsilciligi/" },
+            { id: "n89", name: "İZBAŞ (İzmir Serbest Bölgesi)", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[OSB & Odalar • Haftalık] Menemen serbest bölgesi (İK E-posta: insankaynaklari@izbas.net).", url: "https://www.izbas.net/tr/insan-kaynaklari" },
+            { id: "n90", name: "ESBAŞ (Ege Serbest Bölgesi)", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[OSB & Odalar • Haftalık] Gaziemir serbest bölgesi aktif kadroları.", url: "https://www.kariyer.net/firma-profil/esbas-ege-serbest-bolge-kurucu-ve-isleticisi-a-s-45632-126713" },
+            { id: "n91", name: "İMEAK Deniz Ticaret Odası İzmir", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[OSB & Odalar • Haftalık] Denizcilik, liman, acente ve lojistik sektörlerine özel İzmir iş ilanları.", url: "https://izmir.denizticaretodasi.org.tr/tr/isilani/tumu" },
+            { id: "n92", name: "İzmir Ticaret Borsası Kariyer", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[OSB & Odalar • Haftalık] Borsa içi kurumsal pozisyonlar ve online iş başvuru formu.", url: "https://itb.org.tr/kariyer" },
+            { id: "n93", name: "CVyolla İzmir / İAOSB Filtresi", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[OSB & Odalar • CV Havuzu] TGM ortak havuzundaki İAOSB, KOSBİ, ALOSBİ ve İTOB fabrika ilanları.", url: "https://www.cvyolla.com/izmir-ataturk-organize-sanayi-bolgesi-osb-iaosb-is-ilanlari" },
+
+            { id: "n94", name: "Ziraat Bankası Kariyer", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Banka & Kurumsal • Haftalık] Kurum sınavıyla servis görevlisi, uzman ve müfettiş yardımcısı alımları.", url: "https://www.ziraatbank.com.tr/tr/bankamiz/insan-kaynaklari/acik-pozisyonlar" },
+            { id: "n95", name: "Halkbank Kariyer", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Banka & Kurumsal • Haftalık] Banko asistanı, servis görevlisi, uzman yrd. ve iç kontrolör kurum sınavı ilanları.", url: "https://kariyer.halkbank.com.tr/" },
+            { id: "n96", name: "VakıfBank Kariyer / Duyurular", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Banka & Kurumsal • Haftalık] Memur, uzman yrd., BT ve müfettiş/kontrolör alım sınavları.", url: "https://www.vakifbank.com.tr/tr/bankamiz/hakkimizda/duyurular" },
+            { id: "n97", name: "Türk Kızılay Kariyer (Harita)", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Banka & Kurumsal • Haftalık] Türkiye haritasından doğrudan İzmir seçilerek açık pozisyonların takibi.", url: "https://basvuru.kizilaykariyer.com/w/kizilay/ilan/harita.aspx" },
+            { id: "n98", name: "TGS (Turkish Ground Services)", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Banka & Kurumsal • Haftalık] Adnan Menderes Havalimanı yer hizmetleri, ramp ve yolcu operasyonları.", url: "https://tgs.aero/insan-kaynaklari/basvuru-imkanlari" },
+            { id: "n99", name: "SunExpress Kariyer", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Banka & Kurumsal • Haftalık] İzmir üssü; kabin, teknik bakım, çağrı merkezi ve merkez ofis pozisyonları.", url: "https://careers.sunexpress.com/openjobs" },
+            { id: "n100", name: "Çelebi Havacılık Kariyer", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Banka & Kurumsal • Haftalık] Adnan Menderes Havalimanı yolcu hizmetleri, bagaj yükleme ve idari işler.", url: "https://www.celebiaviation.com/tr/kariyer" },
+            { id: "n101", name: "TAV Havalimanları & Havaş", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Banka & Kurumsal • Haftalık] Adnan Menderes terminal işletmesi, TAV Güvenlik ve Havaş yer hizmetleri.", url: "https://tavairports.com/kariyer" },
+            { id: "n102", name: "KoçKariyerim (Tüpraş İzmir)", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Banka & Kurumsal • Haftalık] Aliağa Tüpraş Rafinerisi + tüm Koç Topluluğu İzmir açık pozisyonları.", url: "https://www.kockariyerim.com/jobAd/list" },
+            { id: "n103", name: "SOCAR Türkiye & Petkim", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Banka & Kurumsal • Haftalık] Aliağa STAR Rafineri ve Petkim petrokimya kadroları.", url: "https://careers.socar.com.tr/viewalljobs/" },
+            { id: "n104", name: "Arkas Holding Kariyer", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Banka & Kurumsal • Haftalık] İzmir merkezli lojistik, denizcilik ve otomotiv kadroları.", url: "https://careers.arkas.com/" },
+            { id: "n105", name: "Yaşar Topluluğu (Pınar vb.)", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Banka & Kurumsal • Haftalık] Pınar Süt (Bornova), Pınar Su ve grup şirketleri kariyer portalı.", url: "https://kariyer.yasar.com.tr/" },
+            { id: "n106", name: "HUGO BOSS İzmir", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Banka & Kurumsal • Haftalık] Gaziemir ESBAŞ; IT/SAP, tekstil kalite, üretim ve İK pozisyonları.", url: "https://careers.hugoboss.com/tr/tr/turkey-jobs" },
+            { id: "n107", name: "Philip Morris Türkiye", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Banka & Kurumsal • Haftalık] Torbalı fabrikası (üretim hattı, mühendislik, satış, paketleme).", url: "https://www.pmi.com/markets/turkey/tr/careers" },
+            { id: "n108", name: "CMS Kariyer", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Banka & Kurumsal • Haftalık] İzmir merkezli sanayi grubu; kurumsal seçme-yerleştirme ve kariyer portalı.", url: "https://www.cms.com.tr/tr/kariyer" },
+            { id: "n109", name: "Ege Seramik İş Başvurusu", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Banka & Kurumsal • Haftalık] Doğrudan online iş başvuru formu ve İK sayfası.", url: "https://www.egeseramik.com/kurumsal/insan-kaynaklari/basvuru-formu" },
+            { id: "n110", name: "HABAŞ Kariyer", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Banka & Kurumsal • Haftalık] Aliağa demir-çelik tesisi ve grup şirketleri online İK formu.", url: "https://www.habas.com.tr/tr/kariyer" },
+            { id: "n111", name: "Vestel Kariyer", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Banka & Kurumsal • Haftalık] Ege bölgesindeki üretim/ofis kadroları ve başvuru portalı.", url: "https://www.vestelkariyer.com/" },
+            { id: "n112", name: "Türk Telekom Kariyer", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Banka & Kurumsal • Haftalık] Satış, network, finans, destek hizmetleri ve genç yetenek (START) programı.", url: "https://www.turktelekomkariyer.com.tr/" },
+
+            { id: "n113", name: "KamudaİşVar — İzmir", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Toplayıcı • Günlük VIP] Tüm İzmir kamu, üniversite ve belediye şirketi ilanlarını kalan gün sayısıyla süzüyor.", url: "https://www.kamudaisvar.com/category/izmir/" },
+            { id: "n114", name: "KamudaİşVar — İBB Şirketleri", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Toplayıcı • Günlük VIP] İZENERJİ, İZELMAN, İZULAŞ, İZDOĞA, Egeşehir ve İZDENİZ ilanlarını tek ekranda topluyor.", url: "https://www.kamudaisvar.com/category/belediye-ilanlari/izmir-buyuksehir-belediyesi/" },
+            { id: "n115", name: "Kamuİstihdam — İzmir", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Toplayıcı • Günlük VIP] Resmi kaynaklardan derlenen İzmir kamu personel ve akademik alım listesi.", url: "https://kamuistihdam.com.tr/il/izmir/personel-alimi" },
+            { id: "n117", name: "Ege'de Sonsöz", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Toplayıcı • Haftalık] İzmir belediye, İBB ve taşra bakanlık personel alım haberleri.", url: "https://www.egedesonsoz.com/" },
+            { id: "n118", name: "Ege Telgraf", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Toplayıcı • Haftalık] İzmir odaklı memur, zabıta, sağlık ve GİB personel alımı haber akışı.", url: "https://www.egetelgraf.com/" },
+            { id: "n119", name: "Sonkale İzmir", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Toplayıcı • Haftalık] Yerel belediye istihdam ofisleri ve kamu alım duyuruları takibi.", url: "https://www.sonkaleizmir.com/" },
+
+            // === EK EKSİK LİNKLER (MERKEZİ, KİT, İLÇE, SAĞLIK, ODALAR & DEV İŞVERENLER) ===
+            { id: "e1", name: "MSB Personel Temin (İzmir Tersane vb.)", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Ek Merkezi] Milli Savunma Bakanlığı sürekli işçi, memur ve Alaybey Tersanesi alımları.", url: "https://personeltemin.msb.gov.tr/" },
+            { id: "e2", name: "ÖSYM Duyurular (Merkezi KPSS)", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Ek Merkezi] KPSS Merkezi Atamaları, Sağlık/MEB tercih kılavuzları.", url: "https://www.osym.gov.tr/" },
+            { id: "e3", name: "DSİ e-Devlet Kariyer Kapısı", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Ek Merkezi] DSİ 4/B ve sözleşmeli alımların doğrudan e-Devlet başvuru ekranı.", url: "https://turkiye.gov.tr/devlet-su-isleri-kariyer-kapisi-kamu-ise-alim" },
+            { id: "e4", name: "Tarım ve Orman Bakanlığı Duyurular", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Ek Merkezi] Bakanlık merkez ve İzmir taşra 4/B, sürekli işçi ve mühendis alımları.", url: "https://www.tarimorman.gov.tr/Duyurular" },
+            { id: "e5", name: "İzmir İl Tarım ve Orman Müd.", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Ek Merkezi] İzmir il müdürlüğü yerel duyuruları ve kura sonuçları.", url: "https://izmir.tarimorman.gov.tr/" },
+            { id: "e6", name: "Çevre, Şehircilik ve İklim Değ. Bak.", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Ek Merkezi] 4/B sözleşmeli teknik/büro personeli ve sürekli işçi duyuruları.", url: "https://www.csb.gov.tr/" },
+            { id: "e7", name: "Aile ve Sosyal Hizmetler Bak. Merkez", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Ek Merkezi] SYDV dışındaki bakanlık 4/B ASDEP, destek ve büro personeli alımları.", url: "https://www.aile.gov.tr/duyurular/" },
+            { id: "e8", name: "İçişleri Bakanlığı Merkez Duyurular", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Ek Merkezi] Valilik/kaymakamlık taşra 4/B büro/destek personeli merkezi ilanları.", url: "https://www.icisleri.gov.tr/duyurular" },
+            { id: "e9", name: "TEİAŞ (3. Bölge İzmir)", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Ek KİT] Elektrik iletim sürekli işçi, tekniker ve mühendis alım duyuruları.", url: "https://www.teias.gov.tr/" },
+            { id: "e10", name: "EÜAŞ Duyurular", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Ek KİT] Elektrik Üretim A.Ş. sürekli işçi ve teknik personel alımları.", url: "https://www.euas.gov.tr/" },
+            { id: "e11", name: "BOTAŞ (Aliağa LNG vb.)", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Ek KİT] Boru Hatları ile Petrol Taşıma A.Ş. personel ve işçi alım duyuruları.", url: "https://www.botas.gov.tr/" },
+            { id: "e12", name: "TMO (Toprak Mahsulleri Ofisi)", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Ek KİT] İzmir Başmüdürlüğü dahil sürekli işçi ve personel alımları.", url: "https://www.tmo.gov.tr/" },
+            { id: "e13", name: "Et ve Süt Kurumu (ESK)", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Ek KİT] İzmir kombinası dahil işçi ve personel alım duyuruları.", url: "https://www.esk.gov.tr/" },
+            { id: "e14", name: "İLBANK (İller Bankası)", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Ek KİT] İzmir Bölge Müdürlüğü dahil teknik ve idari personel alımları.", url: "https://www.ilbank.gov.tr/" },
+            { id: "e15", name: "TÜBİTAK Kariyer", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Ek KİT] Araştırmacı, bilişim, teknik ve idari personel ilanları.", url: "https://kariyer.tubitak.gov.tr/" },
+            { id: "e16", name: "TCMB (Merkez Bankası) İK", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Ek Banka] İzmir şubesi dahil kurum sınavıyla memur, uzman ve güvenlik alımları.", url: "https://insankaynaklari.tcmb.gov.tr/" },
+            { id: "e17", name: "Ziraat Katılım Kariyer", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Ek Banka] Kamu katılım bankası açık pozisyon ve sınav duyuruları.", url: "https://www.ziraatkatilim.com.tr/" },
+            { id: "e18", name: "Vakıf Katılım Kariyer", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Ek Banka] Kamu katılım bankası personel alım duyuruları.", url: "https://www.vakifkatilim.com.tr/" },
+            { id: "e19", name: "Emlak Katılım Kariyer", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Ek Banka] Kamu katılım bankası kariyer fırsatları.", url: "https://www.emlakkatilim.com.tr/" },
+
+            { id: "e20", name: "Bornova Belediyesi (Resmi Duyurular)", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Ek Belediye] Altın Bilezik dışında resmi memur/zabıta/sözleşmeli duyurular.", url: "https://www.bornova.bel.tr/" },
+            { id: "e21", name: "Konak Belediyesi (Resmi Duyurular)", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Ek Belediye] İş'te Konak dışında resmi memur/sözleşmeli alım duyuruları.", url: "https://www.konak.bel.tr/" },
+            { id: "e22", name: "Dikili Belediyesi", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Ek Belediye] İlçe belediyesi resmi duyuru ve personel ilanları.", url: "https://www.dikili.bel.tr/" },
+            { id: "e23", name: "Karaburun Belediyesi", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Ek Belediye] İlçe belediyesi resmi duyuru ve personel ilanları.", url: "https://www.karaburun.bel.tr/" },
+            { id: "e24", name: "Kınık Belediyesi", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Ek Belediye] İlçe belediyesi resmi duyuru ve personel ilanları.", url: "https://www.kinik.bel.tr/" },
+            { id: "e25", name: "Kiraz Belediyesi", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Ek Belediye] İlçe belediyesi resmi duyuru ve personel ilanları.", url: "https://www.kiraz.bel.tr/" },
+            { id: "e26", name: "Beydağ Belediyesi", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Ek Belediye] İlçe belediyesi resmi duyuru ve personel ilanları.", url: "https://www.beydag.bel.tr/" },
+            { id: "e27", name: "Bayındır Belediyesi", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Ek Belediye] İlçe belediyesi resmi duyuru ve personel ilanları.", url: "https://www.bayindir.bel.tr/" },
+
+            { id: "e28", name: "Bergama Necla-Mithat Öztüre DH", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Ek Sağlık] Bergama ilçe devlet hastanesi duyuruları.", url: "https://bergamadh.saglik.gov.tr/" },
+            { id: "e29", name: "Ödemiş Devlet Hastanesi", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Ek Sağlık] Ödemiş ilçe devlet hastanesi duyuruları.", url: "https://odemisdh.saglik.gov.tr/" },
+            { id: "e30", name: "Tire Devlet Hastanesi", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Ek Sağlık] Tire ilçe devlet hastanesi duyuruları.", url: "https://tiredh.saglik.gov.tr/" },
+            { id: "e31", name: "Kemalpaşa Devlet Hastanesi", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Ek Sağlık] Kemalpaşa ilçe devlet hastanesi duyuruları.", url: "https://kemalpasadh.saglik.gov.tr/" },
+            { id: "e32", name: "Çeşme Alper Çizgenakat DH", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Ek Sağlık] Çeşme ilçe devlet hastanesi duyuruları.", url: "https://cesmedh.saglik.gov.tr/" },
+            { id: "e33", name: "Seferihisar Necat Hepkon DH", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Ek Sağlık] Seferihisar ilçe devlet hastanesi duyuruları.", url: "https://seferihisardh.saglik.gov.tr/" },
+            { id: "e34", name: "Selçuk Devlet Hastanesi", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Ek Sağlık] Selçuk ilçe devlet hastanesi duyuruları.", url: "https://selcukdh.saglik.gov.tr/" },
+            { id: "e35", name: "Foça Devlet Hastanesi", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Ek Sağlık] Foça ilçe devlet hastanesi duyuruları.", url: "https://focadh.saglik.gov.tr/" },
+            { id: "e36", name: "Dikili Devlet Hastanesi", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Ek Sağlık] Dikili ilçe devlet hastanesi duyuruları.", url: "https://dikilidh.saglik.gov.tr/" },
+
+            { id: "e37", name: "İşin Olsa (Kamu & İŞKUR Toplayıcı)", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Ek Toplayıcı • VIP Adayı] 1-3 günlük İŞKUR Kurum Dışı ve kamu ilanlarını anında yayınlar.", url: "https://www.isinolsa.com/" },
+            { id: "e38", name: "İZTO (İzmir Ticaret Odası)", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Ek Oda] İzmir Ticaret Odası duyuru ve kariyer fırsatları.", url: "https://izto.org.tr/" },
+            { id: "e39", name: "EBSO (Ege Bölgesi Sanayi Odası)", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Ek Oda] Sanayi odası duyuru ve üye firma yönlendirmeleri.", url: "https://www.ebso.org.tr/" },
+            { id: "e40", name: "EİB (Ege İhracatçı Birlikleri)", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Ek Oda] Birlik personel alımı ve ihracat sektörü duyuruları.", url: "https://www.eib.org.tr/" },
+            { id: "e41", name: "İZQ İnovasyon Merkezi", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Ek Teknopark] İzmir girişimcilik ve teknoloji ekosistemi duyuruları.", url: "https://www.izq.com.tr/" },
+            { id: "e42", name: "GDZ Elektrik (Gediz)", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Ek Kurumsal] İzmir elektrik dağıtım şirketi teknik, saha ve ofis kadroları.", url: "https://www.gdzelektrik.com.tr/" },
+            { id: "e43", name: "İzmirgaz", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Ek Kurumsal] İzmir doğalgaz dağıtım şirketi personel alımları.", url: "https://www.izmirgaz.com.tr/" },
+            { id: "e44", name: "JTI Türkiye Kariyer (Torbalı)", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Ek Kurumsal] Torbalı fabrikası üretim, mühendislik ve kurumsal pozisyonlar.", url: "https://jobs.jti.com/" },
+            { id: "e45", name: "BMC Kariyer (Pınarbaşı)", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Ek Kurumsal] İzmir Pınarbaşı savunma/otomotiv üretim ve mühendislik kadroları.", url: "https://www.bmc.com.tr/" },
+            { id: "e46", name: "Schneider Electric Kariyer", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Ek Kurumsal] Çiğli İAOSB fabrikası teknik, üretim ve mühendislik ilanları.", url: "https://careers.se.com/" },
+            { id: "e47", name: "Eldor Elektronik (ESBAŞ)", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Ek Kurumsal] Gaziemir ESBAŞ otomotiv elektroniği kadroları.", url: "https://www.eldorgroup.com/" },
+            { id: "e48", name: "İzmir Demir Çelik (İDÇ)", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Ek Kurumsal] Aliağa demir-çelik tesisi iş başvuruları.", url: "https://www.idc.com.tr/" },
+            { id: "e49", name: "Abalıoğlu / Lezita (Kemalpaşa)", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Ek Kurumsal] Kemalpaşa tesisleri üretim, lojistik ve ofis kadroları.", url: "https://www.lezita.com.tr/" },
+            { id: "e50", name: "Coca-Cola İçecek Kariyer", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Ek Kurumsal] İzmir/Kemalpaşa fabrika ve satış pozisyonları.", url: "https://kariyer.cci.com.tr/" },
+            { id: "e51", name: "Eleman.net — İZBAN Profili", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Ek Portal] İZBAN açık pozisyonlarının yayınlandığı Eleman.net marka sayfası.", url: "https://www.eleman.net/marka/izban" },
+            { id: "e52", name: "LinkedIn İş İlanları (İzmir)", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Ek Portal] İzmir filtreli beyaz yaka, kurumsal ve bilişim ilanları.", url: "https://www.linkedin.com/jobs/search/?location=%C4%B0zmir%2C%20T%C3%BCrkiye" },
+            { id: "e53", name: "Kariyer.net (İzmir)", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Ek Portal] İzmir filtreli tüm özel sektör ilanları.", url: "https://www.kariyer.net/is-ilanlari/izmir" },
+            { id: "e54", name: "Eleman.net (İzmir)", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Ek Portal] İzmir filtreli mavi/beyaz yaka ve yerel işletme ilanları.", url: "https://www.eleman.net/is-ilanlari/izmir" },
+            { id: "e55", name: "Youthall (Genç Yetenek & Staj)", cat: "Yeni Linkler (Kontrol Edilecekler)", unit: "[Ek Portal] Yeni mezun, staj ve genç yetenek programları.", url: "https://www.youthall.com/" }
         ];
 
         const STORAGE_KEY = 'izmir_istihdam_daily_tracker';
@@ -216,6 +436,10 @@
                 ? allLinks 
                 : allLinks.filter(item => item.cat === currentFilter);
 
+            if (linksToOpen.length > 25 && !confirm(`${linksToOpen.length} adet link aynı anda yeni sekmede açılacak. Tarayıcınız yavaşlayabilir, devam etmek istiyor musunuz?`)) {
+                return;
+            }
+
             linksToOpen.forEach(item => {
                 window.open(item.url, '_blank');
                 if (!appState.checkedItems.includes(item.id)) {
@@ -253,6 +477,7 @@
                 case 'Belediye': return 'bg-purple-500/10 text-purple-400 border border-purple-500/20';
                 case 'Haber': return 'bg-orange-500/10 text-orange-400 border border-orange-500/20';
                 case 'Onaylanmayan Linkler': return 'bg-cyan-500/10 text-cyan-400 border border-cyan-500/20';
+                case 'Yeni Linkler (Kontrol Edilecekler)': return 'bg-amber-500/10 text-amber-400 border border-amber-500/20';
                 default: return 'bg-slate-800 text-slate-300 border border-slate-700';
             }
         }
@@ -307,6 +532,7 @@
             }
 
             let unapprovedHeaderAdded = false;
+            let newLinksHeaderAdded = false;
 
             filteredLinks.forEach(item => {
                 if (currentFilter === 'all' && item.cat === 'Onaylanmayan Linkler' && !unapprovedHeaderAdded) {
@@ -320,6 +546,18 @@
                     `;
                     container.appendChild(headerLi);
                     unapprovedHeaderAdded = true;
+                }
+                if (currentFilter === 'all' && item.cat === 'Yeni Linkler (Kontrol Edilecekler)' && !newLinksHeaderAdded) {
+                    const headerLi = document.createElement('li');
+                    headerLi.className = "pt-6 pb-2";
+                    headerLi.innerHTML = `
+                        <div class="flex items-center gap-3">
+                            <h2 class="text-lg sm:text-xl font-bold text-amber-400 tracking-tight">Yeni Linkler (Kontrol Edilecekler)</h2>
+                            <div class="h-px bg-slate-800 flex-1"></div>
+                        </div>
+                    `;
+                    container.appendChild(headerLi);
+                    newLinksHeaderAdded = true;
                 }
                 container.appendChild(createListItem(item));
             });
@@ -350,7 +588,115 @@
             }
         }
 
-        document.addEventListener('DOMContentLoaded', initApp);
+        // === ACİL & GÜNCEL AÇIK İLANLAR ŞERİDİ (ilanlar.js DOSYASINDAN OKUNUR) ===
+        const URGENT_DONE_KEY = 'izmir_urgent_done_jobs_v1';
+        let doneUrgentIds = [];
+
+        function escapeHtml(str) {
+            return String(str || '').replace(/[&<>"']/g, s => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[s]));
+        }
+
+        function loadUrgentJobsScript() {
+            const script = document.createElement('script');
+            script.src = window.location.protocol === 'file:' ? 'ilanlar.js' : ('ilanlar.js?v=' + Date.now());
+            script.onload = initUrgentBanner;
+            script.onerror = initUrgentBanner;
+            document.head.appendChild(script);
+        }
+
+        function initUrgentBanner() {
+            try {
+                doneUrgentIds = JSON.parse(localStorage.getItem(URGENT_DONE_KEY) || '[]');
+            } catch (e) {
+                doneUrgentIds = [];
+            }
+            renderUrgentBanner();
+        }
+
+        function toggleUrgentDone(id) {
+            if (doneUrgentIds.includes(id)) {
+                doneUrgentIds = doneUrgentIds.filter(x => x !== id);
+            } else {
+                doneUrgentIds.push(id);
+            }
+            localStorage.setItem(URGENT_DONE_KEY, JSON.stringify(doneUrgentIds));
+            renderUrgentBanner();
+        }
+
+        function renderUrgentBanner() {
+            const jobs = Array.isArray(window.GUNCEL_ILANLAR) ? window.GUNCEL_ILANLAR : [];
+            document.getElementById('urgentCountBadge').textContent = `${jobs.length} İlan`;
+
+            const updateBadge = document.getElementById('urgentUpdateBadge');
+            if (window.SON_GUNCELLEME) {
+                updateBadge.textContent = `Güncelleme: ${window.SON_GUNCELLEME}`;
+                updateBadge.classList.remove('hidden');
+            } else {
+                updateBadge.classList.add('hidden');
+            }
+
+            const upcomingBox = document.getElementById('urgentUpcomingBox');
+            if (window.YAKLASAN_BEKLENTI && window.YAKLASAN_BEKLENTI.metin) {
+                document.getElementById('urgentUpcomingText').textContent = window.YAKLASAN_BEKLENTI.metin;
+                const upLink = document.getElementById('urgentUpcomingLink');
+                if (window.YAKLASAN_BEKLENTI.link) {
+                    upLink.href = window.YAKLASAN_BEKLENTI.link;
+                    upLink.textContent = window.YAKLASAN_BEKLENTI.linkMetni || 'Detay ↗';
+                    upLink.classList.remove('hidden');
+                } else {
+                    upLink.classList.add('hidden');
+                }
+                upcomingBox.classList.remove('hidden');
+                upcomingBox.classList.add('flex');
+            } else {
+                upcomingBox.classList.add('hidden');
+                upcomingBox.classList.remove('flex');
+            }
+
+            const container = document.getElementById('urgentCardsContainer');
+            if (jobs.length === 0) {
+                container.innerHTML = '<div class="text-center py-4 text-xs text-slate-400 bg-slate-950/60 rounded-xl border border-slate-800">Şu an acil ilan eklenmemiş (<code>ilanlar.js</code> dosyasını kontrol edin).</div>';
+                return;
+            }
+
+            container.innerHTML = jobs.map((j, idx) => {
+                const jobId = j.id || ('ilan_' + idx);
+                const isDone = doneUrgentIds.includes(jobId);
+                const borderStyle = isDone
+                    ? 'border-slate-800 bg-slate-950/40 opacity-60'
+                    : (j.aciliyet === 'high' ? 'border-amber-500/45 bg-slate-950/85' : 'border-slate-800 bg-slate-950/70');
+                const dateBadge = j.aciliyet === 'high'
+                    ? 'bg-rose-500/20 text-rose-300 border border-rose-500/35'
+                    : (j.aciliyet === 'medium' ? 'bg-amber-500/15 text-amber-300 border border-amber-500/30' : 'bg-blue-500/15 text-blue-300 border border-blue-500/30');
+
+                return `
+                    <div class="rounded-xl border ${borderStyle} p-3.5 sm:p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3 transition-all">
+                        <div class="flex-1 min-w-0">
+                            <div class="flex flex-wrap items-center gap-1.5 mb-1.5">
+                                <span class="px-2 py-0.5 rounded-md text-[10px] sm:text-[11px] font-bold ${dateBadge}">${escapeHtml(j.sonTarih)}</span>
+                                ${j.kanalLabel ? `<span class="px-2 py-0.5 rounded-md text-[10px] font-medium bg-slate-800 text-slate-300 border border-slate-700">${escapeHtml(j.kanalLabel)}</span>` : ''}
+                                <span class="text-[11px] font-semibold text-amber-400/90">${escapeHtml(j.kurum)}</span>
+                            </div>
+                            <h3 class="text-[13px] sm:text-sm font-bold text-slate-100 leading-snug ${isDone ? 'line-through text-slate-500' : ''}">${escapeHtml(j.pozisyon)}</h3>
+                            <p class="text-[11px] sm:text-xs text-slate-400 leading-relaxed mt-1">${escapeHtml(j.sartlar)}</p>
+                        </div>
+                        <div class="flex items-center gap-1.5 shrink-0 pt-2 sm:pt-0 border-t sm:border-0 border-slate-800/80">
+                            <a href="${escapeHtml(j.link)}" target="_blank" rel="noopener noreferrer" class="flex-1 sm:flex-initial text-center py-2 px-3.5 rounded-lg bg-amber-500/15 hover:bg-amber-500 text-amber-300 hover:text-slate-950 border border-amber-500/30 text-xs font-semibold transition-all whitespace-nowrap">
+                                İlanı Aç ↗
+                            </a>
+                            <button onclick="toggleUrgentDone('${escapeHtml(jobId)}')" title="Başvurdum / Gördüm" class="py-2 px-2.5 rounded-lg text-xs font-semibold border transition-all ${isDone ? 'bg-emerald-500/20 text-emerald-300 border-emerald-500/40' : 'bg-slate-800 text-slate-400 hover:text-slate-200 border-slate-700'}">
+                                ${isDone ? '✓ Tamam' : '✓'}
+                            </button>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        document.addEventListener('DOMContentLoaded', () => {
+            initApp();
+            loadUrgentJobsScript();
+        });
     </script>
 </body>
 </html>
