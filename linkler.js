@@ -289,13 +289,6 @@ window.CV_BANKALARI = [
         url: "https://aday.tse.org.tr/"
     },
     {
-        id: "cv9",
-        name: "Cumhurbaşkanlığı Yetenek Kapısı",
-        tag: "Öğrenci / Yeni Mezun",
-        desc: "Üniversite öğrencileri ve yeni mezunlar için Ege Kariyer Fuarı, kamu/özel iş ve staj havuzu.",
-        url: "https://www.yetenekkapisi.org/"
-    },
-    {
         id: "cv10",
         name: "TGM / CVyolla Ortak Profili",
         tag: "Ortak Portal",
