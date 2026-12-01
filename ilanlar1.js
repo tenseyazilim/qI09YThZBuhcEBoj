@@ -1,19 +1,8 @@
-window.SON_GUNCELLEME = "30 Kasım 2026";
+window.SON_GUNCELLEME = "1 Aralık 2026";
 
 window.ILANLAR_1 = [
     {
         id: "p1_1",
-        kurum: "İZENERJİ A.Ş. (İŞKUR Kurum Dışı)",
-        pozisyon: "Özel Güvenlik Görevlisi — İzmir",
-        kanalLabel: "🏢 İŞKUR Kurum Dışı",
-        sonTarih: "30 Kasım 2026",
-        bitis: "2026-11-30",
-        sartlar: "İŞKUR kurum dışı kamu işçi alımı kapsamında İzmir ili için özel güvenlik görevlisi alımı; son başvuru bugün saat 17.30.",
-        link: "https://www.iskur.gov.tr/ilanlar/kurumdisi-kamu-isci-alim-ilanlari/?il=izmir&idId=izmir",
-        aciliyet: "high"
-    },
-    {
-        id: "p1_2",
         kurum: "İZELMAN A.Ş. (İŞKUR Kurum Dışı)",
         pozisyon: "Büro Elemanı — İzmir",
         kanalLabel: "🏢 İŞKUR Kurum Dışı",
@@ -24,7 +13,7 @@ window.ILANLAR_1 = [
         aciliyet: "high"
     },
     {
-        id: "p1_3",
+        id: "p1_2",
         kurum: "Bornova Kaymakamlığı (İŞKUR İUP)",
         pozisyon: "İşgücü Uyum Programı (İUP) — 6 Kişi (İzmir / Bornova)",
         kanalLabel: "📋 İŞKUR İUP",
@@ -33,10 +22,10 @@ window.ILANLAR_1 = [
         bitis: "2026-12-04",
         sartlar: "Başvurular 30 Kasım–4 Aralık 2026 tarihlerinde e-Devlet, ALO 170 veya İŞKUR kanallarından yapılır; program 21 Aralık 2026'da başlar.",
         link: "https://esube.iskur.gov.tr/Istihdam/IstIupArama.aspx",
-        aciliyet: "medium"
+        aciliyet: "high"
     },
     {
-        id: "p1_4",
+        id: "p1_3",
         kurum: "Gelir İdaresi Başkanlığı (GİB)",
         pozisyon: "138 Sözleşmeli Personel (Avukat, Koruma ve Güvenlik, Tekniker, Hizmetli, Şoför)",
         kanalLabel: "💻 e-Devlet / Kariyer Kapısı",
