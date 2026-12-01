@@ -296,13 +296,6 @@ window.CV_BANKALARI = [
         url: "https://www.cvyolla.com/izmir-ataturk-organize-sanayi-bolgesi-osb-iaosb-is-ilanlari"
     },
     {
-        id: "cv11",
-        name: "İZULAŞ A.Ş. Online İş Başvurusu",
-        tag: "İBB Şirketi",
-        desc: "Otobüs şoförü ve teknik kadrolar için doğrudan online başvuru formu.",
-        url: "https://www.izulas.com.tr/is-basvurusu.html"
-    },
-    {
         id: "cv12",
         name: "İZTEKNOLOJİ (İzmir Teknoloji)",
         tag: "Bilişim • İBB",
