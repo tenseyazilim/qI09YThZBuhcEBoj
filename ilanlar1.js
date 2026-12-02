@@ -1,4 +1,4 @@
-window.SON_GUNCELLEME = "1 Aralık 2026";
+window.SON_GUNCELLEME = "2 Aralık 2026";
 
 window.ILANLAR_1 = [
     {
@@ -34,12 +34,12 @@ window.ILANLAR_1 = [
         bitis: "2026-12-09",
         sartlar: "Başvurular 2–9 Aralık 2026 tarihlerinde e-Devlet ve Kariyer Kapısı üzerinden alınacak; 2026 KPSS puan sıralaması ve sözlü sınav uygulanacak.",
         link: "https://www.gib.gov.tr/",
-        aciliyet: "normal"
+        aciliyet: "medium"
     }
 ];
 
 window.YAKLASAN_BEKLENTI = {
-    metin: "Gelir İdaresi Başkanlığı (GİB) 138 sözleşmeli personel alımı başvuruları 2 Aralık 2026'da açılacak; İzmir takvimindeki diğer duyurular SeriQ üzerinden takip edilebilir.",
+    metin: "Gelir İdaresi Başkanlığı (GİB) 138 sözleşmeli personel alımı başvuruları 2 Aralık 2026 itibarıyla açıldı; İzmir takvimindeki diğer duyurular SeriQ üzerinden takip edilebilir.",
     link: "https://www.seriq.com.tr/kamu-ilanlari/alim/izmir/",
     linkMetni: "SeriQ Takvimi ↗"
 };
