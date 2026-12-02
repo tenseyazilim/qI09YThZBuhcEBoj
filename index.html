@@ -236,7 +236,7 @@
         if (!isPositionalId) return 'id_' + normalizeKeyPart(rawId);
 
         const cleanKurum = String(j.kurum || '')
-            .replace(/\((?:işkur|iskur)[^)]*\)/gi, '')
+            .replace(/\((?:[iİıI][şsŞS]kur)[^)]*\)/g, '')
             .trim();
         const cleanPozisyon = String(j.pozisyon || '')
             .replace(/[—-]\s*izmir(\s*\/\s*[^)]+)?$/gi, '')
@@ -509,19 +509,6 @@
         return { expired: false, sortGroup: 2, sortVal: prio[j.aciliyet] ?? 2, badgeText: '', badgeClass: '' };
     }
 
-    function mergeDuplicateJob(existing, incoming) {
-        const existingScore = String(existing.sartlar || '').length + String(existing.pozisyon || '').length;
-        const incomingScore = String(incoming.sartlar || '').length + String(incoming.pozisyon || '').length;
-        const primary = incomingScore > existingScore ? incoming : existing;
-        const secondary = primary === incoming ? existing : incoming;
-        const bestLink = String(primary.link || '').length >= String(secondary.link || '').length ? primary.link : secondary.link;
-        return {
-            ...secondary,
-            ...primary,
-            link: bestLink || primary.link || secondary.link
-        };
-    }
-
     function getProcessedUrgentJobs() {
         const rawJobs = [
             ...(Array.isArray(window.GUNCEL_ILANLAR) ? window.GUNCEL_ILANLAR : []),
@@ -529,20 +516,12 @@
             ...(Array.isArray(window.ILANLAR_2) ? window.ILANLAR_2 : []),
             ...(Array.isArray(window.ILANLAR_3) ? window.ILANLAR_3 : [])
         ];
-
-        const uniqueMap = new Map();
-        rawJobs.forEach((j, idx) => {
-            const jobId = getStableJobId(j);
-            if (uniqueMap.has(jobId)) {
-                const prev = uniqueMap.get(jobId);
-                const merged = mergeDuplicateJob(prev.j, j);
-                uniqueMap.set(jobId, { j: merged, idx: prev.idx, jobId, st: getJobDateStatus(merged) });
-            } else {
-                uniqueMap.set(jobId, { j, idx, jobId, st: getJobDateStatus(j) });
-            }
-        });
-
-        const enriched = Array.from(uniqueMap.values());
+        const enriched = rawJobs.map((j, idx) => ({
+            j,
+            idx,
+            jobId: getStableJobId(j),
+            st: getJobDateStatus(j)
+        }));
         enriched.sort((a, b) => {
             const aNot = urgentStatuses[a.jobId] === 'not_for_me' ? 1 : 0;
             const bNot = urgentStatuses[b.jobId] === 'not_for_me' ? 1 : 0;
