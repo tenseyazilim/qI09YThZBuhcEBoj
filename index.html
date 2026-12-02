@@ -198,6 +198,58 @@
         return String(str || '').replace(/[&<>"']/g, s => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[s]));
     }
 
+    function normalizeKeyPart(val) {
+        return String(val || '')
+            .toLocaleLowerCase('tr-TR')
+            .replace(/[îíì]/g, 'i')
+            .replace(/[âáà]/g, 'a')
+            .replace(/[ûúù]/g, 'u')
+            .replace(/[^a-z0-9çğıöşü]+/g, '_')
+            .replace(/^_+|_+$/g, '');
+    }
+
+    function getSpecificLinkKey(link) {
+        if (!link) return '';
+        try {
+            const u = new URL(link);
+            const pathLower = decodeURIComponent(u.pathname || '').toLowerCase();
+            if (pathLower.endsWith('.pdf')) {
+                return 'pdf_' + normalizeKeyPart(u.hostname + pathLower);
+            }
+            if (u.hostname.includes('ilan.gov.tr') && pathLower.includes('/ilan/')) {
+                const m = pathLower.match(/\/ilan\/(\d+)/);
+                if (m) return 'ilangov_' + m[1];
+            }
+            if (u.hostname.includes('kariyerkapisi.gov.tr') && u.searchParams.get('i')) {
+                return 'kk_' + normalizeKeyPart(u.searchParams.get('i'));
+            }
+        } catch (e) {}
+        return '';
+    }
+
+    function getStableJobId(j) {
+        const specificLinkKey = getSpecificLinkKey(j.link);
+        if (specificLinkKey) return specificLinkKey;
+
+        const rawId = String(j.id || '').trim();
+        const isPositionalId = !rawId || /^(p\d+[-_]\d+|(ilan|job|item|id)?[-_ ]?\d+)$/i.test(rawId);
+        if (!isPositionalId) return 'id_' + normalizeKeyPart(rawId);
+
+        const cleanKurum = String(j.kurum || '')
+            .replace(/\((?:işkur|iskur)[^)]*\)/gi, '')
+            .trim();
+        const cleanPozisyon = String(j.pozisyon || '')
+            .replace(/[—-]\s*izmir(\s*\/\s*[^)]+)?$/gi, '')
+            .trim();
+
+        const fingerprint = [cleanKurum, cleanPozisyon, j.bitis || j.sonTarih]
+            .map(normalizeKeyPart)
+            .filter(Boolean)
+            .join('__');
+
+        return fingerprint ? 'fp_' + fingerprint : 'link_' + normalizeKeyPart(j.link);
+    }
+
     function loadStatusMap(newKey, legacyKey) {
         try {
             const raw = localStorage.getItem(newKey);
@@ -394,7 +446,7 @@
                 ${options.map(opt => {
                     const isSelected = currentStatus === opt.key;
                     return `
-                        <button type="button" onclick="${fnName}('${safeId}', '${opt.key}')" class="px-2 py-1.5 rounded-xl border text-[11px] sm:text-xs font-semibold transition-all active:scale-[0.97] flex items-center justify-center gap-1 truncate ${isSelected ? opt.activeCls : opt.idleCls}">
+                        <button type="button" onclick="${fnName}('${safeId}', '${opt.key}')" class="px-1.5 sm:px-2.5 py-1.5 rounded-xl border text-[10.5px] sm:text-xs font-semibold transition-all active:scale-[0.97] flex items-center justify-center gap-1 truncate ${isSelected ? opt.activeCls : opt.idleCls}">
                             <span>${opt.icon}</span>
                             <span class="truncate">${opt.label}</span>
                         </button>
@@ -457,6 +509,19 @@
         return { expired: false, sortGroup: 2, sortVal: prio[j.aciliyet] ?? 2, badgeText: '', badgeClass: '' };
     }
 
+    function mergeDuplicateJob(existing, incoming) {
+        const existingScore = String(existing.sartlar || '').length + String(existing.pozisyon || '').length;
+        const incomingScore = String(incoming.sartlar || '').length + String(incoming.pozisyon || '').length;
+        const primary = incomingScore > existingScore ? incoming : existing;
+        const secondary = primary === incoming ? existing : incoming;
+        const bestLink = String(primary.link || '').length >= String(secondary.link || '').length ? primary.link : secondary.link;
+        return {
+            ...secondary,
+            ...primary,
+            link: bestLink || primary.link || secondary.link
+        };
+    }
+
     function getProcessedUrgentJobs() {
         const rawJobs = [
             ...(Array.isArray(window.GUNCEL_ILANLAR) ? window.GUNCEL_ILANLAR : []),
@@ -464,12 +529,20 @@
             ...(Array.isArray(window.ILANLAR_2) ? window.ILANLAR_2 : []),
             ...(Array.isArray(window.ILANLAR_3) ? window.ILANLAR_3 : [])
         ];
-        const enriched = rawJobs.map((j, idx) => ({
-            j,
-            idx,
-            jobId: j.id || ('ilan_' + idx),
-            st: getJobDateStatus(j)
-        }));
+
+        const uniqueMap = new Map();
+        rawJobs.forEach((j, idx) => {
+            const jobId = getStableJobId(j);
+            if (uniqueMap.has(jobId)) {
+                const prev = uniqueMap.get(jobId);
+                const merged = mergeDuplicateJob(prev.j, j);
+                uniqueMap.set(jobId, { j: merged, idx: prev.idx, jobId, st: getJobDateStatus(merged) });
+            } else {
+                uniqueMap.set(jobId, { j, idx, jobId, st: getJobDateStatus(j) });
+            }
+        });
+
+        const enriched = Array.from(uniqueMap.values());
         enriched.sort((a, b) => {
             const aNot = urgentStatuses[a.jobId] === 'not_for_me' ? 1 : 0;
             const bNot = urgentStatuses[b.jobId] === 'not_for_me' ? 1 : 0;
