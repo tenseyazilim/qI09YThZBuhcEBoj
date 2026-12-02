@@ -41,10 +41,6 @@
             background-color: #3b82f6;
             border-color: #3b82f6;
         }
-        .checkbox-custom.checkbox-emerald:checked {
-            background-color: #10b981;
-            border-color: #10b981;
-        }
         .checkbox-custom:checked::before {
             transform: scale(1);
         }
@@ -61,616 +57,804 @@
 </head>
 <body class="text-slate-200 flex flex-col min-h-screen bg-slate-950 selection:bg-blue-500/30">
 <header class="sticky top-0 z-40 bg-slate-950/85 backdrop-blur-xl border-b border-slate-800/80 shadow-sm pt-4 sm:pt-5 pb-3.5">
-        <div class="max-w-4xl mx-auto px-4 flex flex-col gap-2.5">
-            <div class="flex justify-between items-start sm:items-end gap-3">
-                <div class="min-w-0 flex-1">
-                    <div class="flex flex-wrap items-center gap-2">
-                        <h1 id="headerTitle" class="text-lg sm:text-xl font-bold text-slate-100 tracking-tight">İlerleme Durumu</h1>
-                        <span id="headerUpdateBadge" class="hidden px-2 py-0.5 rounded-full text-[10px] sm:text-[11px] font-medium bg-slate-800 text-slate-300 border border-slate-700"></span>
-                    </div>
-                    <p id="headerSubtitle" class="text-xs sm:text-sm text-slate-400 mt-1 leading-snug">İlanları kaçırmamak için tüm sekmeleri kontrol edin</p>
+    <div class="max-w-4xl mx-auto px-4 flex flex-col gap-2.5">
+        <div class="flex justify-between items-start sm:items-end gap-3">
+            <div class="min-w-0 flex-1">
+                <div class="flex flex-wrap items-center gap-2">
+                    <h1 id="headerTitle" class="text-lg sm:text-xl font-bold text-slate-100 tracking-tight">İlerleme Durumu</h1>
+                    <span id="headerUpdateBadge" class="hidden px-2 py-0.5 rounded-full text-[10px] sm:text-[11px] font-medium bg-slate-800 text-slate-300 border border-slate-700"></span>
                 </div>
-                <div class="text-right shrink-0 pt-0.5 sm:pb-0.5">
-                    <p class="text-xl sm:text-3xl font-black tracking-tighter text-blue-500 transition-colors whitespace-nowrap" id="headerStatText">0/0</p>
-                </div>
+                <p id="headerSubtitle" class="text-xs sm:text-sm text-slate-400 mt-1 leading-snug">İlanları kaçırmamak için tüm sekmeleri kontrol edin</p>
             </div>
-            <div id="headerProgressWrap" class="hidden w-full bg-slate-800/60 h-2.5 sm:h-3 rounded-full overflow-hidden shadow-inner">
-                <div id="headerProgressBar" class="h-full bg-blue-500 transition-all duration-700 ease-out w-0 relative">
-                    <div class="absolute top-0 left-0 right-0 bottom-0 bg-white/20"></div>
-                </div>
+            <div class="text-right shrink-0 pt-0.5 sm:pb-0.5">
+                <p class="text-xl sm:text-3xl font-black tracking-tighter text-blue-500 transition-colors whitespace-nowrap" id="headerStatText">0/0</p>
             </div>
         </div>
-    </header>
-<main class="max-w-4xl mx-auto px-4 pt-5 sm:pt-7 pb-28 w-full flex-1">
-<section id="view-acil" class="hidden space-y-3">
-            <div id="urgentCardsContainer" class="flex flex-col gap-2.5"></div>
-            <div id="urgentUpcomingBox" class="hidden flex-col sm:flex-row sm:items-center justify-between gap-2 bg-slate-900/80 border border-slate-800 rounded-2xl px-4 py-3 text-xs text-slate-400">
-                <div>
-                    <span class="text-amber-400 font-semibold">📅 Yaklaşan:</span> <span id="urgentUpcomingText" class="text-slate-200"></span>
-                </div>
-                <a id="urgentUpcomingLink" href="#" target="_blank" rel="noopener noreferrer" class="shrink-0 text-amber-400 hover:text-amber-300 font-semibold underline"></a>
+        <div id="headerProgressWrap" class="hidden w-full bg-slate-800/60 h-2.5 sm:h-3 rounded-full overflow-hidden shadow-inner">
+            <div id="headerProgressBar" class="h-full bg-blue-500 transition-all duration-700 ease-out w-0 relative">
+                <div class="absolute top-0 left-0 right-0 bottom-0 bg-white/20"></div>
             </div>
-        </section>
-<section id="view-linkler">
-            <div class="flex space-x-1.5 sm:space-x-2 overflow-x-auto pb-2.5 mb-3 w-full hide-scrollbar smooth-scroll snap-x snap-mandatory" id="filterContainer">
-                <button onclick="setFilter('all')" data-cat="all" class="filter-btn active snap-start px-3.5 sm:px-4 py-1.5 sm:py-2 rounded-full bg-blue-600 text-white text-xs sm:text-sm font-semibold whitespace-nowrap transition-all shadow-md shadow-blue-500/20 border border-transparent">Tümü</button>
-                <button onclick="setFilter('Merkezi')" data-cat="Merkezi" class="filter-btn snap-start px-3.5 sm:px-4 py-1.5 sm:py-2 rounded-full bg-slate-900 border border-slate-700/80 text-slate-400 text-xs sm:text-sm font-medium whitespace-nowrap transition-all">Merkezi</button>
-                <button onclick="setFilter('Üniversite')" data-cat="Üniversite" class="filter-btn snap-start px-3.5 sm:px-4 py-1.5 sm:py-2 rounded-full bg-slate-900 border border-slate-700/80 text-slate-400 text-xs sm:text-sm font-medium whitespace-nowrap transition-all">Üniversiteler</button>
-                <button onclick="setFilter('Belediye')" data-cat="Belediye" class="filter-btn snap-start px-3.5 sm:px-4 py-1.5 sm:py-2 rounded-full bg-slate-900 border border-slate-700/80 text-slate-400 text-xs sm:text-sm font-medium whitespace-nowrap transition-all">Belediyeler</button>
-                <button onclick="setFilter('Haber')" data-cat="Haber" class="filter-btn snap-start px-3.5 sm:px-4 py-1.5 sm:py-2 rounded-full bg-slate-900 border border-slate-700/80 text-slate-400 text-xs sm:text-sm font-medium whitespace-nowrap transition-all">Haberler</button>
-                <button onclick="setFilter('Sağlık')" data-cat="Sağlık" class="filter-btn snap-start px-3.5 sm:px-4 py-1.5 sm:py-2 rounded-full bg-slate-900 border border-slate-700/80 text-slate-400 text-xs sm:text-sm font-medium whitespace-nowrap transition-all">Sağlık</button>
-                <button onclick="setFilter('Onaylanmayan Linkler')" data-cat="Onaylanmayan Linkler" class="filter-btn snap-start px-3.5 sm:px-4 py-1.5 sm:py-2 rounded-full bg-slate-900 border border-slate-700/80 text-slate-400 text-xs sm:text-sm font-medium whitespace-nowrap transition-all">Onaylanmayan Linkler</button>
-                <button onclick="setFilter('Yeni Linkler (Kontrol Edilecekler)')" data-cat="Yeni Linkler (Kontrol Edilecekler)" class="filter-btn snap-start px-3.5 sm:px-4 py-1.5 sm:py-2 rounded-full bg-slate-900 border border-slate-700/80 text-slate-400 text-xs sm:text-sm font-medium whitespace-nowrap transition-all">Yeni Linkler</button>
-            </div>
-
-            <ul id="checklist" class="flex flex-col gap-2 sm:gap-2.5 mb-5"></ul>
-
-            <div class="flex gap-3 mb-8">
-                <button onclick="openAllLinks()" class="flex-1 flex items-center justify-center gap-2 bg-blue-600 hover:bg-blue-500 text-white py-3 rounded-xl font-semibold text-[14px] sm:text-[15px] transition-all shadow-lg shadow-blue-500/20 active:scale-[0.98]">
-                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" /></svg>
-                    Tümünü Aç
-                </button>
-                <button onclick="resetDaily()" class="flex-1 flex items-center justify-center gap-2 bg-slate-900 border border-slate-700 hover:bg-slate-800 text-slate-300 py-3 rounded-xl font-semibold text-[14px] sm:text-[15px] transition-all active:scale-[0.98]">
-                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-slate-400" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M4 2a1 1 0 011 1v2.101a7.002 7.002 0 0111.601 2.566 1 1 0 11-1.885.666A5.002 5.002 0 005.999 7H9a1 1 0 010 2H4a1 1 0 01-1-1V3a1 1 0 011-1zm.008 9.057a1 1 0 011.276.61A5.002 5.002 0 0014.001 13H11a1 1 0 110-2h5a1 1 0 011 1v5a1 1 0 11-2 0v-2.101a7.002 7.002 0 01-11.601-2.566 1 1 0 01.61-1.276z" clip-rule="evenodd" /></svg>
-                    Sıfırla
-                </button>
-            </div>
-
-            <section class="bg-blue-900/10 p-5 rounded-2xl border border-blue-900/40">
-                <h3 class="font-semibold text-blue-400 mb-3 flex items-center gap-2 text-sm sm:text-base">
-                    <span class="text-lg">💡</span> Günlük Tarama İpuçları &amp; Notlar
-                </h3>
-                <ul class="text-[13px] sm:text-sm text-blue-200/70 space-y-3 list-disc list-outside ml-4 sm:ml-5">
-                    <li>Resmi duyurular genellikle mesai bitimine doğru <strong class="text-blue-200">16:00 - 17:30</strong> arası güncellenir.</li>
-                    <li>İzmir'deki Üniversite alımlarında <strong class="text-blue-200">Yedek Liste</strong> duyurularını da mutlaka takip edin (Örn: Bakırçay Üniversitesi).</li>
-                    <li><strong class="text-blue-200">Günlük link tikleri gece yarısı sıfırlanır</strong>; CV Bankası tikleri kalıcıdır.</li>
-                    <li>Linkleri düzenlemek, VIP yapmak veya kategori değiştirmek için sadece <strong class="text-amber-300">linkler.js</strong> dosyasını düzenlemeniz yeterlidir.</li>
-                </ul>
-            </section>
-        </section>
-<section id="view-cv" class="hidden space-y-4">
-            <div class="bg-emerald-950/30 border border-emerald-500/25 rounded-2xl p-4 text-xs sm:text-sm text-emerald-200/80 leading-relaxed">
-                <strong class="text-emerald-300">📥 Tek Seferlik Kayıt Havuzları:</strong> Buradaki kurumlara her gün bakmanıza gerek yok. Bir kez kayıt olup CV'nizi bırakın, işaretlediğiniz kutucuklar <strong class="text-emerald-200">gece yarısı sıfırlanmaz</strong>. E-posta ile CV alan belediye şirketlerinin maillerini tek tıkla kopyalayabilirsiniz.
-            </div>
-
-            <ul id="cvBankList" class="flex flex-col gap-2 sm:gap-2.5"></ul>
-        </section>
-
-    </main>
-<div id="toast" class="fixed bottom-24 left-1/2 -translate-x-1/2 z-50 hidden items-center gap-2 bg-slate-800 text-emerald-300 border border-emerald-500/40 text-xs font-semibold px-4 py-2.5 rounded-full shadow-xl">
-        <span>✓</span>
-        <span id="toastMsg">Kopyalandı</span>
+        </div>
     </div>
-<nav id="bottomNav" class="fixed bottom-0 left-0 right-0 z-50 bg-slate-950/92 backdrop-blur-xl border-t border-slate-800/90 safe-bottom">
-        <div class="max-w-4xl mx-auto grid grid-cols-3 px-2 pt-1.5 pb-1">
-            <button onclick="switchTab('linkler')" data-tab="linkler" class="nav-btn flex flex-col items-center justify-center gap-1 py-1.5 rounded-xl transition-all">
-                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 sm:h-6 sm:w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-                    <path stroke-linecap="round" stroke-linejoin="round" d="M13.828 10.172a4 4 0 00-5.656 0l-4 4a4 4 0 105.656 5.656l1.102-1.101m-.758-4.899a4 4 0 005.656 0l4-4a4 4 0 00-5.656-5.656l-1.1 1.1" />
-                </svg>
-                <span class="text-[11px] sm:text-xs font-semibold">Linkler</span>
-            </button>
+</header>
 
-            <button onclick="switchTab('acil')" data-tab="acil" class="nav-btn flex flex-col items-center justify-center gap-1 py-1.5 rounded-xl transition-all">
-                <div class="relative">
-                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 sm:h-6 sm:w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-                        <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 18.657A8 8 0 016.343 7.343S7 9 9 10c0-2 .5-5 2.986-7C14 5 16.09 5.777 17.656 7.343A7.975 7.975 0 0120 13a7.975 7.975 0 01-2.343 5.657z" />
-                        <path stroke-linecap="round" stroke-linejoin="round" d="M9.879 16.121A3 3 0 1012.015 11L11 14H9c0 .768.293 1.536.879 2.121z" />
-                    </svg>
-                    <span id="navAcilBadge" class="hidden absolute -top-1.5 -right-3 min-w-[18px] h-[18px] px-1 rounded-full bg-amber-500 text-slate-950 text-[10px] font-extrabold flex items-center justify-center leading-none">0</span>
-                </div>
-                <span class="text-[11px] sm:text-xs font-semibold">Acil İlanlar</span>
-            </button>
+<main class="max-w-4xl mx-auto px-4 pt-5 sm:pt-7 pb-32 w-full flex-1">
+    <section id="view-acil" class="hidden space-y-3">
+        <div id="urgentFilterContainer" class="flex space-x-1.5 sm:space-x-2 overflow-x-auto pb-1 w-full hide-scrollbar smooth-scroll snap-x snap-mandatory"></div>
+        <div id="urgentCardsContainer" class="flex flex-col gap-2.5"></div>
+        <div id="urgentUpcomingBox" class="hidden flex-col sm:flex-row sm:items-center justify-between gap-2 bg-slate-900/80 border border-slate-800 rounded-2xl px-4 py-3 text-xs text-slate-400">
+            <div>
+                <span class="text-amber-400 font-semibold">📅 Yaklaşan:</span> <span id="urgentUpcomingText" class="text-slate-200"></span>
+            </div>
+            <a id="urgentUpcomingLink" href="#" target="_blank" rel="noopener noreferrer" class="shrink-0 text-amber-400 hover:text-amber-300 font-semibold underline"></a>
+        </div>
+    </section>
 
-            <button onclick="switchTab('cv')" data-tab="cv" class="nav-btn flex flex-col items-center justify-center gap-1 py-1.5 rounded-xl transition-all">
-                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 sm:h-6 sm:w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
-                </svg>
-                <span class="text-[11px] sm:text-xs font-semibold">CV Bankası</span>
+    <section id="view-linkler">
+        <div class="flex space-x-1.5 sm:space-x-2 overflow-x-auto pb-2.5 mb-3 w-full hide-scrollbar smooth-scroll snap-x snap-mandatory" id="filterContainer">
+            <button onclick="setFilter('all')" data-cat="all" class="filter-btn active snap-start px-3.5 sm:px-4 py-1.5 sm:py-2 rounded-full bg-blue-600 text-white text-xs sm:text-sm font-semibold whitespace-nowrap transition-all shadow-md shadow-blue-500/20 border border-transparent">Tümü</button>
+            <button onclick="setFilter('Merkezi')" data-cat="Merkezi" class="filter-btn snap-start px-3.5 sm:px-4 py-1.5 sm:py-2 rounded-full bg-slate-900 border border-slate-700/80 text-slate-400 text-xs sm:text-sm font-medium whitespace-nowrap transition-all">Merkezi</button>
+            <button onclick="setFilter('Üniversite')" data-cat="Üniversite" class="filter-btn snap-start px-3.5 sm:px-4 py-1.5 sm:py-2 rounded-full bg-slate-900 border border-slate-700/80 text-slate-400 text-xs sm:text-sm font-medium whitespace-nowrap transition-all">Üniversiteler</button>
+            <button onclick="setFilter('Belediye')" data-cat="Belediye" class="filter-btn snap-start px-3.5 sm:px-4 py-1.5 sm:py-2 rounded-full bg-slate-900 border border-slate-700/80 text-slate-400 text-xs sm:text-sm font-medium whitespace-nowrap transition-all">Belediyeler</button>
+            <button onclick="setFilter('Haber')" data-cat="Haber" class="filter-btn snap-start px-3.5 sm:px-4 py-1.5 sm:py-2 rounded-full bg-slate-900 border border-slate-700/80 text-slate-400 text-xs sm:text-sm font-medium whitespace-nowrap transition-all">Haberler</button>
+            <button onclick="setFilter('Sağlık')" data-cat="Sağlık" class="filter-btn snap-start px-3.5 sm:px-4 py-1.5 sm:py-2 rounded-full bg-slate-900 border border-slate-700/80 text-slate-400 text-xs sm:text-sm font-medium whitespace-nowrap transition-all">Sağlık</button>
+            <button onclick="setFilter('Onaylanmayan Linkler')" data-cat="Onaylanmayan Linkler" class="filter-btn snap-start px-3.5 sm:px-4 py-1.5 sm:py-2 rounded-full bg-slate-900 border border-slate-700/80 text-slate-400 text-xs sm:text-sm font-medium whitespace-nowrap transition-all">Onaylanmayan Linkler</button>
+            <button onclick="setFilter('Yeni Linkler (Kontrol Edilecekler)')" data-cat="Yeni Linkler (Kontrol Edilecekler)" class="filter-btn snap-start px-3.5 sm:px-4 py-1.5 sm:py-2 rounded-full bg-slate-900 border border-slate-700/80 text-slate-400 text-xs sm:text-sm font-medium whitespace-nowrap transition-all">Yeni Linkler</button>
+        </div>
+
+        <ul id="checklist" class="flex flex-col gap-2 sm:gap-2.5 mb-5"></ul>
+
+        <div class="flex gap-3 mb-8">
+            <button onclick="openAllLinks()" class="flex-1 flex items-center justify-center gap-2 bg-blue-600 hover:bg-blue-500 text-white py-3 rounded-xl font-semibold text-[14px] sm:text-[15px] transition-all shadow-lg shadow-blue-500/20 active:scale-[0.98]">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" /></svg>
+                Tümünü Aç
+            </button>
+            <button onclick="resetDaily()" class="flex-1 flex items-center justify-center gap-2 bg-slate-900 border border-slate-700 hover:bg-slate-800 text-slate-300 py-3 rounded-xl font-semibold text-[14px] sm:text-[15px] transition-all active:scale-[0.98]">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-slate-400" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M4 2a1 1 0 011 1v2.101a7.002 7.002 0 0111.601 2.566 1 1 0 11-1.885.666A5.002 5.002 0 005.999 7H9a1 1 0 010 2H4a1 1 0 01-1-1V3a1 1 0 011-1zm.008 9.057a1 1 0 011.276.61A5.002 5.002 0 0014.001 13H11a1 1 0 110-2h5a1 1 0 011 1v5a1 1 0 11-2 0v-2.101a7.002 7.002 0 01-11.601-2.566 1 1 0 01.61-1.276z" clip-rule="evenodd" /></svg>
+                Sıfırla
             </button>
         </div>
-    </nav>
 
-    <script>
-        const STORAGE_KEY = 'izmir_istihdam_daily_tracker';
-        const URGENT_DONE_KEY = 'izmir_urgent_done_jobs_v1';
-        const CV_DONE_KEY = 'izmir_cv_bank_done_v1';
-        const ACTIVE_TAB_KEY = 'izmir_active_tab_v1';
+        <section class="bg-blue-900/10 p-5 rounded-2xl border border-blue-900/40">
+            <h3 class="font-semibold text-blue-400 mb-3 flex items-center gap-2 text-sm sm:text-base">
+                <span class="text-lg">💡</span> Günlük Tarama İpuçları &amp; Notlar
+            </h3>
+            <ul class="text-[13px] sm:text-sm text-blue-200/70 space-y-3 list-disc list-outside ml-4 sm:ml-5">
+                <li>Resmi duyurular genellikle mesai bitimine doğru <strong class="text-blue-200">16:00 - 17:30</strong> arası güncellenir.</li>
+                <li>İzmir'deki Üniversite alımlarında <strong class="text-blue-200">Yedek Liste</strong> duyurularını da mutlaka takip edin (Örn: Bakırçay Üniversitesi).</li>
+                <li><strong class="text-blue-200">Günlük link tikleri gece yarısı sıfırlanır</strong>; CV Bankası ve Acil İlan durumları kalıcıdır.</li>
+                <li>Linkleri düzenlemek, VIP yapmak veya kategori değiştirmek için sadece <strong class="text-amber-300">linkler.js</strong> dosyasını düzenlemeniz yeterlidir.</li>
+            </ul>
+        </section>
+    </section>
 
-        let allLinks = [];
-        let cvBanks = [];
-        let activeTab = sessionStorage.getItem(ACTIVE_TAB_KEY) || 'linkler';
-        let currentFilter = 'all';
+    <section id="view-cv" class="hidden space-y-3.5">
+        <div class="bg-emerald-950/30 border border-emerald-500/25 rounded-2xl p-4 text-xs sm:text-sm text-emerald-200/80 leading-relaxed">
+            <strong class="text-emerald-300">📥 Tek Seferlik Kayıt Havuzları:</strong> Buradaki kurumlara her gün bakmanıza gerek yok. Bir kez kayıt olup CV'nizi bırakın, işaretlediğiniz durumlar <strong class="text-emerald-200">gece yarısı sıfırlanmaz</strong>. E-posta ile CV alan belediye şirketlerinin maillerini tek tıkla kopyalayabilirsiniz.
+        </div>
 
-        let appState = {
-            date: new Date().toLocaleDateString('tr-TR'),
-            checkedItems: []
+        <div id="cvFilterContainer" class="flex space-x-1.5 sm:space-x-2 overflow-x-auto pb-1 w-full hide-scrollbar smooth-scroll snap-x snap-mandatory"></div>
+        <ul id="cvBankList" class="flex flex-col gap-2.5"></ul>
+    </section>
+</main>
+
+<div id="toast" class="fixed bottom-24 left-1/2 -translate-x-1/2 z-50 hidden items-center gap-2 bg-slate-800 text-emerald-300 border border-emerald-500/40 text-xs font-semibold px-4 py-2.5 rounded-full shadow-xl">
+    <span>✓</span>
+    <span id="toastMsg">Kopyalandı</span>
+</div>
+
+<nav id="bottomNav" class="fixed bottom-0 left-0 right-0 z-50 bg-slate-950/92 backdrop-blur-xl border-t border-slate-800/90 safe-bottom">
+    <div class="max-w-4xl mx-auto grid grid-cols-3 px-2 pt-1.5 pb-1">
+        <button onclick="switchTab('linkler')" data-tab="linkler" class="nav-btn flex flex-col items-center justify-center gap-1 py-1.5 rounded-xl transition-all">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 sm:h-6 sm:w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13.828 10.172a4 4 0 00-5.656 0l-4 4a4 4 0 105.656 5.656l1.102-1.101m-.758-4.899a4 4 0 005.656 0l4-4a4 4 0 00-5.656-5.656l-1.1 1.1" />
+            </svg>
+            <span class="text-[11px] sm:text-xs font-semibold">Linkler</span>
+        </button>
+
+        <button onclick="switchTab('acil')" data-tab="acil" class="nav-btn flex flex-col items-center justify-center gap-1 py-1.5 rounded-xl transition-all">
+            <div class="relative">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 sm:h-6 sm:w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 18.657A8 8 0 016.343 7.343S7 9 9 10c0-2 .5-5 2.986-7C14 5 16.09 5.777 17.656 7.343A7.975 7.975 0 0120 13a7.975 7.975 0 01-2.343 5.657z" />
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M9.879 16.121A3 3 0 1012.015 11L11 14H9c0 .768.293 1.536.879 2.121z" />
+                </svg>
+                <span id="navAcilBadge" class="hidden absolute -top-1.5 -right-3 min-w-[18px] h-[18px] px-1 rounded-full bg-amber-500 text-slate-950 text-[10px] font-extrabold flex items-center justify-center leading-none">0</span>
+            </div>
+            <span class="text-[11px] sm:text-xs font-semibold">Acil İlanlar</span>
+        </button>
+
+        <button onclick="switchTab('cv')" data-tab="cv" class="nav-btn flex flex-col items-center justify-center gap-1 py-1.5 rounded-xl transition-all">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 sm:h-6 sm:w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+            </svg>
+            <span class="text-[11px] sm:text-xs font-semibold">CV Bankası</span>
+        </button>
+    </div>
+</nav>
+
+<script>
+    const STORAGE_KEY = 'izmir_istihdam_daily_tracker';
+    const URGENT_STATUS_KEY = 'izmir_urgent_status_v2';
+    const LEGACY_URGENT_KEY = 'izmir_urgent_done_jobs_v1';
+    const CV_STATUS_KEY = 'izmir_cv_bank_status_v2';
+    const LEGACY_CV_KEY = 'izmir_cv_bank_done_v1';
+    const ACTIVE_TAB_KEY = 'izmir_active_tab_v1';
+
+    let allLinks = [];
+    let cvBanks = [];
+    let activeTab = sessionStorage.getItem(ACTIVE_TAB_KEY) || 'linkler';
+    let currentFilter = 'all';
+    let urgentStatusFilter = 'all';
+    let cvStatusFilter = 'all';
+
+    let appState = {
+        date: new Date().toLocaleDateString('tr-TR'),
+        checkedItems: []
+    };
+    let urgentStatuses = {};
+    let cvStatuses = {};
+
+    function escapeHtml(str) {
+        return String(str || '').replace(/[&<>"']/g, s => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[s]));
+    }
+
+    function loadStatusMap(newKey, legacyKey) {
+        try {
+            const raw = localStorage.getItem(newKey);
+            if (raw) {
+                const parsed = JSON.parse(raw);
+                if (parsed && typeof parsed === 'object' && !Array.isArray(parsed)) return parsed;
+            }
+            const legacyRaw = localStorage.getItem(legacyKey);
+            if (legacyRaw) {
+                const legacyArr = JSON.parse(legacyRaw);
+                if (Array.isArray(legacyArr)) {
+                    const migrated = {};
+                    legacyArr.forEach(id => { migrated[id] = 'applied'; });
+                    localStorage.setItem(newKey, JSON.stringify(migrated));
+                    return migrated;
+                }
+            }
+        } catch (e) {}
+        return {};
+    }
+
+    function showToast(msg) {
+        const toast = document.getElementById('toast');
+        document.getElementById('toastMsg').textContent = msg;
+        toast.classList.remove('hidden');
+        toast.classList.add('flex');
+        clearTimeout(window._toastTimer);
+        window._toastTimer = setTimeout(() => {
+            toast.classList.add('hidden');
+            toast.classList.remove('flex');
+        }, 2400);
+    }
+
+    function copyEmail(email) {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(email).then(() => showToast('Kopyalandı: ' + email)).catch(() => showToast(email));
+        } else {
+            showToast(email);
+        }
+    }
+
+    function loadExternalScripts() {
+        const files = ['linkler.js', 'ilanlar1.js', 'ilanlar2.js', 'ilanlar3.js'];
+        const ver = Date.now();
+        let remaining = files.length;
+        const onDone = () => {
+            remaining--;
+            if (remaining === 0) bootstrapApp();
         };
-        let doneUrgentIds = [];
-        let doneCvIds = [];
+        files.forEach(file => {
+            const script = document.createElement('script');
+            script.src = window.location.protocol === 'file:' ? file : `${file}?v=${ver}`;
+            script.onload = onDone;
+            script.onerror = onDone;
+            document.head.appendChild(script);
+        });
+    }
 
-        function escapeHtml(str) {
-            return String(str || '').replace(/[&<>"']/g, s => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[s]));
-        }
-
-        function showToast(msg) {
-            const toast = document.getElementById('toast');
-            document.getElementById('toastMsg').textContent = msg;
-            toast.classList.remove('hidden');
-            toast.classList.add('flex');
-            clearTimeout(window._toastTimer);
-            window._toastTimer = setTimeout(() => {
-                toast.classList.add('hidden');
-                toast.classList.remove('flex');
-            }, 2400);
-        }
-
-        function copyEmail(email) {
-            if (navigator.clipboard && navigator.clipboard.writeText) {
-                navigator.clipboard.writeText(email).then(() => showToast('Kopyalandı: ' + email)).catch(() => showToast(email));
-            } else {
-                showToast(email);
-            }
-        }
-        function loadExternalScripts() {
-            const files = ['linkler.js', 'ilanlar1.js', 'ilanlar2.js', 'ilanlar3.js'];
-            const ver = Date.now();
-            let remaining = files.length;
-            const onDone = () => {
-                remaining--;
-                if (remaining === 0) bootstrapApp();
-            };
-            files.forEach(file => {
-                const script = document.createElement('script');
-                script.src = window.location.protocol === 'file:' ? file : `${file}?v=${ver}`;
-                script.onload = onDone;
-                script.onerror = onDone;
-                document.head.appendChild(script);
-            });
-        }
-
-        function bootstrapApp() {
-            allLinks = Array.isArray(window.TUM_LINKLER) ? window.TUM_LINKLER : [];
-            cvBanks = Array.isArray(window.CV_BANKALARI) ? window.CV_BANKALARI : [];
-            const savedData = localStorage.getItem(STORAGE_KEY);
-            if (savedData) {
-                try {
-                    const parsed = JSON.parse(savedData);
-                    if (parsed.date === appState.date) {
-                        const validIds = allLinks.map(item => item.id);
-                        appState.checkedItems = (parsed.checkedItems || []).filter(id => validIds.includes(id));
-                    } else {
-                        saveDailyState();
-                    }
-                } catch (e) {}
-            } else {
-                saveDailyState();
-            }
-            try { doneUrgentIds = JSON.parse(localStorage.getItem(URGENT_DONE_KEY) || '[]'); } catch (e) { doneUrgentIds = []; }
-            try { doneCvIds = JSON.parse(localStorage.getItem(CV_DONE_KEY) || '[]'); } catch (e) { doneCvIds = []; }
-
-            renderUrgentBanner();
-            renderChecklist();
-            renderCvBanks();
-            switchTab(activeTab, false);
-        }
-        function switchTab(tab, scrollTop = true) {
-            if (!['linkler', 'acil', 'cv'].includes(tab)) tab = 'linkler';
-            activeTab = tab;
-            sessionStorage.setItem(ACTIVE_TAB_KEY, tab);
-
-            document.getElementById('view-acil').classList.toggle('hidden', tab !== 'acil');
-            document.getElementById('view-linkler').classList.toggle('hidden', tab !== 'linkler');
-            document.getElementById('view-cv').classList.toggle('hidden', tab !== 'cv');
-
-            document.querySelectorAll('.nav-btn').forEach(btn => {
-                const isActive = btn.dataset.tab === tab;
-                let activeColors = 'text-amber-400 bg-amber-500/10';
-                if (btn.dataset.tab === 'linkler') activeColors = 'text-blue-400 bg-blue-500/10';
-                if (btn.dataset.tab === 'cv') activeColors = 'text-emerald-400 bg-emerald-500/10';
-                btn.className = `nav-btn flex flex-col items-center justify-center gap-1 py-1.5 rounded-xl transition-all ${isActive ? activeColors : 'text-slate-500 hover:text-slate-300'}`;
-            });
-
-            updateHeader();
-            if (scrollTop) window.scrollTo({ top: 0, behavior: 'instant' });
-        }
-
-        function updateHeader() {
-            const title = document.getElementById('headerTitle');
-            const sub = document.getElementById('headerSubtitle');
-            const stat = document.getElementById('headerStatText');
-            const upd = document.getElementById('headerUpdateBadge');
-            const barWrap = document.getElementById('headerProgressWrap');
-            const bar = document.getElementById('headerProgressBar');
-
-            if (activeTab === 'acil') {
-                const { activeItems } = getProcessedUrgentJobs();
-                title.textContent = 'Acil & Güncel İlanlar';
-                sub.textContent = 'Yapay zeka taramasıyla bulunan, başvurusu süren / yaklaşan ilanlar';
-                stat.textContent = `${activeItems.length} Aktif`;
-                stat.className = 'text-xl sm:text-3xl font-black tracking-tighter text-amber-400 transition-colors';
-                barWrap.classList.add('hidden');
-                if (window.SON_GUNCELLEME) {
-                    upd.textContent = `Güncelleme: ${window.SON_GUNCELLEME}`;
-                    upd.classList.remove('hidden');
+    function bootstrapApp() {
+        allLinks = Array.isArray(window.TUM_LINKLER) ? window.TUM_LINKLER : [];
+        cvBanks = Array.isArray(window.CV_BANKALARI) ? window.CV_BANKALARI : [];
+        const savedData = localStorage.getItem(STORAGE_KEY);
+        if (savedData) {
+            try {
+                const parsed = JSON.parse(savedData);
+                if (parsed.date === appState.date) {
+                    const validIds = allLinks.map(item => item.id);
+                    appState.checkedItems = (parsed.checkedItems || []).filter(id => validIds.includes(id));
                 } else {
-                    upd.classList.add('hidden');
+                    saveDailyState();
                 }
-            } else if (activeTab === 'linkler') {
-                const total = allLinks.length;
-                const checked = appState.checkedItems.length;
-                const pct = total === 0 ? 0 : Math.round((checked / total) * 100);
-                title.textContent = 'İlerleme Durumu';
-                sub.textContent = 'İlanları kaçırmamak için tüm sekmeleri kontrol edin';
-                stat.textContent = `${checked}/${total}`;
-                upd.classList.add('hidden');
-                barWrap.classList.remove('hidden');
-                bar.style.width = `${pct}%`;
+            } catch (e) {}
+        } else {
+            saveDailyState();
+        }
+        urgentStatuses = loadStatusMap(URGENT_STATUS_KEY, LEGACY_URGENT_KEY);
+        cvStatuses = loadStatusMap(CV_STATUS_KEY, LEGACY_CV_KEY);
 
-                if (pct === 100) {
-                    bar.className = 'h-full bg-emerald-500 transition-all duration-700 ease-out relative';
-                    stat.className = 'text-2xl sm:text-3xl font-black tracking-tighter text-emerald-500 transition-colors';
-                } else if (pct > 0) {
-                    bar.className = 'h-full bg-blue-500 transition-all duration-700 ease-out relative';
-                    stat.className = 'text-2xl sm:text-3xl font-black tracking-tighter text-blue-500 transition-colors';
-                } else {
-                    bar.className = 'h-full bg-slate-700 transition-all duration-700 ease-out relative';
-                    stat.className = 'text-2xl sm:text-3xl font-black tracking-tighter text-slate-500 transition-colors';
-                }
-            } else if (activeTab === 'cv') {
-                const total = cvBanks.length;
-                const validDone = doneCvIds.filter(id => cvBanks.some(c => c.id === id)).length;
-                const pct = total === 0 ? 0 : Math.round((validDone / total) * 100);
-                title.textContent = 'CV Bankası & Havuzlar';
-                sub.textContent = '1 kez kayıt olun, tikleriniz gece yarısı sıfırlanmaz';
-                stat.textContent = `${validDone}/${total}`;
+        renderUrgentBanner();
+        renderChecklist();
+        renderCvBanks();
+        switchTab(activeTab, false);
+    }
+
+    function switchTab(tab, scrollTop = true) {
+        if (!['linkler', 'acil', 'cv'].includes(tab)) tab = 'linkler';
+        activeTab = tab;
+        sessionStorage.setItem(ACTIVE_TAB_KEY, tab);
+
+        document.getElementById('view-acil').classList.toggle('hidden', tab !== 'acil');
+        document.getElementById('view-linkler').classList.toggle('hidden', tab !== 'linkler');
+        document.getElementById('view-cv').classList.toggle('hidden', tab !== 'cv');
+
+        document.querySelectorAll('.nav-btn').forEach(btn => {
+            const isActive = btn.dataset.tab === tab;
+            let activeColors = 'text-amber-400 bg-amber-500/10';
+            if (btn.dataset.tab === 'linkler') activeColors = 'text-blue-400 bg-blue-500/10';
+            if (btn.dataset.tab === 'cv') activeColors = 'text-emerald-400 bg-emerald-500/10';
+            btn.className = `nav-btn flex flex-col items-center justify-center gap-1 py-1.5 rounded-xl transition-all ${isActive ? activeColors : 'text-slate-500 hover:text-slate-300'}`;
+        });
+
+        updateHeader();
+        if (scrollTop) window.scrollTo({ top: 0, behavior: 'instant' });
+    }
+
+    function updateHeader() {
+        const title = document.getElementById('headerTitle');
+        const sub = document.getElementById('headerSubtitle');
+        const stat = document.getElementById('headerStatText');
+        const upd = document.getElementById('headerUpdateBadge');
+        const barWrap = document.getElementById('headerProgressWrap');
+        const bar = document.getElementById('headerProgressBar');
+
+        if (activeTab === 'acil') {
+            const { activeItems } = getProcessedUrgentJobs();
+            const relevantActive = activeItems.filter(x => urgentStatuses[x.jobId] !== 'not_for_me');
+            title.textContent = 'Acil & Güncel İlanlar';
+            sub.textContent = 'Yapay zeka taramasıyla bulunan, başvurusu süren / yaklaşan ilanlar';
+            stat.textContent = `${relevantActive.length} Aktif`;
+            stat.className = 'text-xl sm:text-3xl font-black tracking-tighter text-amber-400 transition-colors';
+            barWrap.classList.add('hidden');
+            if (window.SON_GUNCELLEME) {
+                upd.textContent = `Güncelleme: ${window.SON_GUNCELLEME}`;
+                upd.classList.remove('hidden');
+            } else {
                 upd.classList.add('hidden');
-                barWrap.classList.remove('hidden');
-                bar.style.width = `${pct}%`;
+            }
+        } else if (activeTab === 'linkler') {
+            const total = allLinks.length;
+            const checked = appState.checkedItems.length;
+            const pct = total === 0 ? 0 : Math.round((checked / total) * 100);
+            title.textContent = 'İlerleme Durumu';
+            sub.textContent = 'İlanları kaçırmamak için tüm sekmeleri kontrol edin';
+            stat.textContent = `${checked}/${total}`;
+            upd.classList.add('hidden');
+            barWrap.classList.remove('hidden');
+            bar.style.width = `${pct}%`;
+
+            if (pct === 100) {
                 bar.className = 'h-full bg-emerald-500 transition-all duration-700 ease-out relative';
-                stat.className = `text-2xl sm:text-3xl font-black tracking-tighter ${validDone > 0 ? 'text-emerald-400' : 'text-slate-500'} transition-colors`;
+                stat.className = 'text-2xl sm:text-3xl font-black tracking-tighter text-emerald-500 transition-colors';
+            } else if (pct > 0) {
+                bar.className = 'h-full bg-blue-500 transition-all duration-700 ease-out relative';
+                stat.className = 'text-2xl sm:text-3xl font-black tracking-tighter text-blue-500 transition-colors';
+            } else {
+                bar.className = 'h-full bg-slate-700 transition-all duration-700 ease-out relative';
+                stat.className = 'text-2xl sm:text-3xl font-black tracking-tighter text-slate-500 transition-colors';
             }
+        } else if (activeTab === 'cv') {
+            const eligible = cvBanks.filter(c => cvStatuses[c.id] !== 'not_for_me');
+            const total = eligible.length;
+            const appliedCount = eligible.filter(c => cvStatuses[c.id] === 'applied').length;
+            const pct = total === 0 ? 0 : Math.round((appliedCount / total) * 100);
+            title.textContent = 'CV Bankası & Havuzlar';
+            sub.textContent = '1 kez kayıt olun, durumlarınız gece yarısı sıfırlanmaz';
+            stat.textContent = `${appliedCount}/${total}`;
+            upd.classList.add('hidden');
+            barWrap.classList.remove('hidden');
+            bar.style.width = `${pct}%`;
+            bar.className = 'h-full bg-emerald-500 transition-all duration-700 ease-out relative';
+            stat.className = `text-2xl sm:text-3xl font-black tracking-tighter ${appliedCount > 0 ? 'text-emerald-400' : 'text-slate-500'} transition-colors`;
         }
-        function parseIsoDateLocal(isoStr) {
-            if (!isoStr || typeof isoStr !== 'string') return null;
-            const m = isoStr.trim().match(/^(\d{4})-(\d{2})-(\d{2})$/);
-            if (!m) return null;
-            return new Date(Number(m[1]), Number(m[2]) - 1, Number(m[3]));
+    }
+
+    function renderStatusButtons(type, id, currentStatus) {
+        const fnName = type === 'urgent' ? 'setUrgentStatus' : 'setCvStatus';
+        const safeId = escapeHtml(id);
+        const options = [
+            {
+                key: 'planned',
+                label: 'Başvuracağım',
+                icon: '📌',
+                activeCls: 'bg-sky-500/20 text-sky-300 border-sky-500/50 shadow-sm shadow-sky-500/10',
+                idleCls: 'bg-slate-800/70 text-slate-400 border-slate-700/70 hover:text-sky-300 hover:border-sky-500/35'
+            },
+            {
+                key: 'applied',
+                label: 'Başvurdum',
+                icon: '✓',
+                activeCls: 'bg-emerald-500/20 text-emerald-300 border-emerald-500/50 shadow-sm shadow-emerald-500/10',
+                idleCls: 'bg-slate-800/70 text-slate-400 border-slate-700/70 hover:text-emerald-300 hover:border-emerald-500/35'
+            },
+            {
+                key: 'not_for_me',
+                label: 'Bana Göre Değil',
+                icon: '✕',
+                activeCls: 'bg-rose-500/15 text-rose-300 border-rose-500/45',
+                idleCls: 'bg-slate-800/70 text-slate-400 border-slate-700/70 hover:text-rose-300 hover:border-rose-500/35'
+            }
+        ];
+
+        return `
+            <div class="grid grid-cols-3 gap-1.5 pt-2.5 mt-2.5 border-t border-slate-800/70">
+                ${options.map(opt => {
+                    const isSelected = currentStatus === opt.key;
+                    return `
+                        <button type="button" onclick="${fnName}('${safeId}', '${opt.key}')" class="px-2 py-1.5 rounded-xl border text-[11px] sm:text-xs font-semibold transition-all active:scale-[0.97] flex items-center justify-center gap-1 truncate ${isSelected ? opt.activeCls : opt.idleCls}">
+                            <span>${opt.icon}</span>
+                            <span class="truncate">${opt.label}</span>
+                        </button>
+                    `;
+                }).join('')}
+            </div>
+        `;
+    }
+
+    function renderStatusFilterBar(containerId, currentVal, counts, accentClass, fnName) {
+        const container = document.getElementById(containerId);
+        const tabs = [
+            { key: 'all', label: `Tümü (${counts.all})` },
+            { key: 'pending', label: `Bekleyen (${counts.pending})` },
+            { key: 'planned', label: `Başvuracağım (${counts.planned})` },
+            { key: 'applied', label: `Başvurdum (${counts.applied})` },
+            { key: 'not_for_me', label: `Bana Göre Değil (${counts.not_for_me})` }
+        ];
+
+        container.innerHTML = tabs.map(t => {
+            const isActive = currentVal === t.key;
+            const cls = isActive
+                ? `${accentClass} text-white font-semibold border-transparent shadow-md`
+                : 'bg-slate-900 border-slate-700/80 text-slate-400 hover:text-slate-200 font-medium';
+            return `<button type="button" onclick="${fnName}('${t.key}')" class="snap-start px-3.5 py-1.5 rounded-full text-xs sm:text-sm whitespace-nowrap transition-all border ${cls}">${t.label}</button>`;
+        }).join('');
+    }
+
+    function parseIsoDateLocal(isoStr) {
+        if (!isoStr || typeof isoStr !== 'string') return null;
+        const m = isoStr.trim().match(/^(\d{4})-(\d{2})-(\d{2})$/);
+        if (!m) return null;
+        return new Date(Number(m[1]), Number(m[2]) - 1, Number(m[3]));
+    }
+
+    function getJobDateStatus(j) {
+        const now = new Date();
+        const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+        const end = parseIsoDateLocal(j.bitis);
+        const start = parseIsoDateLocal(j.baslangic);
+
+        if (end) {
+            const diffEnd = Math.round((end - today) / 86400000);
+            if (diffEnd < 0) {
+                return { expired: true, sortGroup: 3, sortVal: Math.abs(diffEnd), badgeText: '⛔ Süresi Doldu', badgeClass: 'bg-slate-800 text-slate-500 border border-slate-700' };
+            }
+            if (start) {
+                const diffStart = Math.round((start - today) / 86400000);
+                if (diffStart > 0) {
+                    return { expired: false, sortGroup: 1, sortVal: diffStart, badgeText: diffStart === 1 ? '🔔 Yarın Açılıyor' : `📅 ${diffStart} Gün Sonra Açılıyor`, badgeClass: 'bg-cyan-500/15 text-cyan-300 border border-cyan-500/35' };
+                }
+            }
+            if (diffEnd === 0) return { expired: false, sortGroup: 0, sortVal: 0, badgeText: '🔥 BUGÜN SON GÜN!', badgeClass: 'bg-rose-600/30 text-rose-200 border border-rose-500/60 animate-pulse' };
+            if (diffEnd === 1) return { expired: false, sortGroup: 0, sortVal: 1, badgeText: '🔥 Yarın Son Gün!', badgeClass: 'bg-rose-500/20 text-rose-300 border border-rose-500/40' };
+            if (diffEnd <= 3) return { expired: false, sortGroup: 0, sortVal: diffEnd, badgeText: `⏳ Son ${diffEnd} Gün`, badgeClass: 'bg-amber-500/20 text-amber-300 border border-amber-500/40' };
+            return { expired: false, sortGroup: 0, sortVal: diffEnd, badgeText: `🕒 ${diffEnd} Gün Kaldı`, badgeClass: 'bg-emerald-500/15 text-emerald-300 border border-emerald-500/30' };
         }
 
-        function getJobDateStatus(j) {
-            const now = new Date();
-            const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
-            const end = parseIsoDateLocal(j.bitis);
-            const start = parseIsoDateLocal(j.baslangic);
+        const prio = { high: 0, medium: 1, normal: 2 };
+        return { expired: false, sortGroup: 2, sortVal: prio[j.aciliyet] ?? 2, badgeText: '', badgeClass: '' };
+    }
 
-            if (end) {
-                const diffEnd = Math.round((end - today) / 86400000);
-                if (diffEnd < 0) {
-                    return { expired: true, sortGroup: 3, sortVal: Math.abs(diffEnd), badgeText: '⛔ Süresi Doldu', badgeClass: 'bg-slate-800 text-slate-500 border border-slate-700' };
-                }
-                if (start) {
-                    const diffStart = Math.round((start - today) / 86400000);
-                    if (diffStart > 0) {
-                        return { expired: false, sortGroup: 1, sortVal: diffStart, badgeText: diffStart === 1 ? '🔔 Yarın Açılıyor' : `📅 ${diffStart} Gün Sonra Açılıyor`, badgeClass: 'bg-cyan-500/15 text-cyan-300 border border-cyan-500/35' };
-                    }
-                }
-                if (diffEnd === 0) return { expired: false, sortGroup: 0, sortVal: 0, badgeText: '🔥 BUGÜN SON GÜN!', badgeClass: 'bg-rose-600/30 text-rose-200 border border-rose-500/60 animate-pulse' };
-                if (diffEnd === 1) return { expired: false, sortGroup: 0, sortVal: 1, badgeText: '🔥 Yarın Son Gün!', badgeClass: 'bg-rose-500/20 text-rose-300 border border-rose-500/40' };
-                if (diffEnd <= 3) return { expired: false, sortGroup: 0, sortVal: diffEnd, badgeText: `⏳ Son ${diffEnd} Gün`, badgeClass: 'bg-amber-500/20 text-amber-300 border border-amber-500/40' };
-                return { expired: false, sortGroup: 0, sortVal: diffEnd, badgeText: `🕒 ${diffEnd} Gün Kaldı`, badgeClass: 'bg-emerald-500/15 text-emerald-300 border border-emerald-500/30' };
+    function getProcessedUrgentJobs() {
+        const rawJobs = [
+            ...(Array.isArray(window.GUNCEL_ILANLAR) ? window.GUNCEL_ILANLAR : []),
+            ...(Array.isArray(window.ILANLAR_1) ? window.ILANLAR_1 : []),
+            ...(Array.isArray(window.ILANLAR_2) ? window.ILANLAR_2 : []),
+            ...(Array.isArray(window.ILANLAR_3) ? window.ILANLAR_3 : [])
+        ];
+        const enriched = rawJobs.map((j, idx) => ({
+            j,
+            idx,
+            jobId: j.id || ('ilan_' + idx),
+            st: getJobDateStatus(j)
+        }));
+        enriched.sort((a, b) => {
+            const aNot = urgentStatuses[a.jobId] === 'not_for_me' ? 1 : 0;
+            const bNot = urgentStatuses[b.jobId] === 'not_for_me' ? 1 : 0;
+            if (!a.st.expired && !b.st.expired && aNot !== bNot) return aNot - bNot;
+            return (a.st.sortGroup - b.st.sortGroup) || (a.st.sortVal - b.st.sortVal);
+        });
+        return {
+            enriched,
+            activeItems: enriched.filter(x => !x.st.expired),
+            expiredItems: enriched.filter(x => x.st.expired)
+        };
+    }
+
+    function setUrgentStatus(id, status) {
+        if (urgentStatuses[id] === status) {
+            delete urgentStatuses[id];
+        } else {
+            urgentStatuses[id] = status;
+        }
+        localStorage.setItem(URGENT_STATUS_KEY, JSON.stringify(urgentStatuses));
+        renderUrgentBanner();
+    }
+
+    function setUrgentStatusFilter(val) {
+        urgentStatusFilter = val;
+        renderUrgentBanner();
+    }
+
+    function renderUrgentJobCard(item) {
+        const { j, jobId, st } = item;
+        const userStatus = urgentStatuses[jobId] || '';
+        const isApplied = userStatus === 'applied';
+        const isPlanned = userStatus === 'planned';
+        const isNotForMe = userStatus === 'not_for_me';
+        const isMuted = isNotForMe || st.expired;
+
+        let borderStyle = 'border-slate-800/90 bg-slate-900/85';
+        if (isMuted) {
+            borderStyle = 'border-slate-800/45 bg-slate-900/35 opacity-55';
+        } else if (isApplied) {
+            borderStyle = 'border-emerald-500/40 bg-emerald-950/15';
+        } else if (isPlanned) {
+            borderStyle = 'border-sky-500/50 bg-sky-950/15 shadow-sm shadow-sky-500/10';
+        } else if (st.sortGroup === 0 && st.sortVal <= 1) {
+            borderStyle = 'border-rose-500/45 bg-slate-900/95 shadow-sm shadow-rose-500/10';
+        } else if (j.aciliyet === 'high') {
+            borderStyle = 'border-amber-500/40 bg-slate-900/90';
+        }
+
+        const fallbackPill = j.aciliyet === 'high'
+            ? 'bg-rose-500/20 text-rose-300 border border-rose-500/35'
+            : (j.aciliyet === 'medium' ? 'bg-amber-500/15 text-amber-300 border border-amber-500/30' : 'bg-blue-500/15 text-blue-300 border border-blue-500/30');
+        const primaryBadge = st.badgeText
+            ? `<span class="px-2 py-0.5 rounded-md text-[10px] sm:text-[11px] font-bold ${st.badgeClass}">${st.badgeText}</span>`
+            : `<span class="px-2 py-0.5 rounded-md text-[10px] sm:text-[11px] font-bold ${fallbackPill}">${escapeHtml(j.sonTarih)}</span>`;
+        const rightDate = st.badgeText ? `<span class="text-[11px] font-medium text-slate-400 shrink-0">${escapeHtml(j.sonTarih)}</span>` : '';
+        const cleanKanal = j.kanalLabel ? `<span class="text-slate-500 font-normal"> • ${escapeHtml(j.kanalLabel)}</span>` : '';
+
+        return `
+            <div class="rounded-2xl border ${borderStyle} px-3.5 py-3 sm:px-4 sm:py-3.5 transition-all">
+                <div class="flex items-center justify-between gap-2 pb-2 mb-2 border-b border-slate-800/70">
+                    ${primaryBadge}
+                    ${rightDate}
+                </div>
+                <div class="flex items-center gap-3">
+                    <a href="${escapeHtml(j.link)}" target="_blank" rel="noopener noreferrer" class="flex-1 min-w-0 block group">
+                        <div class="text-[11px] sm:text-xs font-semibold ${isMuted ? 'text-slate-500' : 'text-amber-400/90'} leading-snug">
+                            ${escapeHtml(j.kurum)}${cleanKanal}
+                        </div>
+                        <h3 class="text-[14px] sm:text-[15px] font-semibold sm:font-bold leading-snug mt-0.5 ${isNotForMe || st.expired ? 'line-through text-slate-500' : (isApplied ? 'text-emerald-200/90' : 'text-slate-100 group-hover:text-amber-300')} transition-colors">${escapeHtml(j.pozisyon)}</h3>
+                        <p class="text-[12px] sm:text-[13px] ${isMuted ? 'text-slate-600' : 'text-slate-400'} leading-snug mt-1">${escapeHtml(j.sartlar)}</p>
+                    </a>
+                    <a href="${escapeHtml(j.link)}" target="_blank" rel="noopener noreferrer" aria-label="İlanı Aç" class="shrink-0 w-9 h-9 sm:w-auto sm:h-auto sm:px-3.5 sm:py-2 rounded-xl flex items-center justify-center gap-1.5 border transition-all active:scale-95 ${isMuted ? 'bg-slate-800/50 text-slate-500 border-transparent' : 'bg-amber-500/15 hover:bg-amber-500 text-amber-300 hover:text-slate-950 border-amber-500/35'}">
+                        <span class="hidden sm:inline text-xs font-semibold">Aç</span>
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" /></svg>
+                    </a>
+                </div>
+                ${st.expired ? '' : renderStatusButtons('urgent', jobId, userStatus)}
+            </div>
+        `;
+    }
+
+    function renderUrgentBanner() {
+        const { enriched, activeItems, expiredItems } = getProcessedUrgentJobs();
+
+        const relevantActiveCount = activeItems.filter(x => urgentStatuses[x.jobId] !== 'not_for_me').length;
+        const navBadge = document.getElementById('navAcilBadge');
+        if (relevantActiveCount > 0) {
+            navBadge.textContent = relevantActiveCount;
+            navBadge.classList.remove('hidden');
+        } else {
+            navBadge.classList.add('hidden');
+        }
+
+        const counts = {
+            all: activeItems.length,
+            pending: activeItems.filter(x => !urgentStatuses[x.jobId]).length,
+            planned: activeItems.filter(x => urgentStatuses[x.jobId] === 'planned').length,
+            applied: activeItems.filter(x => urgentStatuses[x.jobId] === 'applied').length,
+            not_for_me: activeItems.filter(x => urgentStatuses[x.jobId] === 'not_for_me').length
+        };
+        renderStatusFilterBar('urgentFilterContainer', urgentStatusFilter, counts, 'bg-amber-600 shadow-amber-500/20', 'setUrgentStatusFilter');
+
+        const filteredActive = activeItems.filter(x => {
+            const st = urgentStatuses[x.jobId] || '';
+            if (urgentStatusFilter === 'all') return true;
+            if (urgentStatusFilter === 'pending') return !st;
+            return st === urgentStatusFilter;
+        });
+
+        const upcomingBox = document.getElementById('urgentUpcomingBox');
+        if (window.YAKLASAN_BEKLENTI && window.YAKLASAN_BEKLENTI.metin) {
+            document.getElementById('urgentUpcomingText').textContent = window.YAKLASAN_BEKLENTI.metin;
+            const upLink = document.getElementById('urgentUpcomingLink');
+            if (window.YAKLASAN_BEKLENTI.link) {
+                upLink.href = window.YAKLASAN_BEKLENTI.link;
+                upLink.textContent = window.YAKLASAN_BEKLENTI.linkMetni || 'Detay ↗';
+                upLink.classList.remove('hidden');
+            } else {
+                upLink.classList.add('hidden');
+            }
+            upcomingBox.classList.remove('hidden');
+            upcomingBox.classList.add('flex');
+        } else {
+            upcomingBox.classList.add('hidden');
+            upcomingBox.classList.remove('flex');
+        }
+
+        const container = document.getElementById('urgentCardsContainer');
+        if (enriched.length === 0) {
+            container.innerHTML = '<div class="text-center py-6 text-xs text-slate-400 bg-slate-950/60 rounded-xl border border-slate-800">Şu an acil ilan eklenmemiş (<code>ilanlar1.js / ilanlar2.js / ilanlar3.js</code> dosyalarını kontrol edin).</div>';
+            updateHeader();
+            return;
+        }
+
+        let htmlOut = filteredActive.length > 0
+            ? filteredActive.map(x => renderUrgentJobCard(x)).join('')
+            : '<div class="text-center py-6 text-xs text-slate-400 bg-slate-900/60 rounded-2xl border border-slate-800">Bu filtrede gösterilecek ilan bulunmuyor.</div>';
+
+        if (expiredItems.length > 0 && urgentStatusFilter === 'all') {
+            htmlOut += `
+                <details class="mt-1 rounded-xl border border-slate-800/80 bg-slate-950/40">
+                    <summary class="cursor-pointer select-none px-3.5 py-2.5 text-xs font-semibold text-slate-500 hover:text-slate-300 flex items-center justify-between">
+                        <span>⛔ Süresi Dolmuş İlanlar (${expiredItems.length}) — Otomatik Ayrıldı</span>
+                        <span class="text-[11px] font-normal">Göster / Gizle</span>
+                    </summary>
+                    <div class="p-2.5 pt-0 flex flex-col gap-2">
+                        ${expiredItems.map(x => renderUrgentJobCard(x)).join('')}
+                    </div>
+                </details>
+            `;
+        }
+
+        container.innerHTML = htmlOut;
+        updateHeader();
+    }
+
+    function saveDailyState() {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(appState));
+        updateHeader();
+    }
+
+    function toggleCheck(id) {
+        if (appState.checkedItems.includes(id)) appState.checkedItems = appState.checkedItems.filter(item => item !== id);
+        else appState.checkedItems.push(id);
+        saveDailyState();
+        renderChecklist();
+    }
+
+    function visitLink(id) {
+        if (!appState.checkedItems.includes(id)) {
+            appState.checkedItems.push(id);
+            saveDailyState();
+            renderChecklist();
+        }
+    }
+
+    function openAllLinks() {
+        const linksToOpen = currentFilter === 'all' ? allLinks : allLinks.filter(item => item.cat === currentFilter);
+        if (linksToOpen.length > 25 && !confirm(`${linksToOpen.length} adet link aynı anda yeni sekmede açılacak. Tarayıcınız yavaşlayabilir, devam etmek istiyor musunuz?`)) return;
+        linksToOpen.forEach(item => {
+            window.open(item.url, '_blank');
+            if (!appState.checkedItems.includes(item.id)) appState.checkedItems.push(item.id);
+        });
+        saveDailyState();
+        renderChecklist();
+    }
+
+    function resetDaily() {
+        appState.checkedItems = [];
+        saveDailyState();
+        renderChecklist();
+    }
+
+    function setFilter(cat) {
+        currentFilter = cat;
+        document.querySelectorAll('.filter-btn').forEach(btn => {
+            if (btn.dataset.cat === cat) {
+                btn.className = "filter-btn active snap-start px-3.5 sm:px-4 py-1.5 sm:py-2 rounded-full bg-blue-600 text-white text-xs sm:text-sm font-semibold whitespace-nowrap transition-all shadow-md shadow-blue-500/20 border border-transparent";
+            } else {
+                btn.className = "filter-btn snap-start px-3.5 sm:px-4 py-1.5 sm:py-2 rounded-full bg-slate-900 border border-slate-700/80 text-slate-400 text-xs sm:text-sm font-medium whitespace-nowrap transition-all";
+            }
+        });
+        renderChecklist();
+    }
+
+    function getCategoryBadge(cat) {
+        switch (cat) {
+            case 'Merkezi': return 'bg-red-500/10 text-red-400 border border-red-500/20';
+            case 'Üniversite': return 'bg-blue-500/10 text-blue-400 border border-blue-500/20';
+            case 'Sağlık': return 'bg-emerald-500/10 text-emerald-400 border border-emerald-500/20';
+            case 'Belediye': return 'bg-purple-500/10 text-purple-400 border border-purple-500/20';
+            case 'Haber': return 'bg-orange-500/10 text-orange-400 border border-orange-500/20';
+            case 'Onaylanmayan Linkler': return 'bg-cyan-500/10 text-cyan-400 border border-cyan-500/20';
+            case 'Yeni Linkler (Kontrol Edilecekler)': return 'bg-amber-500/10 text-amber-400 border border-amber-500/20';
+            default: return 'bg-slate-800 text-slate-300 border border-slate-700';
+        }
+    }
+
+    function createListItem(item) {
+        const isChecked = appState.checkedItems.includes(item.id);
+        const isImportant = Boolean(item.vip);
+        const li = document.createElement('li');
+
+        const normalClass = isImportant
+            ? 'bg-slate-900/95 border-yellow-500/60 shadow-sm shadow-yellow-500/10'
+            : 'bg-slate-900/85 border-slate-800/90 hover:border-slate-700';
+        const checkedClass = isImportant
+            ? 'bg-slate-900/35 border-yellow-500/25 opacity-60'
+            : 'bg-slate-900/35 border-slate-800/40 opacity-55';
+
+        li.className = `px-3.5 py-3 sm:px-4 sm:py-3.5 rounded-2xl flex items-center gap-3 transition-all duration-200 border ${isChecked ? checkedClass : normalClass}`;
+
+        const normalText = isImportant ? 'text-yellow-300' : 'text-slate-100';
+        const shortCat = item.cat === 'Yeni Linkler (Kontrol Edilecekler)' ? 'Yeni' : item.cat;
+        const vipPill = isImportant ? `<span class="px-1.5 py-0.5 rounded text-[9px] sm:text-[10px] font-bold bg-yellow-500/15 text-yellow-400 border border-yellow-500/30">⭐ VIP</span>` : '';
+
+        li.innerHTML = `
+            <div class="shrink-0 flex items-center">
+                <input type="checkbox" id="cb_${escapeHtml(item.id)}" class="checkbox-custom" ${isChecked ? 'checked' : ''} onchange="toggleCheck('${escapeHtml(item.id)}')">
+            </div>
+            <a href="${escapeHtml(item.url)}" target="_blank" rel="noopener noreferrer" onclick="visitLink('${escapeHtml(item.id)}')" class="flex-1 min-w-0 block group">
+                <div class="flex items-center gap-1.5 mb-0.5">
+                    ${vipPill}
+                    <span class="px-1.5 py-0.5 rounded text-[9px] sm:text-[10px] font-bold tracking-wider uppercase ${getCategoryBadge(item.cat)} ${isChecked ? 'opacity-50' : ''}">${escapeHtml(shortCat)}</span>
+                </div>
+                <h3 class="font-semibold sm:font-bold text-[14px] sm:text-[15px] leading-snug ${isChecked ? 'text-slate-500 line-through' : normalText} group-hover:text-blue-400 transition-colors">${escapeHtml(item.name)}</h3>
+                <p class="text-[12px] sm:text-[13px] leading-snug mt-0.5 line-clamp-2 ${isChecked ? 'text-slate-600' : 'text-slate-400'}">${escapeHtml(item.unit)}</p>
+            </a>
+            <a href="${escapeHtml(item.url)}" target="_blank" rel="noopener noreferrer" onclick="visitLink('${escapeHtml(item.id)}')" aria-label="Siteyi Aç" class="shrink-0 w-9 h-9 sm:w-auto sm:h-auto sm:px-3.5 sm:py-2 rounded-xl flex items-center justify-center gap-1.5 border transition-all active:scale-95 ${isChecked ? 'bg-slate-800/40 text-slate-500 border-transparent' : 'bg-slate-800/90 hover:bg-blue-600 text-blue-400 hover:text-white border-slate-700/80'}">
+                <span class="hidden sm:inline text-xs font-semibold">Aç</span>
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" /></svg>
+            </a>
+        `;
+        return li;
+    }
+
+    function renderChecklist() {
+        const container = document.getElementById('checklist');
+        container.innerHTML = '';
+
+        const filteredLinks = currentFilter === 'all' ? allLinks : allLinks.filter(item => item.cat === currentFilter);
+        if (filteredLinks.length === 0) {
+            container.innerHTML = '<li class="p-8 text-center text-slate-500 text-sm font-medium bg-slate-900 rounded-2xl border border-slate-800">Bu kategoride kurum bulunamadı (<code>linkler.js</code> dosyasını kontrol edin).</li>';
+            updateHeader();
+            return;
+        }
+
+        let unapprovedHeaderAdded = false;
+        let newLinksHeaderAdded = false;
+
+        filteredLinks.forEach(item => {
+            if (currentFilter === 'all' && item.cat === 'Onaylanmayan Linkler' && !unapprovedHeaderAdded) {
+                const headerLi = document.createElement('li');
+                headerLi.className = "pt-6 pb-2";
+                headerLi.innerHTML = `<div class="flex items-center gap-3"><h2 class="text-lg sm:text-xl font-bold text-cyan-400 tracking-tight">Onaylanmayan Linkler</h2><div class="h-px bg-slate-800 flex-1"></div></div>`;
+                container.appendChild(headerLi);
+                unapprovedHeaderAdded = true;
+            }
+            if (currentFilter === 'all' && item.cat === 'Yeni Linkler (Kontrol Edilecekler)' && !newLinksHeaderAdded) {
+                const headerLi = document.createElement('li');
+                headerLi.className = "pt-6 pb-2";
+                headerLi.innerHTML = `<div class="flex items-center gap-3"><h2 class="text-lg sm:text-xl font-bold text-amber-400 tracking-tight">Yeni Linkler (Kontrol Edilecekler)</h2><div class="h-px bg-slate-800 flex-1"></div></div>`;
+                container.appendChild(headerLi);
+                newLinksHeaderAdded = true;
+            }
+            container.appendChild(createListItem(item));
+        });
+
+        updateHeader();
+    }
+
+    function setCvStatus(id, status) {
+        if (cvStatuses[id] === status) {
+            delete cvStatuses[id];
+        } else {
+            cvStatuses[id] = status;
+        }
+        localStorage.setItem(CV_STATUS_KEY, JSON.stringify(cvStatuses));
+        renderCvBanks();
+        updateHeader();
+    }
+
+    function setCvStatusFilter(val) {
+        cvStatusFilter = val;
+        renderCvBanks();
+    }
+
+    function renderCvBanks() {
+        const container = document.getElementById('cvBankList');
+
+        const counts = {
+            all: cvBanks.length,
+            pending: cvBanks.filter(c => !cvStatuses[c.id]).length,
+            planned: cvBanks.filter(c => cvStatuses[c.id] === 'planned').length,
+            applied: cvBanks.filter(c => cvStatuses[c.id] === 'applied').length,
+            not_for_me: cvBanks.filter(c => cvStatuses[c.id] === 'not_for_me').length
+        };
+        renderStatusFilterBar('cvFilterContainer', cvStatusFilter, counts, 'bg-emerald-600 shadow-emerald-500/20', 'setCvStatusFilter');
+
+        if (cvBanks.length === 0) {
+            container.innerHTML = '<li class="p-8 text-center text-slate-500 text-sm bg-slate-900 rounded-2xl border border-slate-800">CV Bankası listesi bulunamadı (<code>linkler.js</code> dosyasını kontrol edin).</li>';
+            return;
+        }
+
+        const sorted = [...cvBanks].sort((a, b) => {
+            const aNot = cvStatuses[a.id] === 'not_for_me' ? 1 : 0;
+            const bNot = cvStatuses[b.id] === 'not_for_me' ? 1 : 0;
+            return aNot - bNot;
+        });
+
+        const filtered = sorted.filter(item => {
+            const st = cvStatuses[item.id] || '';
+            if (cvStatusFilter === 'all') return true;
+            if (cvStatusFilter === 'pending') return !st;
+            return st === cvStatusFilter;
+        });
+
+        if (filtered.length === 0) {
+            container.innerHTML = '<li class="p-6 text-center text-slate-400 text-xs bg-slate-900/60 rounded-2xl border border-slate-800">Bu filtrede kayıt bulunmuyor.</li>';
+            return;
+        }
+
+        container.innerHTML = filtered.map(item => {
+            const userStatus = cvStatuses[item.id] || '';
+            const isApplied = userStatus === 'applied';
+            const isPlanned = userStatus === 'planned';
+            const isNotForMe = userStatus === 'not_for_me';
+
+            let cardCls = 'bg-slate-900/85 border-slate-800/90 hover:border-emerald-500/40';
+            if (isNotForMe) {
+                cardCls = 'bg-slate-900/35 border-slate-800/45 opacity-55';
+            } else if (isApplied) {
+                cardCls = 'bg-emerald-950/15 border-emerald-500/40';
+            } else if (isPlanned) {
+                cardCls = 'bg-sky-950/15 border-sky-500/50 shadow-sm shadow-sky-500/10';
             }
 
-            const prio = { high: 0, medium: 1, normal: 2 };
-            return { expired: false, sortGroup: 2, sortVal: prio[j.aciliyet] ?? 2, badgeText: '', badgeClass: '' };
-        }
-
-        function getProcessedUrgentJobs() {
-            const rawJobs = [
-                ...(Array.isArray(window.GUNCEL_ILANLAR) ? window.GUNCEL_ILANLAR : []),
-                ...(Array.isArray(window.ILANLAR_1) ? window.ILANLAR_1 : []),
-                ...(Array.isArray(window.ILANLAR_2) ? window.ILANLAR_2 : []),
-                ...(Array.isArray(window.ILANLAR_3) ? window.ILANLAR_3 : [])
-            ];
-            const enriched = rawJobs.map((j, idx) => ({ j, idx, st: getJobDateStatus(j) }));
-            enriched.sort((a, b) => (a.st.sortGroup - b.st.sortGroup) || (a.st.sortVal - b.st.sortVal));
-            return {
-                enriched,
-                activeItems: enriched.filter(x => !x.st.expired),
-                expiredItems: enriched.filter(x => x.st.expired)
-            };
-        }
-
-        function toggleUrgentDone(id) {
-            if (doneUrgentIds.includes(id)) doneUrgentIds = doneUrgentIds.filter(x => x !== id);
-            else doneUrgentIds.push(id);
-            localStorage.setItem(URGENT_DONE_KEY, JSON.stringify(doneUrgentIds));
-            renderUrgentBanner();
-        }
-
-        function renderUrgentJobCard(j, idx, st) {
-            const jobId = j.id || ('ilan_' + idx);
-            const isDone = doneUrgentIds.includes(jobId);
-            const isMuted = isDone || st.expired;
-            const borderStyle = isMuted
-                ? 'border-slate-800/50 bg-slate-900/35 opacity-60'
-                : (st.sortGroup === 0 && st.sortVal <= 1
-                    ? 'border-rose-500/45 bg-slate-900/95 shadow-sm shadow-rose-500/10'
-                    : (j.aciliyet === 'high' ? 'border-amber-500/40 bg-slate-900/90' : 'border-slate-800/90 bg-slate-900/85'));
-            const fallbackPill = j.aciliyet === 'high'
-                ? 'bg-rose-500/20 text-rose-300 border border-rose-500/35'
-                : (j.aciliyet === 'medium' ? 'bg-amber-500/15 text-amber-300 border border-amber-500/30' : 'bg-blue-500/15 text-blue-300 border border-blue-500/30');
-            const primaryBadge = st.badgeText
-                ? `<span class="px-2 py-0.5 rounded-md text-[10px] sm:text-[11px] font-bold ${st.badgeClass}">${st.badgeText}</span>`
-                : `<span class="px-2 py-0.5 rounded-md text-[10px] sm:text-[11px] font-bold ${fallbackPill}">${escapeHtml(j.sonTarih)}</span>`;
-            const rightDate = st.badgeText ? `<span class="text-[11px] font-medium text-slate-400 shrink-0">${escapeHtml(j.sonTarih)}</span>` : '';
-            const cleanKanal = j.kanalLabel ? `<span class="text-slate-500 font-normal"> • ${escapeHtml(j.kanalLabel)}</span>` : '';
+            const emailBtn = item.email
+                ? `<button type="button" onclick="copyEmail('${escapeHtml(item.email)}')" class="mt-2 inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-emerald-500/15 hover:bg-emerald-500/25 text-emerald-300 border border-emerald-500/30 text-[11px] font-semibold transition-all">📋 ${escapeHtml(item.email)}</button>`
+                : '';
 
             return `
-                <div class="rounded-2xl border ${borderStyle} px-3.5 py-3 sm:px-4 sm:py-3.5 transition-all">
-                    <div class="flex items-center justify-between gap-2 pb-2 mb-2 border-b border-slate-800/70">
-                        ${primaryBadge}
-                        ${rightDate}
-                    </div>
+                <li class="px-3.5 py-3 sm:px-4 sm:py-3.5 rounded-2xl transition-all border ${cardCls}">
                     <div class="flex items-center gap-3">
-                        <a href="${escapeHtml(j.link)}" target="_blank" rel="noopener noreferrer" class="flex-1 min-w-0 block group">
-                            <div class="text-[11px] sm:text-xs font-semibold ${st.expired ? 'text-slate-500' : 'text-amber-400/90'} leading-snug">
-                                ${escapeHtml(j.kurum)}${cleanKanal}
-                            </div>
-                            <h3 class="text-[14px] sm:text-[15px] font-semibold sm:font-bold leading-snug mt-0.5 ${isMuted ? 'line-through text-slate-500' : 'text-slate-100 group-hover:text-amber-300'} transition-colors">${escapeHtml(j.pozisyon)}</h3>
-                            <p class="text-[12px] sm:text-[13px] ${st.expired ? 'text-slate-600' : 'text-slate-400'} leading-snug mt-1">${escapeHtml(j.sartlar)}</p>
-                        </a>
-                        <div class="flex flex-col gap-1.5 shrink-0">
-                            <a href="${escapeHtml(j.link)}" target="_blank" rel="noopener noreferrer" aria-label="İlanı Aç" class="w-9 h-9 sm:w-auto sm:h-auto sm:px-3.5 sm:py-2 rounded-xl flex items-center justify-center gap-1.5 border transition-all active:scale-95 ${st.expired ? 'bg-slate-800/50 text-slate-500 border-transparent' : 'bg-amber-500/15 hover:bg-amber-500 text-amber-300 hover:text-slate-950 border-amber-500/35'}">
-                                <span class="hidden sm:inline text-xs font-semibold">Aç</span>
-                                <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" /></svg>
-                            </a>
-                            ${st.expired ? '' : `<button onclick="toggleUrgentDone('${escapeHtml(jobId)}')" title="Başvurdum / Gördüm" class="w-9 h-9 sm:w-auto sm:h-auto sm:px-3.5 sm:py-1.5 rounded-xl flex items-center justify-center text-xs font-bold border transition-all active:scale-95 ${isDone ? 'bg-emerald-500/20 text-emerald-300 border-emerald-500/40' : 'bg-slate-800/80 text-slate-400 hover:text-slate-200 border-slate-700/80'}">
-                                ${isDone ? '✓' : '✓'}
-                            </button>`}
-                        </div>
-                    </div>
-                </div>
-            `;
-        }
-
-        function renderUrgentBanner() {
-            const { enriched, activeItems, expiredItems } = getProcessedUrgentJobs();
-
-            const navBadge = document.getElementById('navAcilBadge');
-            if (activeItems.length > 0) {
-                navBadge.textContent = activeItems.length;
-                navBadge.classList.remove('hidden');
-            } else {
-                navBadge.classList.add('hidden');
-            }
-
-            const upcomingBox = document.getElementById('urgentUpcomingBox');
-            if (window.YAKLASAN_BEKLENTI && window.YAKLASAN_BEKLENTI.metin) {
-                document.getElementById('urgentUpcomingText').textContent = window.YAKLASAN_BEKLENTI.metin;
-                const upLink = document.getElementById('urgentUpcomingLink');
-                if (window.YAKLASAN_BEKLENTI.link) {
-                    upLink.href = window.YAKLASAN_BEKLENTI.link;
-                    upLink.textContent = window.YAKLASAN_BEKLENTI.linkMetni || 'Detay ↗';
-                    upLink.classList.remove('hidden');
-                } else {
-                    upLink.classList.add('hidden');
-                }
-                upcomingBox.classList.remove('hidden');
-                upcomingBox.classList.add('flex');
-            } else {
-                upcomingBox.classList.add('hidden');
-                upcomingBox.classList.remove('flex');
-            }
-
-            const container = document.getElementById('urgentCardsContainer');
-            if (enriched.length === 0) {
-                container.innerHTML = '<div class="text-center py-6 text-xs text-slate-400 bg-slate-950/60 rounded-xl border border-slate-800">Şu an acil ilan eklenmemiş (<code>ilanlar1.js / ilanlar2.js / ilanlar3.js</code> dosyalarını kontrol edin).</div>';
-                updateHeader();
-                return;
-            }
-
-            let htmlOut = activeItems.length > 0
-                ? activeItems.map(x => renderUrgentJobCard(x.j, x.idx, x.st)).join('')
-                : '<div class="text-center py-4 text-xs text-slate-400 bg-slate-950/60 rounded-xl border border-slate-800">Şu an süresi devam eden aktif acil ilan yok.</div>';
-
-            if (expiredItems.length > 0) {
-                htmlOut += `
-                    <details class="mt-1 rounded-xl border border-slate-800/80 bg-slate-950/40">
-                        <summary class="cursor-pointer select-none px-3.5 py-2.5 text-xs font-semibold text-slate-500 hover:text-slate-300 flex items-center justify-between">
-                            <span>⛔ Süresi Dolmuş İlanlar (${expiredItems.length}) — Otomatik Ayrıldı</span>
-                            <span class="text-[11px] font-normal">Göster / Gizle</span>
-                        </summary>
-                        <div class="p-2.5 pt-0 flex flex-col gap-2">
-                            ${expiredItems.map(x => renderUrgentJobCard(x.j, x.idx, x.st)).join('')}
-                        </div>
-                    </details>
-                `;
-            }
-
-            container.innerHTML = htmlOut;
-            updateHeader();
-        }
-        function saveDailyState() {
-            localStorage.setItem(STORAGE_KEY, JSON.stringify(appState));
-            updateHeader();
-        }
-
-        function toggleCheck(id) {
-            if (appState.checkedItems.includes(id)) appState.checkedItems = appState.checkedItems.filter(item => item !== id);
-            else appState.checkedItems.push(id);
-            saveDailyState();
-            renderChecklist();
-        }
-
-        function visitLink(id) {
-            if (!appState.checkedItems.includes(id)) {
-                appState.checkedItems.push(id);
-                saveDailyState();
-                renderChecklist();
-            }
-        }
-
-        function openAllLinks() {
-            const linksToOpen = currentFilter === 'all' ? allLinks : allLinks.filter(item => item.cat === currentFilter);
-            if (linksToOpen.length > 25 && !confirm(`${linksToOpen.length} adet link aynı anda yeni sekmede açılacak. Tarayıcınız yavaşlayabilir, devam etmek istiyor musunuz?`)) return;
-            linksToOpen.forEach(item => {
-                window.open(item.url, '_blank');
-                if (!appState.checkedItems.includes(item.id)) appState.checkedItems.push(item.id);
-            });
-            saveDailyState();
-            renderChecklist();
-        }
-
-        function resetDaily() {
-            appState.checkedItems = [];
-            saveDailyState();
-            renderChecklist();
-        }
-
-        function setFilter(cat) {
-            currentFilter = cat;
-            document.querySelectorAll('.filter-btn').forEach(btn => {
-                if (btn.dataset.cat === cat) {
-                    btn.className = "filter-btn active snap-start px-3.5 sm:px-4 py-1.5 sm:py-2 rounded-full bg-blue-600 text-white text-xs sm:text-sm font-semibold whitespace-nowrap transition-all shadow-md shadow-blue-500/20 border border-transparent";
-                } else {
-                    btn.className = "filter-btn snap-start px-3.5 sm:px-4 py-1.5 sm:py-2 rounded-full bg-slate-900 border border-slate-700/80 text-slate-400 text-xs sm:text-sm font-medium whitespace-nowrap transition-all";
-                }
-            });
-            renderChecklist();
-        }
-
-        function getCategoryBadge(cat) {
-            switch (cat) {
-                case 'Merkezi': return 'bg-red-500/10 text-red-400 border border-red-500/20';
-                case 'Üniversite': return 'bg-blue-500/10 text-blue-400 border border-blue-500/20';
-                case 'Sağlık': return 'bg-emerald-500/10 text-emerald-400 border border-emerald-500/20';
-                case 'Belediye': return 'bg-purple-500/10 text-purple-400 border border-purple-500/20';
-                case 'Haber': return 'bg-orange-500/10 text-orange-400 border border-orange-500/20';
-                case 'Onaylanmayan Linkler': return 'bg-cyan-500/10 text-cyan-400 border border-cyan-500/20';
-                case 'Yeni Linkler (Kontrol Edilecekler)': return 'bg-amber-500/10 text-amber-400 border border-amber-500/20';
-                default: return 'bg-slate-800 text-slate-300 border border-slate-700';
-            }
-        }
-
-        function createListItem(item) {
-            const isChecked = appState.checkedItems.includes(item.id);
-            const isImportant = Boolean(item.vip);
-            const li = document.createElement('li');
-
-            const normalClass = isImportant
-                ? 'bg-slate-900/95 border-yellow-500/60 shadow-sm shadow-yellow-500/10'
-                : 'bg-slate-900/85 border-slate-800/90 hover:border-slate-700';
-            const checkedClass = isImportant
-                ? 'bg-slate-900/35 border-yellow-500/25 opacity-60'
-                : 'bg-slate-900/35 border-slate-800/40 opacity-55';
-
-            li.className = `px-3.5 py-3 sm:px-4 sm:py-3.5 rounded-2xl flex items-center gap-3 transition-all duration-200 border ${isChecked ? checkedClass : normalClass}`;
-
-            const normalText = isImportant ? 'text-yellow-300' : 'text-slate-100';
-            const shortCat = item.cat === 'Yeni Linkler (Kontrol Edilecekler)' ? 'Yeni' : item.cat;
-            const vipPill = isImportant ? `<span class="px-1.5 py-0.5 rounded text-[9px] sm:text-[10px] font-bold bg-yellow-500/15 text-yellow-400 border border-yellow-500/30">⭐ VIP</span>` : '';
-
-            li.innerHTML = `
-                <div class="shrink-0 flex items-center">
-                    <input type="checkbox" id="cb_${escapeHtml(item.id)}" class="checkbox-custom" ${isChecked ? 'checked' : ''} onchange="toggleCheck('${escapeHtml(item.id)}')">
-                </div>
-                <a href="${escapeHtml(item.url)}" target="_blank" rel="noopener noreferrer" onclick="visitLink('${escapeHtml(item.id)}')" class="flex-1 min-w-0 block group">
-                    <div class="flex items-center gap-1.5 mb-0.5">
-                        ${vipPill}
-                        <span class="px-1.5 py-0.5 rounded text-[9px] sm:text-[10px] font-bold tracking-wider uppercase ${getCategoryBadge(item.cat)} ${isChecked ? 'opacity-50' : ''}">${escapeHtml(shortCat)}</span>
-                    </div>
-                    <h3 class="font-semibold sm:font-bold text-[14px] sm:text-[15px] leading-snug ${isChecked ? 'text-slate-500 line-through' : normalText} group-hover:text-blue-400 transition-colors">${escapeHtml(item.name)}</h3>
-                    <p class="text-[12px] sm:text-[13px] leading-snug mt-0.5 line-clamp-2 ${isChecked ? 'text-slate-600' : 'text-slate-400'}">${escapeHtml(item.unit)}</p>
-                </a>
-                <a href="${escapeHtml(item.url)}" target="_blank" rel="noopener noreferrer" onclick="visitLink('${escapeHtml(item.id)}')" aria-label="Siteyi Aç" class="shrink-0 w-9 h-9 sm:w-auto sm:h-auto sm:px-3.5 sm:py-2 rounded-xl flex items-center justify-center gap-1.5 border transition-all active:scale-95 ${isChecked ? 'bg-slate-800/40 text-slate-500 border-transparent' : 'bg-slate-800/90 hover:bg-blue-600 text-blue-400 hover:text-white border-slate-700/80'}">
-                    <span class="hidden sm:inline text-xs font-semibold">Aç</span>
-                    <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" /></svg>
-                </a>
-            `;
-            return li;
-        }
-
-        function renderChecklist() {
-            const container = document.getElementById('checklist');
-            container.innerHTML = '';
-
-            const filteredLinks = currentFilter === 'all' ? allLinks : allLinks.filter(item => item.cat === currentFilter);
-            if (filteredLinks.length === 0) {
-                container.innerHTML = '<li class="p-8 text-center text-slate-500 text-sm font-medium bg-slate-900 rounded-2xl border border-slate-800">Bu kategoride kurum bulunamadı (<code>linkler.js</code> dosyasını kontrol edin).</li>';
-                updateHeader();
-                return;
-            }
-
-            let unapprovedHeaderAdded = false;
-            let newLinksHeaderAdded = false;
-
-            filteredLinks.forEach(item => {
-                if (currentFilter === 'all' && item.cat === 'Onaylanmayan Linkler' && !unapprovedHeaderAdded) {
-                    const headerLi = document.createElement('li');
-                    headerLi.className = "pt-6 pb-2";
-                    headerLi.innerHTML = `<div class="flex items-center gap-3"><h2 class="text-lg sm:text-xl font-bold text-cyan-400 tracking-tight">Onaylanmayan Linkler</h2><div class="h-px bg-slate-800 flex-1"></div></div>`;
-                    container.appendChild(headerLi);
-                    unapprovedHeaderAdded = true;
-                }
-                if (currentFilter === 'all' && item.cat === 'Yeni Linkler (Kontrol Edilecekler)' && !newLinksHeaderAdded) {
-                    const headerLi = document.createElement('li');
-                    headerLi.className = "pt-6 pb-2";
-                    headerLi.innerHTML = `<div class="flex items-center gap-3"><h2 class="text-lg sm:text-xl font-bold text-amber-400 tracking-tight">Yeni Linkler (Kontrol Edilecekler)</h2><div class="h-px bg-slate-800 flex-1"></div></div>`;
-                    container.appendChild(headerLi);
-                    newLinksHeaderAdded = true;
-                }
-                container.appendChild(createListItem(item));
-            });
-
-            updateHeader();
-        }
-        function toggleCvDone(id) {
-            if (doneCvIds.includes(id)) doneCvIds = doneCvIds.filter(x => x !== id);
-            else doneCvIds.push(id);
-            localStorage.setItem(CV_DONE_KEY, JSON.stringify(doneCvIds));
-            renderCvBanks();
-            updateHeader();
-        }
-
-        function renderCvBanks() {
-            const container = document.getElementById('cvBankList');
-            if (cvBanks.length === 0) {
-                container.innerHTML = '<li class="p-8 text-center text-slate-500 text-sm bg-slate-900 rounded-2xl border border-slate-800">CV Bankası listesi bulunamadı (<code>linkler.js</code> dosyasını kontrol edin).</li>';
-                return;
-            }
-
-            container.innerHTML = cvBanks.map(item => {
-                const isDone = doneCvIds.includes(item.id);
-                const cardCls = isDone
-                    ? 'bg-slate-900/40 border-emerald-500/25 opacity-60'
-                    : 'bg-slate-900/85 border-slate-800/90 hover:border-emerald-500/40';
-                const emailBtn = item.email
-                    ? `<button onclick="copyEmail('${escapeHtml(item.email)}')" class="mt-2 inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-emerald-500/15 hover:bg-emerald-500/25 text-emerald-300 border border-emerald-500/30 text-[11px] font-semibold transition-all">📋 ${escapeHtml(item.email)}</button>`
-                    : '';
-
-                return `
-                    <li class="px-3.5 py-3 sm:px-4 sm:py-3.5 rounded-2xl flex items-center gap-3 transition-all border ${cardCls}">
-                        <div class="shrink-0 flex items-center">
-                            <input type="checkbox" id="cv_${escapeHtml(item.id)}" class="checkbox-custom checkbox-emerald" ${isDone ? 'checked' : ''} onchange="toggleCvDone('${escapeHtml(item.id)}')">
-                        </div>
                         <div class="flex-1 min-w-0">
                             ${item.tag ? `<div class="mb-0.5"><span class="px-1.5 py-0.5 rounded text-[9px] sm:text-[10px] font-bold tracking-wider uppercase bg-emerald-500/10 text-emerald-400 border border-emerald-500/20">${escapeHtml(item.tag)}</span></div>` : ''}
                             <a href="${escapeHtml(item.url)}" target="_blank" rel="noopener noreferrer" class="block group">
-                                <h3 class="font-semibold sm:font-bold text-[14px] sm:text-[15px] leading-snug ${isDone ? 'text-slate-500 line-through' : 'text-slate-100'} group-hover:text-emerald-400 transition-colors">${escapeHtml(item.name)}</h3>
-                                <p class="text-[12px] sm:text-[13px] leading-snug mt-0.5 line-clamp-2 ${isDone ? 'text-slate-600' : 'text-slate-400'}">${escapeHtml(item.desc)}</p>
+                                <h3 class="font-semibold sm:font-bold text-[14px] sm:text-[15px] leading-snug ${isNotForMe ? 'text-slate-500 line-through' : (isApplied ? 'text-emerald-200/90' : 'text-slate-100')} group-hover:text-emerald-400 transition-colors">${escapeHtml(item.name)}</h3>
+                                <p class="text-[12px] sm:text-[13px] leading-snug mt-0.5 line-clamp-2 ${isNotForMe ? 'text-slate-600' : 'text-slate-400'}">${escapeHtml(item.desc)}</p>
                             </a>
                             ${emailBtn}
                         </div>
-                        <a href="${escapeHtml(item.url)}" target="_blank" rel="noopener noreferrer" aria-label="CV Yükle" class="shrink-0 w-9 h-9 sm:w-auto sm:h-auto sm:px-3.5 sm:py-2 rounded-xl flex items-center justify-center gap-1.5 border transition-all active:scale-95 ${isDone ? 'bg-slate-800/40 text-slate-500 border-transparent' : 'bg-slate-800/90 hover:bg-emerald-600 text-emerald-400 hover:text-white border-slate-700/80'}">
+                        <a href="${escapeHtml(item.url)}" target="_blank" rel="noopener noreferrer" aria-label="CV Yükle" class="shrink-0 w-9 h-9 sm:w-auto sm:h-auto sm:px-3.5 sm:py-2 rounded-xl flex items-center justify-center gap-1.5 border transition-all active:scale-95 ${isNotForMe ? 'bg-slate-800/40 text-slate-500 border-transparent' : 'bg-slate-800/90 hover:bg-emerald-600 text-emerald-400 hover:text-white border-slate-700/80'}">
                             <span class="hidden sm:inline text-xs font-semibold">CV Yükle</span>
                             <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" /></svg>
                         </a>
-                    </li>
-                `;
-            }).join('');
-        }
+                    </div>
+                    ${renderStatusButtons('cv', item.id, userStatus)}
+                </li>
+            `;
+        }).join('');
+    }
 
-        document.addEventListener('DOMContentLoaded', loadExternalScripts);
-    </script>
+    document.addEventListener('DOMContentLoaded', loadExternalScripts);
+</script>
 </body>
 </html>
