@@ -1,17 +1,30 @@
 window.ILANLAR_3 = [
     {
         id: "p3_1",
-        kurum: "Türk Telekom",
-        pozisyon: "Genç Mühendis Programı (3. Dönem - Toplu Alım)",
-        kanalLabel: "🏢 Büyük Kurum / Genç Yetenek",
+        kurum: "Ege Üniversitesi (Üniversite Hastanesi)",
+        pozisyon: "4/B Sözleşmeli Personel Yedek Yerleştirme Evrak Teslimi",
+        kanalLabel: "🎓 Üniversite / Yedek Liste",
         sonTarih: "3 Aralık 2026",
+        baslangic: "2026-11-24",
         bitis: "2026-12-03",
-        sartlar: "Elektrik, elektrik-elektronik, elektronik-haberleşme, enerji sistemleri, mekatronik ve yazılım mühendisliği yeni mezunları çevrim içi kayıt yapabilir.",
-        link: "https://medya.turktelekom.com.tr/turk-telekom-gelecegi-genclerle-birlikte-insa-ediyor/",
+        sartlar: "Yedekten atanmaya hak kazanan adayların 3 Aralık 2026 mesai bitimine kadar Sözleşmeli Personel Birimine evrak teslimi yapması gerekir.",
+        link: "https://www.ege.edu.tr/files/ege.edu.tr/guncel/24_11_2026-yedekten-atanmaya-hak-kazanan-adaylar.pdf",
         aciliyet: "high"
     },
     {
         id: "p3_2",
+        kurum: "Türk Telekom",
+        pozisyon: "Genç Mühendis Programı (3. Dönem - Toplu Alım)",
+        kanalLabel: "🏢 Büyük Kurum / Genç Yetenek",
+        sonTarih: "3 Aralık 2026",
+        baslangic: "2026-11-12",
+        bitis: "2026-12-03",
+        sartlar: "Elektrik, elektronik, haberleşme ve enerji sistemleri mühendisliği yeni mezunları (en fazla 2 yıl deneyim, 27 yaş altı) çevrim içi başvurabilir.",
+        link: "https://medya.turktelekom.com.tr/turk-telekom-gelecegi-genclerle-birlikte-insa-ediyor/",
+        aciliyet: "high"
+    },
+    {
+        id: "p3_3",
         kurum: "Dokuz Eylül Üniversitesi (İzmir MYO)",
         pozisyon: "İŞKUR Gençlik Programı Yedek Aday Çağrısı (201-300. Sıra)",
         kanalLabel: "🎓 Üniversite / Yedek Liste",
@@ -23,7 +36,7 @@ window.ILANLAR_3 = [
         aciliyet: "high"
     },
     {
-        id: "p3_3",
+        id: "p3_4",
         kurum: "Dokuz Eylül Üniversitesi (Bergama MYO)",
         pozisyon: "İŞKUR Gençlik Programı 2. Yedek Liste Çağrısı",
         kanalLabel: "🎓 Üniversite / Yedek Liste",

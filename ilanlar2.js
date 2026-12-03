@@ -1,18 +1,6 @@
 window.ILANLAR_2 = [
     {
         id: "p2_1",
-        kurum: "Karşıyaka Belediyesi",
-        pozisyon: "6 Bilgisayar İşletmeni (Memur)",
-        kanalLabel: "🏛️ Memur Alımı (KPSS)",
-        sonTarih: "02 Aralık 2026",
-        baslangic: "2026-11-30",
-        bitis: "2026-12-02",
-        sartlar: "2026 KPSS (B) grubu puanı ve ilgili unvan nitelikleri aranır. Başvurular 2 Aralık 2026 sonuna kadar personelisleri@karsiyaka.bel.tr adresine e-posta, şahsen veya posta yoluyla alınır.",
-        link: "https://www.karsiyaka.bel.tr/2026-kpss-ile-ilk-defa-aciktan-atanmak-uzere-memur-alimi-ilani-0001",
-        aciliyet: "high"
-    },
-    {
-        id: "p2_2",
         kurum: "İZELMAN A.Ş.",
         pozisyon: "2 Daimi Büro Elemanı",
         kanalLabel: "⚡ İŞKUR Kurum Dışı",
@@ -24,7 +12,7 @@ window.ILANLAR_2 = [
         aciliyet: "high"
     },
     {
-        id: "p2_3",
+        id: "p2_2",
         kurum: "İzmir Büyükşehir Belediyesi",
         pozisyon: "90 Zabıta Memuru (60 Lisans, 30 Ön Lisans)",
         kanalLabel: "🏛️ Zabıta Memuru (KPSS)",
@@ -36,7 +24,7 @@ window.ILANLAR_2 = [
         aciliyet: "high"
     },
     {
-        id: "p2_4",
+        id: "p2_3",
         kurum: "Karabağlar Belediyesi",
         pozisyon: "2 Sözleşmeli Çevre Mühendisi",
         kanalLabel: "🏛️ Sözleşmeli Personel (KPSS)",
@@ -48,7 +36,7 @@ window.ILANLAR_2 = [
         aciliyet: "high"
     },
     {
-        id: "p2_5",
+        id: "p2_4",
         kurum: "Kemalpaşa-Bel İmar Teknik Ltd. Şti.",
         pozisyon: "15 Daimi İşçi (7 Temizlik, 2 İnşaat Müh., 2 İnşaat Teknikeri, 2 Çöp Kamyonu Şoförü, 1 Basın-Halkla İlişkiler, 1 Oto Elektrikçi)",
         kanalLabel: "⚡ İŞKUR Kurum Dışı",
@@ -60,7 +48,7 @@ window.ILANLAR_2 = [
         aciliyet: "high"
     },
     {
-        id: "p2_6",
+        id: "p2_5",
         kurum: "İZELMAN A.Ş.",
         pozisyon: "21 Engelli Otopark Görevlisi ve 1 Büro Elemanı (Toplam 22 Daimi İşçi)",
         kanalLabel: "⚡ İŞKUR Kurum Dışı",
@@ -72,7 +60,7 @@ window.ILANLAR_2 = [
         aciliyet: "high"
     },
     {
-        id: "p2_7",
+        id: "p2_6",
         kurum: "Konak Belediyesi",
         pozisyon: "50 Geçici İşçi (40 Beden İşçisi, 10 Yük Taşıma Şoförü)",
         kanalLabel: "⚡ İŞKUR Kamu İşçisi",
@@ -84,7 +72,7 @@ window.ILANLAR_2 = [
         aciliyet: "medium"
     },
     {
-        id: "p2_8",
+        id: "p2_7",
         kurum: "Bergama Belediyesi",
         pozisyon: "4 Memur (2 Memur, 2 Evlendirme Memuru)",
         kanalLabel: "🏛️ Memur Alımı (KPSS)",

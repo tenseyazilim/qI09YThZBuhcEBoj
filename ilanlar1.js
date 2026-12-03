@@ -1,4 +1,4 @@
-window.SON_GUNCELLEME = "2 Aralık 2026";
+window.SON_GUNCELLEME = "3 Aralık 2026";
 
 window.ILANLAR_1 = [
     {
@@ -9,7 +9,7 @@ window.ILANLAR_1 = [
         sonTarih: "3 Aralık 2026",
         baslangic: "2026-12-01",
         bitis: "2026-12-03",
-        sartlar: "KPSS şartı aranmadan 2 daimi büro elemanı alımı; başvurular 1–3 Aralık 2026 (08.00–17.30) arasında fotoğraflı özgeçmiş ile basvuru@izelman.com.tr adresine e-posta yoluyla yapılır.",
+        sartlar: "KPSS şartı aranmadan 2 daimi büro elemanı alımı; başvurular bugün saat 17.30'a kadar fotoğraflı özgeçmiş ile basvuru@izelman.com.tr adresine e-posta yoluyla yapılır.",
         link: "https://www.iskur.gov.tr/medya/tiqfmjkl/izelman-gen-hizm-otop-oez-e%C4%9F-dan-itf-sa%C4%9F-hizm-tic-a%C5%9F.pdf",
         aciliyet: "high"
     },
