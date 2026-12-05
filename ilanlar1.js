@@ -1,32 +1,8 @@
-window.SON_GUNCELLEME = "4 Aralık 2026";
+window.SON_GUNCELLEME = "5 Aralık 2026";
 
 window.ILANLAR_1 = [
     {
         id: "p1_1",
-        kurum: "Kemalpaşa-Bel İmar Teknik Ltd. Şti. (İŞKUR Kurum Dışı)",
-        pozisyon: "Daimi İşçi Alımı (İnşaat Teknikeri, Çöp Kamyonu Şoförü, Oto Elektrikçi, Basın-Halkla İlişkiler vb.) — İzmir / Kemalpaşa",
-        kanalLabel: "🏢 İŞKUR Kurum Dışı",
-        sonTarih: "4 Aralık 2026",
-        baslangic: "2026-12-03",
-        bitis: "2026-12-04",
-        sartlar: "Deneyim şartı aranmayan tam zamanlı daimi pozisyonlar için son başvuru bugün; başvurular yalnızca ik@kembel.com.tr adresine CV gönderilerek yapılır.",
-        link: "https://www.iskur.gov.tr/medya/jyqfgtox/izmir-kemalpa%C5%9Fa-bel-imar-teknik-ltd-%C5%9Fti.pdf",
-        aciliyet: "high"
-    },
-    {
-        id: "p1_2",
-        kurum: "Bornova Kaymakamlığı (İŞKUR İUP)",
-        pozisyon: "İşgücü Uyum Programı (İUP) — 6 Kişi (İzmir / Bornova)",
-        kanalLabel: "📋 İŞKUR İUP",
-        sonTarih: "4 Aralık 2026",
-        baslangic: "2026-11-30",
-        bitis: "2026-12-04",
-        sartlar: "Son başvuru bugün; başvurular e-Devlet, ALO 170 veya İŞKUR e-Şube üzerinden alınır, program 21 Aralık 2026'da başlar.",
-        link: "https://esube.iskur.gov.tr/Istihdam/IstIupArama.aspx",
-        aciliyet: "high"
-    },
-    {
-        id: "p1_3",
         kurum: "Konak Belediyesi (İŞKUR e-Şube)",
         pozisyon: "50 Geçici İşçi (40 Beden İşçisi, 10 Yük Taşıma Şoförü) — İzmir / Konak",
         kanalLabel: "🏢 İŞKUR e-Şube",
@@ -38,7 +14,7 @@ window.ILANLAR_1 = [
         aciliyet: "high"
     },
     {
-        id: "p1_4",
+        id: "p1_2",
         kurum: "İçişleri Bakanlığı",
         pozisyon: "60 Kaymakam Adayı (Mülki İdare Amirliği — Türkiye Geneli)",
         kanalLabel: "🏛️ İçişleri / ÖSYM",
@@ -50,7 +26,7 @@ window.ILANLAR_1 = [
         aciliyet: "high"
     },
     {
-        id: "p1_5",
+        id: "p1_3",
         kurum: "Jandarma Genel Komutanlığı (JSGA)",
         pozisyon: "9.000 Erkek Uzman Erbaş (8.174 Jandarma, 500 Lojistik, 200 Sıhhiye, 100 Muhabere vb. — Türkiye Geneli)",
         kanalLabel: "💻 e-Devlet / JSGA",
@@ -62,7 +38,7 @@ window.ILANLAR_1 = [
         aciliyet: "high"
     },
     {
-        id: "p1_6",
+        id: "p1_4",
         kurum: "Gelir İdaresi Başkanlığı (GİB)",
         pozisyon: "138 Sözleşmeli Personel — İzmir Kontenjanı: 13 Kişi (6 Hizmetli, 3 Tekniker, 2 Şoför, 1 Avukat, 1 Güvenlik)",
         kanalLabel: "💻 e-Devlet Kariyer",
@@ -74,7 +50,7 @@ window.ILANLAR_1 = [
         aciliyet: "medium"
     },
     {
-        id: "p1_7",
+        id: "p1_5",
         kurum: "İçişleri Bakanlığı (Merkez & Taşra Teşkilatı)",
         pozisyon: "1.170 Sözleşmeli Personel (4/B) — İzmir Valiliği ve İlçe Teşkilatları Kontenjanlı (Büro, Çağrı Karşılama, Destek)",
         kanalLabel: "💻 e-Devlet / İçişleri",
@@ -86,7 +62,7 @@ window.ILANLAR_1 = [
         aciliyet: "medium"
     },
     {
-        id: "p1_8",
+        id: "p1_6",
         kurum: "Millî Eğitim Bakanlığı (MEB)",
         pozisyon: "15.000 Öğretmen Adayı (Millî Eğitim Akademisi Hazırlık Eğitimi — 65 Branş, Türkiye Geneli)",
         kanalLabel: "💻 MEB Elektronik Başvuru",
@@ -98,7 +74,7 @@ window.ILANLAR_1 = [
         aciliyet: "normal"
     },
     {
-        id: "p1_9",
+        id: "p1_7",
         kurum: "Sosyal Güvenlik Kurumu (SGK)",
         pozisyon: "50 Müfettiş Yardımcısı (Rehberlik ve Teftiş Başkanlığı — Türkiye Geneli)",
         kanalLabel: "💻 e-Devlet Kariyer",

@@ -1,42 +1,6 @@
 window.ILANLAR_2 = [
     {
         id: "p2_1",
-        kurum: "İzmir Büyükşehir Belediyesi",
-        pozisyon: "90 Zabıta Memuru (60 Lisans, 30 Ön Lisans)",
-        kanalLabel: "🏛️ Zabıta Memuru (KPSS)",
-        sonTarih: "04 Aralık 2026",
-        baslangic: "2026-11-30",
-        bitis: "2026-12-04",
-        sartlar: "2026 KPSS en az 65 puan, en az B sınıfı ehliyet, sınav tarihinde 30 yaşını doldurmamış olmak ve boy-kilo şartı aranır. Başvurular 4 Aralık saat 17.30'a kadar İBB Zabıta Dairesi Başkanlığına şahsen yapılır.",
-        link: "https://www.izmir.bel.tr/tr/TumDuyurular/160",
-        aciliyet: "high"
-    },
-    {
-        id: "p2_2",
-        kurum: "Karabağlar Belediyesi",
-        pozisyon: "2 Sözleşmeli Çevre Mühendisi",
-        kanalLabel: "🏛️ Sözleşmeli Personel (KPSS)",
-        sonTarih: "04 Aralık 2026",
-        baslangic: "2026-11-30",
-        bitis: "2026-12-04",
-        sartlar: "Çevre Mühendisliği lisans mezunu, 2026 KPSS P3 en az 60 puan ve en az B sınıfı sürücü belgesi şarttır. Başvurular yalnızca e-Devlet Kariyer Kapısı üzerinden online olarak alınır.",
-        link: "https://kariyerkapisi.gov.tr/IlanDetay?i=9ff8772a-9434-42fb-84ad-f8080f79640d",
-        aciliyet: "high"
-    },
-    {
-        id: "p2_3",
-        kurum: "Kemalpaşa-Bel İmar Teknik Ltd. Şti.",
-        pozisyon: "15 Daimi İşçi (7 Temizlik, 2 İnşaat Müh., 2 İnşaat Teknikeri, 2 Çöp Kamyonu Şoförü, 1 Basın-Halkla İlişkiler, 1 Oto Elektrikçi)",
-        kanalLabel: "⚡ İŞKUR Kurum Dışı",
-        sonTarih: "04 Aralık 2026",
-        baslangic: "2026-12-03",
-        bitis: "2026-12-04",
-        sartlar: "KPSS ve deneyim şartı olmadan tam zamanlı daimi personel alımı yapılacaktır. Başvurular 3-4 Aralık 2026 tarihlerinde yalnızca ik@kembel.com.tr adresine özgeçmiş (CV) gönderilerek kabul edilir.",
-        link: "https://www.iskur.gov.tr/medya/jyqfgtox/izmir-kemalpa%C5%9Fa-bel-imar-teknik-ltd-%C5%9Fti.pdf",
-        aciliyet: "high"
-    },
-    {
-        id: "p2_4",
         kurum: "İZELMAN A.Ş.",
         pozisyon: "21 Engelli Otopark Görevlisi ve 1 Büro Elemanı (Toplam 22 Daimi İşçi)",
         kanalLabel: "⚡ İŞKUR Kurum Dışı",
@@ -48,7 +12,7 @@ window.ILANLAR_2 = [
         aciliyet: "high"
     },
     {
-        id: "p2_5",
+        id: "p2_2",
         kurum: "Konak Belediyesi",
         pozisyon: "50 Geçici İşçi (40 Beden İşçisi, 10 Yük Taşıma Şoförü)",
         kanalLabel: "⚡ İŞKUR Kamu İşçisi",
@@ -60,7 +24,7 @@ window.ILANLAR_2 = [
         aciliyet: "high"
     },
     {
-        id: "p2_6",
+        id: "p2_3",
         kurum: "Bergama Belediyesi",
         pozisyon: "4 Memur (2 Memur, 2 Evlendirme Memuru)",
         kanalLabel: "🏛️ Memur Alımı (KPSS)",
