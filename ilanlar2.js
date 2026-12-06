@@ -1,18 +1,6 @@
 window.ILANLAR_2 = [
     {
         id: "p2_1",
-        kurum: "İZELMAN A.Ş.",
-        pozisyon: "21 Engelli Otopark Görevlisi ve 1 Büro Elemanı (Toplam 22 Daimi İşçi)",
-        kanalLabel: "⚡ İŞKUR Kurum Dışı",
-        sonTarih: "05 Aralık 2026",
-        baslangic: "2026-12-03",
-        bitis: "2026-12-05",
-        sartlar: "İzmir merkez ilçelerinde ikamet eden ve en az 2 yıl deneyimli adaylar için daimi kadrolardır. Başvurular 3-5 Aralık 2026 tarihlerinde 08.00-17.30 arası 1 sayfalık fotoğraflı özgeçmiş ile basvuru@izelman.com.tr adresine yapılır.",
-        link: "https://www.iskur.gov.tr/medya/14zltsm4/izmir-izelman-gen-hiz-otopark-oezel-e%C4%9Fit-dan%C4%B1%C5%9Fm-itfaiye-sa%C4%9F-hiz-tic-a%C5%9F.pdf",
-        aciliyet: "high"
-    },
-    {
-        id: "p2_2",
         kurum: "Konak Belediyesi",
         pozisyon: "50 Geçici İşçi (40 Beden İşçisi, 10 Yük Taşıma Şoförü)",
         kanalLabel: "⚡ İŞKUR Kamu İşçisi",
@@ -24,7 +12,7 @@ window.ILANLAR_2 = [
         aciliyet: "high"
     },
     {
-        id: "p2_3",
+        id: "p2_2",
         kurum: "Bergama Belediyesi",
         pozisyon: "4 Memur (2 Memur, 2 Evlendirme Memuru)",
         kanalLabel: "🏛️ Memur Alımı (KPSS)",

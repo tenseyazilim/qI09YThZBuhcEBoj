@@ -1,4 +1,4 @@
-window.SON_GUNCELLEME = "5 Aralık 2026";
+window.SON_GUNCELLEME = "6 Aralık 2026";
 
 window.ILANLAR_1 = [
     {
@@ -47,7 +47,7 @@ window.ILANLAR_1 = [
         bitis: "2026-12-09",
         sartlar: "2026 KPSS P3/P93/P94 en az 70 puan ve 35 yaş altı şartıyla başvurular 2–9 Aralık 2026 (saat 17.00) arasında Kariyer Kapısı üzerinden alınır; sözlü sınav uygulanır.",
         link: "https://www.gib.gov.tr/",
-        aciliyet: "medium"
+        aciliyet: "high"
     },
     {
         id: "p1_5",
