@@ -1,4 +1,4 @@
-window.SON_GUNCELLEME = "6 Aralık 2026";
+window.SON_GUNCELLEME = "7 Aralık 2026";
 
 window.ILANLAR_1 = [
     {
@@ -9,7 +9,7 @@ window.ILANLAR_1 = [
         sonTarih: "7 Aralık 2026",
         baslangic: "2026-12-02",
         bitis: "2026-12-07",
-        sartlar: "KPSS şartsız, en az ilkokul mezunu ve Konak ikametli adaylar 2–7 Aralık 2026 tarihlerinde esube.iskur.gov.tr veya ALO 170 üzerinden başvurabilir; kura 24 Aralık'ta yapılır.",
+        sartlar: "KPSS şartsız, en az ilkokul mezunu ve Konak ikametli adaylar için son başvuru bugün; esube.iskur.gov.tr veya ALO 170 üzerinden başvurulur, kura 24 Aralık'ta yapılır.",
         link: "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanAra.aspx?mid=&il=35",
         aciliyet: "high"
     },
@@ -21,7 +21,7 @@ window.ILANLAR_1 = [
         sonTarih: "7 Aralık 2026",
         baslangic: "2026-12-01",
         bitis: "2026-12-07",
-        sartlar: "Ön başvurular 1–7 Aralık 2026, nihai başvurular 16–21 Aralık 2026 tarihlerinde alınır; yazılı sınav 31 Ocak 2027'de ÖSYM tarafından yapılır.",
+        sartlar: "Ön başvurular için son gün bugün; nihai başvurular 16–21 Aralık 2026 tarihlerinde alınır, yazılı sınav 31 Ocak 2027'de ÖSYM tarafından yapılır.",
         link: "https://www.icisleri.gov.tr/personel/kaymakam-adayligi-sinav-ilani-",
         aciliyet: "high"
     },
@@ -33,7 +33,7 @@ window.ILANLAR_1 = [
         sonTarih: "7 Aralık 2026",
         baslangic: "2026-11-23",
         bitis: "2026-12-07",
-        sartlar: "2025/2026 KPSS'den en az 60 puan (lojistikte 50 puan veya mesleki yeterlilik belgesi) ve 1999–2007 doğumlu olma şartıyla başvurular 7 Aralık 2026'ya kadar e-Devlet'ten yapılır.",
+        sartlar: "2025/2026 KPSS'den en az 60 puan (lojistikte 50 puan veya mesleki yeterlilik belgesi) ve 1999–2007 doğumlu olma şartıyla son başvuru bugün e-Devlet üzerinden yapılır.",
         link: "https://www.ilan.gov.tr/ilan/2299648/kamu-akademik-personel-askeri-personel-alimlari-icisleri%C2%A0bakanligi%C2%A0jandarma%C2%A0ve%C2%A0sahil%C2%A0guvenlik%C2%A0akademisi%C2%A0baskanligindan-uzman-erbas-temin-ilani",
         aciliyet: "high"
     },
