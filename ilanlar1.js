@@ -1,56 +1,20 @@
-window.SON_GUNCELLEME = "7 Aralık 2026";
+window.SON_GUNCELLEME = "8 Aralık 2026";
 
 window.ILANLAR_1 = [
     {
         id: "p1_1",
-        kurum: "Konak Belediyesi (İŞKUR e-Şube)",
-        pozisyon: "50 Geçici İşçi (40 Beden İşçisi, 10 Yük Taşıma Şoförü) — İzmir / Konak",
-        kanalLabel: "🏢 İŞKUR e-Şube",
-        sonTarih: "7 Aralık 2026",
-        baslangic: "2026-12-02",
-        bitis: "2026-12-07",
-        sartlar: "KPSS şartsız, en az ilkokul mezunu ve Konak ikametli adaylar için son başvuru bugün; esube.iskur.gov.tr veya ALO 170 üzerinden başvurulur, kura 24 Aralık'ta yapılır.",
-        link: "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanAra.aspx?mid=&il=35",
-        aciliyet: "high"
-    },
-    {
-        id: "p1_2",
-        kurum: "İçişleri Bakanlığı",
-        pozisyon: "60 Kaymakam Adayı (Mülki İdare Amirliği — Türkiye Geneli)",
-        kanalLabel: "🏛️ İçişleri / ÖSYM",
-        sonTarih: "7 Aralık 2026",
-        baslangic: "2026-12-01",
-        bitis: "2026-12-07",
-        sartlar: "Ön başvurular için son gün bugün; nihai başvurular 16–21 Aralık 2026 tarihlerinde alınır, yazılı sınav 31 Ocak 2027'de ÖSYM tarafından yapılır.",
-        link: "https://www.icisleri.gov.tr/personel/kaymakam-adayligi-sinav-ilani-",
-        aciliyet: "high"
-    },
-    {
-        id: "p1_3",
-        kurum: "Jandarma Genel Komutanlığı (JSGA)",
-        pozisyon: "9.000 Erkek Uzman Erbaş (8.174 Jandarma, 500 Lojistik, 200 Sıhhiye, 100 Muhabere vb. — Türkiye Geneli)",
-        kanalLabel: "💻 e-Devlet / JSGA",
-        sonTarih: "7 Aralık 2026",
-        baslangic: "2026-11-23",
-        bitis: "2026-12-07",
-        sartlar: "2025/2026 KPSS'den en az 60 puan (lojistikte 50 puan veya mesleki yeterlilik belgesi) ve 1999–2007 doğumlu olma şartıyla son başvuru bugün e-Devlet üzerinden yapılır.",
-        link: "https://www.ilan.gov.tr/ilan/2299648/kamu-akademik-personel-askeri-personel-alimlari-icisleri%C2%A0bakanligi%C2%A0jandarma%C2%A0ve%C2%A0sahil%C2%A0guvenlik%C2%A0akademisi%C2%A0baskanligindan-uzman-erbas-temin-ilani",
-        aciliyet: "high"
-    },
-    {
-        id: "p1_4",
         kurum: "Gelir İdaresi Başkanlığı (GİB)",
         pozisyon: "138 Sözleşmeli Personel — İzmir Kontenjanı: 13 Kişi (6 Hizmetli, 3 Tekniker, 2 Şoför, 1 Avukat, 1 Güvenlik)",
         kanalLabel: "💻 e-Devlet Kariyer",
         sonTarih: "9 Aralık 2026",
         baslangic: "2026-12-02",
         bitis: "2026-12-09",
-        sartlar: "2026 KPSS P3/P93/P94 en az 70 puan ve 35 yaş altı şartıyla başvurular 2–9 Aralık 2026 (saat 17.00) arasında Kariyer Kapısı üzerinden alınır; sözlü sınav uygulanır.",
+        sartlar: "2026 KPSS P3/P93/P94 en az 70 puan ve 35 yaş altı şartıyla başvurular 9 Aralık 2026 saat 17.00'ye kadar Kariyer Kapısı üzerinden alınır; sözlü sınav uygulanır.",
         link: "https://www.gib.gov.tr/",
         aciliyet: "high"
     },
     {
-        id: "p1_5",
+        id: "p1_2",
         kurum: "İçişleri Bakanlığı (Merkez & Taşra Teşkilatı)",
         pozisyon: "1.170 Sözleşmeli Personel (4/B) — İzmir Valiliği ve İlçe Teşkilatları Kontenjanlı (Büro, Çağrı Karşılama, Destek)",
         kanalLabel: "💻 e-Devlet / İçişleri",
@@ -59,10 +23,10 @@ window.ILANLAR_1 = [
         bitis: "2026-12-11",
         sartlar: "Lise, ön lisans ve lisans mezunları için 2026 KPSS P3/P93/P94 en az 60 puan ve 35 yaş şartıyla başvurular 7–11 Aralık 2026 (saat 16.00) arasında e-Devlet üzerinden alınır.",
         link: "https://www.izmir.gov.tr/2026-yili-merkez-ve-tasra-teskilatinda-calistirilmak-uzere-4b-sozlesmeli-personel-alimina-iliskin-sozlu-sinav-duyurusu-merkezicerik",
-        aciliyet: "medium"
+        aciliyet: "high"
     },
     {
-        id: "p1_6",
+        id: "p1_3",
         kurum: "Millî Eğitim Bakanlığı (MEB)",
         pozisyon: "15.000 Öğretmen Adayı (Millî Eğitim Akademisi Hazırlık Eğitimi — 65 Branş, Türkiye Geneli)",
         kanalLabel: "💻 MEB Elektronik Başvuru",
@@ -71,10 +35,10 @@ window.ILANLAR_1 = [
         bitis: "2026-12-15",
         sartlar: "2026 MEB-AGS puan türünden en az 50 puan alan ilgili lisans mezunları 9–15 Aralık 2026 (saat 16.00) arasında elektronik ortamda başvuru yapabilir.",
         link: "https://personel.meb.gov.tr/",
-        aciliyet: "normal"
+        aciliyet: "medium"
     },
     {
-        id: "p1_7",
+        id: "p1_4",
         kurum: "Sosyal Güvenlik Kurumu (SGK)",
         pozisyon: "50 Müfettiş Yardımcısı (Rehberlik ve Teftiş Başkanlığı — Türkiye Geneli)",
         kanalLabel: "💻 e-Devlet Kariyer",
