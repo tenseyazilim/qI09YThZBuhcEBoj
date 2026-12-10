@@ -1,32 +1,20 @@
-window.SON_GUNCELLEME = "9 Aralık 2026";
+window.SON_GUNCELLEME = "10 Aralık 2026";
 
 window.ILANLAR_1 = [
     {
         id: "p1_1",
-        kurum: "Gelir İdaresi Başkanlığı (GİB)",
-        pozisyon: "138 Sözleşmeli Personel — İzmir Kontenjanı: 13 Kişi (6 Hizmetli, 3 Tekniker, 2 Şoför, 1 Avukat, 1 Güvenlik)",
-        kanalLabel: "💻 e-Devlet Kariyer",
-        sonTarih: "9 Aralık 2026",
-        baslangic: "2026-12-02",
-        bitis: "2026-12-09",
-        sartlar: "2026 KPSS P3/P93/P94 en az 70 puan ve 35 yaş altı şartıyla son başvuru bugün saat 17.00'ye kadar Kariyer Kapısı üzerinden alınır; sözlü sınav uygulanır.",
-        link: "https://www.gib.gov.tr/",
-        aciliyet: "high"
-    },
-    {
-        id: "p1_2",
         kurum: "İçişleri Bakanlığı (Merkez & Taşra Teşkilatı)",
         pozisyon: "1.170 Sözleşmeli Personel (4/B) — İzmir Valiliği ve İlçe Teşkilatları Kontenjanlı (Büro, Çağrı Karşılama, Destek)",
         kanalLabel: "💻 e-Devlet / İçişleri",
         sonTarih: "11 Aralık 2026",
         baslangic: "2026-12-07",
         bitis: "2026-12-11",
-        sartlar: "Lise, ön lisans ve lisans mezunları için 2026 KPSS P3/P93/P94 en az 60 puan ve 35 yaş şartıyla başvurular 7–11 Aralık 2026 (saat 16.00) arasında e-Devlet üzerinden alınır.",
+        sartlar: "Lise, ön lisans ve lisans mezunları için 2026 KPSS P3/P93/P94 en az 60 puan ve 35 yaş şartıyla başvurular yarın (11 Aralık 2026) saat 16.00'ya kadar e-Devlet üzerinden alınır.",
         link: "https://www.izmir.gov.tr/2026-yili-merkez-ve-tasra-teskilatinda-calistirilmak-uzere-4b-sozlesmeli-personel-alimina-iliskin-sozlu-sinav-duyurusu-merkezicerik",
         aciliyet: "high"
     },
     {
-        id: "p1_3",
+        id: "p1_2",
         kurum: "Millî Eğitim Bakanlığı (MEB)",
         pozisyon: "15.000 Öğretmen Adayı (Millî Eğitim Akademisi Hazırlık Eğitimi — 65 Branş, Türkiye Geneli)",
         kanalLabel: "💻 MEB Elektronik Başvuru",
@@ -38,7 +26,7 @@ window.ILANLAR_1 = [
         aciliyet: "medium"
     },
     {
-        id: "p1_4",
+        id: "p1_3",
         kurum: "Sosyal Güvenlik Kurumu (SGK)",
         pozisyon: "50 Müfettiş Yardımcısı (Rehberlik ve Teftiş Başkanlığı — Türkiye Geneli)",
         kanalLabel: "💻 e-Devlet Kariyer",
