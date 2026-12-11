@@ -1,4 +1,4 @@
-window.SON_GUNCELLEME = "10 Aralık 2026";
+window.SON_GUNCELLEME = "11 Aralık 2026";
 
 window.ILANLAR_1 = [
     {
@@ -9,7 +9,7 @@ window.ILANLAR_1 = [
         sonTarih: "11 Aralık 2026",
         baslangic: "2026-12-07",
         bitis: "2026-12-11",
-        sartlar: "Lise, ön lisans ve lisans mezunları için 2026 KPSS P3/P93/P94 en az 60 puan ve 35 yaş şartıyla başvurular yarın (11 Aralık 2026) saat 16.00'ya kadar e-Devlet üzerinden alınır.",
+        sartlar: "Lise, ön lisans ve lisans mezunları için 2026 KPSS P3/P93/P94 en az 60 puan ve 35 yaş şartıyla son başvuru bugün saat 16.00'ya kadar e-Devlet üzerinden alınır.",
         link: "https://www.izmir.gov.tr/2026-yili-merkez-ve-tasra-teskilatinda-calistirilmak-uzere-4b-sozlesmeli-personel-alimina-iliskin-sozlu-sinav-duyurusu-merkezicerik",
         aciliyet: "high"
     },
@@ -35,7 +35,7 @@ window.ILANLAR_1 = [
         bitis: "2026-12-18",
         sartlar: "2025/2026 KPSS P43 veya P48'den en az 80 puan alan ilgili lisans mezunları için başvurular 7–18 Aralık 2026 tarihlerinde Kariyer Kapısı üzerinden alınır.",
         link: "https://www.ilan.gov.tr/ilan/2296809/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-sosyal-guvenlik-kurumu-baskanligi-mufettis-yardimciligi-giris-sinavi-ilani",
-        aciliyet: "normal"
+        aciliyet: "medium"
     }
 ];
 
