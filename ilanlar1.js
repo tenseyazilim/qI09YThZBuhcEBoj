@@ -1,20 +1,8 @@
-window.SON_GUNCELLEME = "11 Aralık 2026";
+window.SON_GUNCELLEME = "12 Aralık 2026";
 
 window.ILANLAR_1 = [
     {
         id: "p1_1",
-        kurum: "İçişleri Bakanlığı (Merkez & Taşra Teşkilatı)",
-        pozisyon: "1.170 Sözleşmeli Personel (4/B) — İzmir Valiliği ve İlçe Teşkilatları Kontenjanlı (Büro, Çağrı Karşılama, Destek)",
-        kanalLabel: "💻 e-Devlet / İçişleri",
-        sonTarih: "11 Aralık 2026",
-        baslangic: "2026-12-07",
-        bitis: "2026-12-11",
-        sartlar: "Lise, ön lisans ve lisans mezunları için 2026 KPSS P3/P93/P94 en az 60 puan ve 35 yaş şartıyla son başvuru bugün saat 16.00'ya kadar e-Devlet üzerinden alınır.",
-        link: "https://www.izmir.gov.tr/2026-yili-merkez-ve-tasra-teskilatinda-calistirilmak-uzere-4b-sozlesmeli-personel-alimina-iliskin-sozlu-sinav-duyurusu-merkezicerik",
-        aciliyet: "high"
-    },
-    {
-        id: "p1_2",
         kurum: "Millî Eğitim Bakanlığı (MEB)",
         pozisyon: "15.000 Öğretmen Adayı (Millî Eğitim Akademisi Hazırlık Eğitimi — 65 Branş, Türkiye Geneli)",
         kanalLabel: "💻 MEB Elektronik Başvuru",
@@ -23,10 +11,10 @@ window.ILANLAR_1 = [
         bitis: "2026-12-15",
         sartlar: "2026 MEB-AGS puan türünden en az 50 puan alan ilgili lisans mezunları 9–15 Aralık 2026 (saat 16.00) arasında elektronik ortamda başvuru yapabilir.",
         link: "https://personel.meb.gov.tr/",
-        aciliyet: "medium"
+        aciliyet: "high"
     },
     {
-        id: "p1_3",
+        id: "p1_2",
         kurum: "Sosyal Güvenlik Kurumu (SGK)",
         pozisyon: "50 Müfettiş Yardımcısı (Rehberlik ve Teftiş Başkanlığı — Türkiye Geneli)",
         kanalLabel: "💻 e-Devlet Kariyer",
