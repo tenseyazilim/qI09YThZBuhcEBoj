@@ -1,4 +1,4 @@
-window.SON_GUNCELLEME = "13 Aralık 2026";
+window.SON_GUNCELLEME = "15 Aralık 2026";
 
 window.ILANLAR_1 = [
     {
@@ -9,7 +9,7 @@ window.ILANLAR_1 = [
         sonTarih: "15 Aralık 2026",
         baslangic: "2026-12-09",
         bitis: "2026-12-15",
-        sartlar: "2026 MEB-AGS puan türünden en az 50 puan alan ilgili lisans mezunları 9–15 Aralık 2026 (saat 16.00) arasında elektronik ortamda başvuru yapabilir.",
+        sartlar: "2026 MEB-AGS puan türünden en az 50 puan alan ilgili lisans mezunları için son başvuru bugün saat 16.00'ya kadar elektronik ortamda yapılır.",
         link: "https://personel.meb.gov.tr/",
         aciliyet: "high"
     },
@@ -23,7 +23,7 @@ window.ILANLAR_1 = [
         bitis: "2026-12-18",
         sartlar: "2025/2026 KPSS P43 veya P48'den en az 80 puan alan ilgili lisans mezunları için başvurular 7–18 Aralık 2026 tarihlerinde Kariyer Kapısı üzerinden alınır.",
         link: "https://www.ilan.gov.tr/ilan/2296809/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-sosyal-guvenlik-kurumu-baskanligi-mufettis-yardimciligi-giris-sinavi-ilani",
-        aciliyet: "medium"
+        aciliyet: "high"
     }
 ];
 
