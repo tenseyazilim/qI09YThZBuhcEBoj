@@ -1,4 +1,4 @@
-window.SON_GUNCELLEME = "17 Aralık 2026";
+window.SON_GUNCELLEME = "18 Aralık 2026";
 
 window.ILANLAR_1 = [
     {
@@ -9,7 +9,7 @@ window.ILANLAR_1 = [
         sonTarih: "18 Aralık 2026",
         baslangic: "2026-12-07",
         bitis: "2026-12-18",
-        sartlar: "2025/2026 KPSS P43 veya P48'den en az 80 puan alan ilgili lisans mezunları için başvurular yarın (18 Aralık 2026) sona eriyor; başvurular Kariyer Kapısı üzerinden alınır.",
+        sartlar: "2025/2026 KPSS P43 veya P48'den en az 80 puan alan ilgili lisans mezunları için son başvuru bugün (18 Aralık 2026); başvurular Kariyer Kapısı üzerinden alınır.",
         link: "https://www.ilan.gov.tr/ilan/2296809/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-sosyal-guvenlik-kurumu-baskanligi-mufettis-yardimciligi-giris-sinavi-ilani",
         aciliyet: "high"
     },
@@ -28,7 +28,7 @@ window.ILANLAR_1 = [
 ];
 
 window.YAKLASAN_BEKLENTI = {
-    metin: "ÖSYM KPSS-2026/2 merkezi yerleştirme tercihleri 17 Aralık 2026 itibarıyla başladı. Sağlık Bakanlığı 38.000 hekim dışı personel ve 34. Dönem POMEM (10.000+) kılavuzlarının Aralık ayı içinde yayımlanması bekleniyor.",
+    metin: "ÖSYM KPSS-2026/2 merkezi yerleştirme tercihleri 24 Aralık 2026'ya kadar devam ediyor. Sağlık Bakanlığı 38.000 hekim dışı personel ve 34. Dönem POMEM (10.000+) kılavuzlarının Aralık ayı içinde yayımlanması bekleniyor.",
     link: "https://www.osym.gov.tr/",
     linkMetni: "ÖSYM Duyuruları ↗"
 };
