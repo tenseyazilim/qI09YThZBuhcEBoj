@@ -1,20 +1,8 @@
-window.SON_GUNCELLEME = "18 Aralık 2026";
+window.SON_GUNCELLEME = "19 Aralık 2026";
 
 window.ILANLAR_1 = [
     {
         id: "p1_1",
-        kurum: "Sosyal Güvenlik Kurumu (SGK)",
-        pozisyon: "50 Müfettiş Yardımcısı (Rehberlik ve Teftiş Başkanlığı — Türkiye Geneli)",
-        kanalLabel: "💻 e-Devlet Kariyer",
-        sonTarih: "18 Aralık 2026",
-        baslangic: "2026-12-07",
-        bitis: "2026-12-18",
-        sartlar: "2025/2026 KPSS P43 veya P48'den en az 80 puan alan ilgili lisans mezunları için son başvuru bugün (18 Aralık 2026); başvurular Kariyer Kapısı üzerinden alınır.",
-        link: "https://www.ilan.gov.tr/ilan/2296809/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-sosyal-guvenlik-kurumu-baskanligi-mufettis-yardimciligi-giris-sinavi-ilani",
-        aciliyet: "high"
-    },
-    {
-        id: "p1_2",
         kurum: "ÖSYM (KPSS-2026/2 Merkezi Yerleştirme)",
         pozisyon: "Merkezi Kamu Memur & Sözleşmeli Kadroları (Ortaöğretim, Ön Lisans, Lisans — İzmir Dahil Türkiye Geneli)",
         kanalLabel: "🏛️ ÖSYM AİS",

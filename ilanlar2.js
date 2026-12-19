@@ -21,6 +21,6 @@ window.ILANLAR_2 = [
         bitis: "2026-12-22",
         sartlar: "Engelli kadrosu kapsamında 1 beden işçisi alınacaktır. Başvurular Merkez Mah. Başkomutan Atatürk Cad. No:8/D Karaburun/İzmir adresine yapılmaktadır.",
         link: "https://www.iskur.gov.tr/medya/cs2amubs/izmir-karaburun-belediyesi-personel-ltd-%C5%9Fti.pdf",
-        aciliyet: "medium"
+        aciliyet: "high"
     }
 ];
