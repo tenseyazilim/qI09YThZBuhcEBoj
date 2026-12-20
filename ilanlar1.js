@@ -1,4 +1,4 @@
-window.SON_GUNCELLEME = "19 Aralık 2026";
+window.SON_GUNCELLEME = "20 Aralık 2026";
 
 window.ILANLAR_1 = [
     {
