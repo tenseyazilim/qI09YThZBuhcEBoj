@@ -1,4 +1,4 @@
-window.SON_GUNCELLEME = "20 Aralık 2026";
+window.SON_GUNCELLEME = "22 Aralık 2026";
 
 window.ILANLAR_1 = [
     {
@@ -11,7 +11,7 @@ window.ILANLAR_1 = [
         bitis: "2026-12-24",
         sartlar: "2026 KPSS puanıyla mülakatsız merkezi yerleştirme tercihleri 17–24 Aralık 2026 tarihleri arasında ÖSYM Aday İşlemleri Sistemi (AİS) üzerinden yapılır.",
         link: "https://www.osym.gov.tr/",
-        aciliyet: "medium"
+        aciliyet: "high"
     }
 ];
 
