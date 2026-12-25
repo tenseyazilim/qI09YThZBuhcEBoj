@@ -1,4 +1,4 @@
-window.SON_GUNCELLEME = "22 Aralık 2026";
+window.SON_GUNCELLEME = "23 Aralık 2026";
 
 window.ILANLAR_1 = [
     {
@@ -9,14 +9,14 @@ window.ILANLAR_1 = [
         sonTarih: "24 Aralık 2026",
         baslangic: "2026-12-17",
         bitis: "2026-12-24",
-        sartlar: "2026 KPSS puanıyla mülakatsız merkezi yerleştirme tercihleri 17–24 Aralık 2026 tarihleri arasında ÖSYM Aday İşlemleri Sistemi (AİS) üzerinden yapılır.",
+        sartlar: "2026 KPSS puanıyla mülakatsız merkezi yerleştirme tercihleri yarın (24 Aralık 2026) sona eriyor; işlemler ÖSYM Aday İşlemleri Sistemi (AİS) üzerinden yapılır.",
         link: "https://www.osym.gov.tr/",
         aciliyet: "high"
     }
 ];
 
 window.YAKLASAN_BEKLENTI = {
-    metin: "ÖSYM KPSS-2026/2 merkezi yerleştirme tercihleri 24 Aralık 2026'ya kadar devam ediyor. Sağlık Bakanlığı 38.000 hekim dışı personel ve 34. Dönem POMEM (10.000+) kılavuzlarının Aralık ayı içinde yayımlanması bekleniyor.",
+    metin: "ÖSYM KPSS-2026/2 merkezi yerleştirme tercihleri yarın (24 Aralık 2026) sona eriyor. Sağlık Bakanlığı 38.000 hekim dışı personel ve 34. Dönem POMEM (10.000+) kılavuzlarının Aralık ayı içinde yayımlanması bekleniyor.",
     link: "https://www.osym.gov.tr/",
     linkMetni: "ÖSYM Duyuruları ↗"
 };
