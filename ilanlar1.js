@@ -15,6 +15,18 @@ window.ILANLAR_1 = [
     },
     {
         id: "p1_2",
+        kurum: "Ödemiş Sosyal Yardımlaşma ve Dayanışma Vakfı (SYDV)",
+        pozisyon: "3 Geçici Personel Alımı (2 Temizlik Görevlisi, 1 Yardımcı Hizmet Görevlisi)",
+        kanalLabel: "🤝 SYDV / İŞKUR Kurum Dışı",
+        sonTarih: "31 Aralık 2026",
+        baslangic: "2026-12-25",
+        bitis: "2026-12-31",
+        sartlar: "KPSS şartsız, 18–45 yaş ve Ödemiş ikameti şartlı geçici alımdır (Ocak–Aralık 2027; Temizlik için en az ilkokul, Yardımcı Hizmet için en az lise, erkek adaylarda B sınıfı ehliyet). Başvurular 31 Aralık 2026 saat 17.00'ye kadar Ödemiş SYDV'ye (Atatürk Mah. Yarbay Cad. No:38A-40A) şahsen yapılır; mülakat 6 Ocak 2027'dedir.",
+        link: "https://www.iskur.gov.tr/ilanlar/kurumdisi-kamu-isci-alim-ilanlari/?il=izmir&idId=izmir",
+        aciliyet: "medium"
+    },
+    {
+        id: "p1_3",
         kurum: "Sosyal Güvenlik Kurumu (SGK — Young-Up Projesi)",
         pozisyon: "İzmir Yerel Ofis 3 Sözleşmeli Personel (1 Yerel Takım Lideri, 2 Operasyon Görevlisi)",
         kanalLabel: "🏛️ SGK Proje Alımı",
@@ -28,7 +40,7 @@ window.ILANLAR_1 = [
 ];
 
 window.YAKLASAN_BEKLENTI = {
-    metin: "Sağlık Bakanlığı'nın 29.061 sözleşmeli personel ÖSYM kılavuzu ile 34. Dönem POMEM duyurusu bekleniyor. Ayrıca Dikili Belediyesi 3 memur (2 İnşaat Müh., 1 Mimar; KPSS P3 70+, B ehliyet) alımı 8–10 Şubat 2027'de açılacak.",
+    metin: "Sağlık Bakanlığı'nın 29.061 sözleşmeli personel ÖSYM kılavuzu ile 34. Dönem POMEM duyurusu bekleniyor. Dikili Belediyesi 3 memur (2 İnşaat Müh., 1 Mimar; KPSS P3 70+, B ehliyet) alımı 8–10 Şubat 2027'de; İçişleri Bakanlığı İl Planlama Uzman Yrd. (İzmir dahil 15 il) başvuruları 29 Mart–2 Nisan 2027'de açılacak.",
     link: "https://www.seriq.com.tr/kamu-ilanlari/alim/izmir/",
     linkMetni: "SeriQ Takvimi ↗"
 };
