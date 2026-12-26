@@ -1,0 +1,89 @@
+name: Cloud Push Notification
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - bulut_tarama.js
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install pywebpush
+        run: pip install --quiet pywebpush
+
+      - name: Send Web Push notification
+        env:
+          VAPID_PRIVATE_KEY: ${{ secrets.VAPID_PRIVATE_KEY }}
+          PUSH_SUBSCRIPTION_JSON: ${{ secrets.PUSH_SUBSCRIPTION_JSON }}
+          EVENT_NAME: ${{ github.event_name }}
+        run: |
+          python - <<'PY'
+          import datetime as dt, json, os, re, subprocess
+          from pywebpush import webpush
+
+          vapid_key = os.environ.get("VAPID_PRIVATE_KEY", "").strip()
+          sub_raw = os.environ.get("PUSH_SUBSCRIPTION_JSON", "").strip()
+          event_name = os.environ.get("EVENT_NAME", "")
+          if not vapid_key or not sub_raw:
+              raise SystemExit("Missing VAPID_PRIVATE_KEY or PUSH_SUBSCRIPTION_JSON secret.")
+
+          sub = json.loads(sub_raw)
+          js = (
+              "const fs=require('fs');"
+              "global.window={};"
+              "eval(fs.readFileSync('bulut_tarama.js','utf8'));"
+              "console.log(JSON.stringify(window.BULUT_TARAMA||{}));"
+          )
+          data = json.loads(subprocess.check_output(["node", "-e", js], text=True, encoding="utf-8"))
+          jobs = data.get("ilanlar") if isinstance(data.get("ilanlar"), list) else []
+
+          today_iso = dt.datetime.now(dt.timezone(dt.timedelta(hours=3))).strftime("%Y-%m-%d")
+          active = [
+              j for j in jobs
+              if not (re.match(r"^\d{4}-\d{2}-\d{2}$", str(j.get("bitis") or "").strip()) and str(j.get("bitis")).strip() < today_iso)
+          ]
+
+          if active:
+              top = active[0]
+              if len(active) == 1:
+                  title = f"☁️ Bulut: {str(top.get('kurum', ''))[:42]}"
+                  body = f"{top.get('pozisyon', '')} — Son: {top.get('sonTarih', top.get('bitis', ''))}"
+              else:
+                  title = f"☁️ Bulut Taraması: {len(active)} Aktif İlan!"
+                  body = f"Başta: {top.get('kurum', '')} (Son: {top.get('sonTarih', '')}). İncelemek için dokun."
+          elif event_name == "workflow_dispatch":
+              title = "☁️ Bulut Bildirim Sistemi Hazır!"
+              body = "PC kapalıyken bulut taraması yeni ilan bulduğunda bildirim buradan gelecek."
+          else:
+              print("No active cloud listings found; skipping notification.")
+              raise SystemExit(0)
+
+          payload = json.dumps(
+              {"title": title, "body": body, "url": "./#acil", "tag": f"cloud-{today_iso}"},
+              ensure_ascii=False,
+          )
+          webpush(
+              subscription_info=sub,
+              data=payload,
+              vapid_private_key=vapid_key,
+              vapid_claims={"sub": "mailto:noreply@tenseyazilim.github.io"},
+              ttl=43200,
+              timeout=15,
+          )
+          print("CLOUD_PUSH_SENT_OK")
+          PY
