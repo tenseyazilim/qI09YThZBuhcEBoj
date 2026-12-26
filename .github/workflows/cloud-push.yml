@@ -83,6 +83,7 @@ jobs:
               vapid_private_key=vapid_key,
               vapid_claims={"sub": "mailto:noreply@tenseyazilim.github.io"},
               ttl=43200,
+              headers={"Urgency": "high"},
               timeout=15,
           )
           print("CLOUD_PUSH_SENT_OK")
