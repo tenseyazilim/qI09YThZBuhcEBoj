@@ -1,4 +1,4 @@
-const CACHE_NAME = 'izmir-ilan-pwa-v1';
+const CACHE_NAME = 'izmir-ilan-pwa-v2';
 const SHELL_ASSETS = [
   './',
   './index.html',
@@ -42,5 +42,56 @@ self.addEventListener('fetch', (event) => {
         return res;
       })
       .catch(() => caches.match(req).then((cached) => cached || caches.match('./index.html')))
+  );
+});
+
+self.addEventListener('push', (event) => {
+  let data = {
+    title: 'İzmir İlan Güncellemesi',
+    body: 'Yeni ilan veya yaklaşan son gün var. Görmek için dokun.',
+    url: './#acil',
+    tag: 'izmir-ilan'
+  };
+  if (event.data) {
+    try {
+      const parsed = event.data.json();
+      if (parsed && typeof parsed === 'object') {
+        data = {
+          title: parsed.title || data.title,
+          body: parsed.body || data.body,
+          url: parsed.url || data.url,
+          tag: parsed.tag || data.tag
+        };
+      }
+    } catch (e) {
+      const txt = event.data.text();
+      if (txt) data.body = txt;
+    }
+  }
+  event.waitUntil(
+    self.registration.showNotification(data.title, {
+      body: data.body,
+      icon: './icon-192.png',
+      badge: './icon-192.png',
+      tag: data.tag,
+      renotify: true,
+      data: { url: data.url }
+    })
+  );
+});
+
+self.addEventListener('notificationclick', (event) => {
+  event.notification.close();
+  const targetUrl = new URL((event.notification.data && event.notification.data.url) || './#acil', self.location.origin + self.location.pathname).href;
+  event.waitUntil(
+    clients.matchAll({ type: 'window', includeUncontrolled: true }).then((windowClients) => {
+      for (const client of windowClients) {
+        if (client.url.startsWith(self.location.origin) && 'focus' in client) {
+          client.navigate(targetUrl).catch(() => {});
+          return client.focus();
+        }
+      }
+      if (clients.openWindow) return clients.openWindow(targetUrl);
+    })
   );
 });

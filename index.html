@@ -75,6 +75,10 @@
                         <span class="hidden sm:inline">Uygulamayı Yükle</span>
                         <span class="sm:hidden">Yükle</span>
                     </button>
+                    <button id="pushSetupBtn" type="button" onclick="openPushModal()" class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[10px] sm:text-[11px] font-semibold bg-slate-800/90 hover:bg-amber-500/20 text-slate-300 hover:text-amber-300 border border-slate-700/80 hover:border-amber-500/40 transition-all active:scale-95">
+                        <span id="pushSetupBtnIcon">🔔</span>
+                        <span id="pushSetupBtnLabel">Bildirim</span>
+                    </button>
                 </div>
                 <p id="headerSubtitle" class="text-xs sm:text-sm text-slate-400 mt-1 leading-snug">İlanları kaçırmamak için tüm sekmeleri kontrol edin</p>
             </div>
@@ -139,6 +143,38 @@
     </section>
 </main>
 
+<div id="pushModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/80 backdrop-blur-sm p-4" onclick="if(event.target===this) closePushModal()">
+    <div class="w-full max-w-md rounded-2xl bg-slate-900 border border-slate-700/90 shadow-2xl p-5 space-y-3.5">
+        <div class="flex items-start justify-between gap-3">
+            <div>
+                <h3 class="text-base font-bold text-slate-100">🔔 Direkt Telefon Bildirimi</h3>
+                <p class="text-xs text-slate-400 mt-0.5">Telegram veya hesap yok. Şifre içermez; sadece bu siteye özel anonim bildirim kodu üretir.</p>
+            </div>
+            <button type="button" onclick="closePushModal()" class="text-slate-400 hover:text-slate-200 text-lg leading-none px-1.5 py-0.5 rounded-lg hover:bg-slate-800">✕</button>
+        </div>
+
+        <div id="pushModalStatus" class="text-xs rounded-xl px-3 py-2.5 bg-slate-950/70 border border-slate-800 text-slate-300 leading-relaxed">
+            Bildirimleri etkinleştirmek için aşağıdaki butona dokun.
+        </div>
+
+        <button id="pushEnableBtn" type="button" onclick="enablePushNotifications()" class="w-full py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-sm transition-all active:scale-[0.98]">
+            🔔 İzin Ver ve Kodu Oluştur
+        </button>
+
+        <div id="pushSubBox" class="hidden space-y-2">
+            <label class="block text-[11px] font-semibold text-emerald-300">Tek seferlik anonim bildirim kodun (kopyalayıp Antigravity sohbetine yapıştır):</label>
+            <textarea id="pushSubOutput" readonly rows="4" class="w-full rounded-xl bg-slate-950 border border-slate-700 text-[11px] font-mono text-slate-200 p-2.5 focus:outline-none select-all"></textarea>
+            <button type="button" onclick="copyPushSub()" class="w-full py-2 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-semibold text-xs sm:text-sm transition-all active:scale-[0.98]">
+                📋 Abonelik Kodunu Kopyala
+            </button>
+        </div>
+
+        <button id="pushDisableBtn" type="button" onclick="disablePushNotifications()" class="hidden w-full py-2 rounded-xl bg-slate-800 hover:bg-rose-950/60 text-slate-400 hover:text-rose-300 border border-slate-700/80 hover:border-rose-500/40 font-semibold text-xs transition-all">
+            Bildirimi Kapat (Aboneliği İptal Et)
+        </button>
+    </div>
+</div>
+
 <div id="toast" class="fixed bottom-24 left-1/2 -translate-x-1/2 z-50 hidden items-center gap-2 bg-slate-800 text-emerald-300 border border-emerald-500/40 text-xs font-semibold px-4 py-2.5 rounded-full shadow-xl">
     <span>✓</span>
     <span id="toastMsg">Kopyalandı</span>
@@ -183,7 +219,7 @@
 
     let allLinks = [];
     let cvBanks = [];
-    let activeTab = sessionStorage.getItem(ACTIVE_TAB_KEY) || 'linkler';
+    let activeTab = window.location.hash === '#acil' ? 'acil' : (sessionStorage.getItem(ACTIVE_TAB_KEY) || 'linkler');
     let currentFilter = 'all';
     let urgentStatusFilter = 'all';
     let cvStatusFilter = 'all';
@@ -1135,9 +1171,158 @@
         });
     }
 
+    const VAPID_PUBLIC_KEY = 'BDFMnQiGxUF_ixWOxbk_6Kjoi5UTifnPk1cTvEmtFHVCybkRIT-Lq5FAY5hnw0HyQv_HiLsWsOWlLM-foETNWzY';
+
+    function urlBase64ToUint8Array(base64String) {
+        const padding = '='.repeat((4 - (base64String.length % 4)) % 4);
+        const base64 = (base64String + padding).replace(/-/g, '+').replace(/_/g, '/');
+        const rawData = window.atob(base64);
+        const outputArray = new Uint8Array(rawData.length);
+        for (let i = 0; i < rawData.length; ++i) outputArray[i] = rawData.charCodeAt(i);
+        return outputArray;
+    }
+
+    function isIosDevice() {
+        return /iphone|ipad|ipod/i.test(window.navigator.userAgent || '');
+    }
+
+    function setPushStatus(msg, tone) {
+        const el = document.getElementById('pushModalStatus');
+        if (!el) return;
+        const toneCls = tone === 'ok'
+            ? 'bg-emerald-950/35 border-emerald-500/40 text-emerald-200'
+            : (tone === 'err' ? 'bg-rose-950/35 border-rose-500/40 text-rose-200' : 'bg-slate-950/70 border-slate-800 text-slate-300');
+        el.className = `text-xs rounded-xl px-3 py-2.5 border leading-relaxed ${toneCls}`;
+        el.textContent = msg;
+    }
+
+    async function refreshPushBtnState() {
+        const btn = document.getElementById('pushSetupBtn');
+        const lbl = document.getElementById('pushSetupBtnLabel');
+        if (!btn || !lbl) return;
+        if (!('serviceWorker' in navigator) || !('PushManager' in window)) return;
+        try {
+            const reg = await navigator.serviceWorker.getRegistration();
+            const sub = reg ? await reg.pushManager.getSubscription() : null;
+            if (sub) {
+                btn.className = 'inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[10px] sm:text-[11px] font-semibold bg-emerald-500/15 hover:bg-emerald-500/25 text-emerald-300 border border-emerald-500/40 transition-all active:scale-95';
+                lbl.textContent = 'Bildirim Açık';
+            } else {
+                btn.className = 'inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[10px] sm:text-[11px] font-semibold bg-slate-800/90 hover:bg-amber-500/20 text-slate-300 hover:text-amber-300 border border-slate-700/80 hover:border-amber-500/40 transition-all active:scale-95';
+                lbl.textContent = 'Bildirim';
+            }
+        } catch (e) {}
+    }
+
+    async function openPushModal() {
+        const modal = document.getElementById('pushModal');
+        modal.classList.remove('hidden');
+        modal.classList.add('flex');
+
+        const subBox = document.getElementById('pushSubBox');
+        const disableBtn = document.getElementById('pushDisableBtn');
+        const enableBtn = document.getElementById('pushEnableBtn');
+
+        if (isIosDevice() && !isRunningStandalone()) {
+            setPushStatus('iPhone/iPad için önce Paylaş → "Ana Ekrana Ekle" ile uygulamayı ana ekrana ekle, ardından oradan açıp Bildirim butonuna bas.', 'err');
+            enableBtn.classList.add('hidden');
+            return;
+        }
+        if (window.location.protocol === 'file:' || !('serviceWorker' in navigator) || !('PushManager' in window) || !('Notification' in window)) {
+            setPushStatus('Bu tarayıcı veya ortam doğrudan Web Push bildirimlerini desteklemiyor. Android Chrome veya masaüstü Chrome/Edge kullan.', 'err');
+            enableBtn.classList.add('hidden');
+            return;
+        }
+
+        enableBtn.classList.remove('hidden');
+        try {
+            const reg = await navigator.serviceWorker.ready;
+            const sub = await reg.pushManager.getSubscription();
+            if (sub) {
+                document.getElementById('pushSubOutput').value = JSON.stringify(sub.toJSON());
+                subBox.classList.remove('hidden');
+                disableBtn.classList.remove('hidden');
+                enableBtn.textContent = '🔄 Kodu Yeniden Göster';
+                setPushStatus('Bu cihazda bildirimler açık! Henüz kaydetmediysen aşağıdaki kodu kopyalayıp bana yapıştır.', 'ok');
+            } else {
+                subBox.classList.add('hidden');
+                disableBtn.classList.add('hidden');
+                enableBtn.textContent = '🔔 İzin Ver ve Kodu Oluştur';
+                setPushStatus('Bildirimleri etkinleştirmek için aşağıdaki butona dokun ve tarayıcı iznini onayla.');
+            }
+        } catch (e) {
+            setPushStatus('Servis hazırlanırken hata oluştu: ' + (e.message || e), 'err');
+        }
+    }
+
+    function closePushModal() {
+        const modal = document.getElementById('pushModal');
+        modal.classList.add('hidden');
+        modal.classList.remove('flex');
+    }
+
+    async function enablePushNotifications() {
+        try {
+            const perm = await Notification.requestPermission();
+            if (perm !== 'granted') {
+                setPushStatus('Bildirim izni verilmedi. Tarayıcı site ayarlarından bildirim iznini açıp tekrar dene.', 'err');
+                return;
+            }
+            const reg = await navigator.serviceWorker.ready;
+            let sub = await reg.pushManager.getSubscription();
+            if (!sub) {
+                sub = await reg.pushManager.subscribe({
+                    userVisibleOnly: true,
+                    applicationServerKey: urlBase64ToUint8Array(VAPID_PUBLIC_KEY)
+                });
+            }
+            document.getElementById('pushSubOutput').value = JSON.stringify(sub.toJSON());
+            document.getElementById('pushSubBox').classList.remove('hidden');
+            document.getElementById('pushDisableBtn').classList.remove('hidden');
+            document.getElementById('pushEnableBtn').textContent = '🔄 Kodu Yeniden Göster';
+            setPushStatus('Harika! Anonim bildirim kodun oluşturuldu. Şimdi aşağıdaki "Kopyala" butonuna basıp kodu sohbete yapıştır.', 'ok');
+            refreshPushBtnState();
+        } catch (e) {
+            setPushStatus('Bildirim aboneliği oluşturulamadı: ' + (e.message || e), 'err');
+        }
+    }
+
+    function copyPushSub() {
+        const ta = document.getElementById('pushSubOutput');
+        if (!ta || !ta.value) return;
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(ta.value).then(() => showToast('Abonelik kodu kopyalandı!')).catch(() => {
+                ta.select();
+                document.execCommand('copy');
+                showToast('Abonelik kodu kopyalandı!');
+            });
+        } else {
+            ta.select();
+            document.execCommand('copy');
+            showToast('Abonelik kodu kopyalandı!');
+        }
+    }
+
+    async function disablePushNotifications() {
+        try {
+            const reg = await navigator.serviceWorker.ready;
+            const sub = await reg.pushManager.getSubscription();
+            if (sub) await sub.unsubscribe();
+            document.getElementById('pushSubOutput').value = '';
+            document.getElementById('pushSubBox').classList.add('hidden');
+            document.getElementById('pushDisableBtn').classList.add('hidden');
+            document.getElementById('pushEnableBtn').textContent = '🔔 İzin Ver ve Kodu Oluştur';
+            setPushStatus('Bildirim aboneliği bu cihazda kapatıldı.');
+            refreshPushBtnState();
+            showToast('Bildirimler kapatıldı');
+        } catch (e) {
+            setPushStatus('Kapatma sırasında hata: ' + (e.message || e), 'err');
+        }
+    }
+
     if ('serviceWorker' in navigator && window.location.protocol !== 'file:') {
         window.addEventListener('load', () => {
-            navigator.serviceWorker.register('./sw.js').catch(() => {});
+            navigator.serviceWorker.register('./sw.js').then(() => refreshPushBtnState()).catch(() => {});
         });
     }
 
