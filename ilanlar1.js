@@ -15,17 +15,6 @@ window.ILANLAR_1 = [
     },
     {
         id: "p1_2",
-        kurum: "Ulusal Staj Programı (DSİ 2. Bölge İzmir & Kamu Kurumları)",
-        pozisyon: "2027 Yılı Üniversite Öğrencileri Staj Başvuruları (Süre Uzatıldı)",
-        kanalLabel: "🎓 İŞKUR / e-Devlet",
-        sonTarih: "11 Ocak 2027",
-        bitis: "2027-01-11",
-        sartlar: "DSİ 2. Bölge (İzmir) ve diğer kamu kurumlarında 2027 yılı staj başvurularının süresi uzatıldı. Başvurular 11 Ocak 2027 saat 23.59'a kadar ulusalstajprogrami.iskur.gov.tr üzerinden e-Devlet ile alınır.",
-        link: "https://ulusalstajprogrami.iskur.gov.tr",
-        aciliyet: "normal"
-    },
-    {
-        id: "p1_3",
         kurum: "Sosyal Güvenlik Kurumu (SGK — Young-Up Projesi)",
         pozisyon: "İzmir Yerel Ofis 3 Sözleşmeli Personel (1 Yerel Takım Lideri, 2 Operasyon Görevlisi)",
         kanalLabel: "🏛️ SGK Proje Alımı",

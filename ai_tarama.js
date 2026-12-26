@@ -2,11 +2,11 @@ window.AI_TARAMA = {
   "tarih": "26 Aralık 2026",
   "tarihIso": "2026-12-26",
   "saat": "04:12",
-  "aktifIlanSayisi": 5,
+  "aktifIlanSayisi": 4,
   "ozet": {
     "toplam": 221,
-    "ilanVar": 8,
-    "ilanYok": 182,
+    "ilanVar": 7,
+    "ilanYok": 183,
     "korumali": 23,
     "hata": 8
   },
@@ -57,22 +57,6 @@ window.AI_TARAMA = {
         "Kurumdışı Kamu İşçi Alım ...",
         "Kurumdışı Kamu İşçi Alım İlanları",
         "İŞKUR Gençlik Programı"
-      ]
-    },
-    {
-      "id": "y15",
-      "name": "DSİ 2. Bölge Müdürlüğü (İzmir)",
-      "cat": "Onaylanmayan Linkler",
-      "url": "https://bolge02.dsi.gov.tr/",
-      "vip": false,
-      "durum": "ilan_var",
-      "httpCode": 200,
-      "ozet": "2027 yılı üniversite öğrencileri staj başvuruları (Ulusal Staj Programı) 11 Ocak 2027'ye kadar uzatıldı.",
-      "sonDuyurular": [
-        "17.12.2026 ÜNİVERSİTE ÖĞRENCİLERİ İÇİN 2027 YILI STAJ BAŞVURU SÜRESİ UZATILDI",
-        "26.11.2026 DSİ 2. BÖLGE MÜDÜRLÜĞÜ TAŞINMAZ MAL SATIŞ İLANI",
-        "ÜNİVERSİTE ÖĞRENCİLERİ İÇİN 2027 YILI STAJ BAŞVURU SÜRESİ UZATILDI",
-        "02.12.2026 İzmir Ödemiş Beydağ Sulaması 2. Kısım kapsamında toplulaştırma sahaları içerisinde bulunan parsellerin ilanı"
       ]
     },
     {
@@ -630,7 +614,6 @@ window.AI_TARAMA = {
       "httpCode": 200,
       "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
       "sonDuyurular": [
-        "Ulusal Staj Programı 2026 Başvuruları (6 Ocak- 16 Mart 2026)",
         "İzmir İlaç ve Tıbbi Cihaz Dışı Girişimsel Araştırmalar Etik Kurulu Başvuruları Hakkında"
       ]
     },
@@ -711,6 +694,22 @@ window.AI_TARAMA = {
       "httpCode": 200,
       "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
       "sonDuyurular": []
+    },
+    {
+      "id": "y15",
+      "name": "DSİ 2. Bölge Müdürlüğü (İzmir)",
+      "cat": "Onaylanmayan Linkler",
+      "url": "https://bolge02.dsi.gov.tr/",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Yalnızca 2027 staj duyurusu var (staj filtresiyle elendi); aktif personel alım ilanı yok.",
+      "sonDuyurular": [
+        "26.11.2026 DSİ 2. BÖLGE MÜDÜRLÜĞÜ TAŞINMAZ MAL SATIŞ İLANI",
+        "02.12.2026 İzmir Ödemiş Beydağ Sulaması 2. Kısım kapsamında toplulaştırma sahaları içerisinde bulunan parsellerin ilanı",
+        "20.11.2026 Ödemiş Beydağ Sulaması 2. Kısım İşi AT&TİGH Projesi İzmir Ödemiş İlçesi Emmioğlu ve Örnekçiftliği Mahalleleri 2. Askı Duyurusu",
+        "DURUM PERSONEL DURUMU ARAÇ GEREÇ DURUMU"
+      ]
     },
     {
       "id": "y17",
@@ -958,8 +957,7 @@ window.AI_TARAMA = {
       "sonDuyurular": [
         "Mahalle Kapatma Duyurusu hk.",
         "İkamet İzni Başvuruları Hakkında",
-        "GÜNDEM Haberler İlden Haberler Duyurular",
-        "Üniversete Öğrencileri Staj Başvuruları Hakkında"
+        "GÜNDEM Haberler İlden Haberler Duyurular"
       ]
     },
     {
@@ -1032,7 +1030,6 @@ window.AI_TARAMA = {
       "sonDuyurular": [
         "Laboratuvar Duyuruları",
         "KVKK Bilgilendirme KVKK Duyuru",
-        "Staj İşlemleri Üniversite Stajı Mesleki ve Teknik Anadolu Lisesi Staj Başvuru Başvuru Sorgula Sıkça Sorulan Sorular",
         "Laboratuvar Hizmetlerimiz Laboratuvar Hizmetleri Depo Dezenfeksiyonları Bilgi Föyü Analiz Ücretleri Laboratuvar Duyuruları Bakılan Parametreler Müşteri Memnuniyeti Anketi Laboratuvar Şikayet Bildirim Formu"
       ]
     },
@@ -1452,7 +1449,6 @@ window.AI_TARAMA = {
       "httpCode": 200,
       "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
       "sonDuyurular": [
-        "Ulusal Staj Programı Başvuru Tarihleri Yayınlandı",
         "Hastanemiz SAĞLIK KURULU Birimine Başvuru Yapacak Olan Hastalarımız..."
       ]
     },
@@ -1480,7 +1476,7 @@ window.AI_TARAMA = {
         "egeduyuru@mail.ege.edu.tr",
         "2025 KA171 Personel Ders Verme",
         "2024 KA171 Personel Ders Verme İlanı",
-        "2025 PROJE DÖNEMİ ERASMUS+ STAJ HAREKETLİLİĞİ İLANI"
+        "Kampüs dışından araç ile giriş yapmak isteyenler için Başvuru Formu"
       ]
     },
     {
@@ -1747,8 +1743,8 @@ window.AI_TARAMA = {
       "sonDuyurular": [
         "Reklam Başvuru Talebi",
         "Lisanssız Elektrik Başvurusu",
-        "KARİYER İş İlanları CV Yükle Staj Başvurusu",
-        "MEDYA Haberler Duyurular Fotoğraflar Projeler Ve Tesisler İTOB Panaroma Tanıtım"
+        "MEDYA Haberler Duyurular Fotoğraflar Projeler Ve Tesisler İTOB Panaroma Tanıtım",
+        "ONLİNE Reklam Başvuru Talebi Katılımcı Paneli OSOS Lisanssız Elektrik Başvurusu"
       ]
     },
     {
@@ -1823,10 +1819,7 @@ window.AI_TARAMA = {
       "httpCode": 200,
       "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
       "sonDuyurular": [
-        "İş Başvuru Formu Açık pozisyonlar için başvurunuzu çevrimiçi iletin. İncele",
-        "Staj Başvuru Formu",
-        "Kariyer İş Başvuru Formu Staj Başvuru Formu İk Politikası",
-        "Staj Başvuru Formu Öğrenci staj başvurularınızı buradan oluşturun. İncele"
+        "İş Başvuru Formu Açık pozisyonlar için başvurunuzu çevrimiçi iletin. İncele"
       ]
     },
     {
@@ -1895,8 +1888,7 @@ window.AI_TARAMA = {
       "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
       "sonDuyurular": [
         "Kariyer Politikası",
-        "DUYURULAR İhale Duyuruları",
-        "İNSAN KAYNAKLARI İnsan Kaynakları Politikası Eğitim Politikası TGS Akademi Kariyer Politikası Staj İmkanları Başvuru İmkanları"
+        "DUYURULAR İhale Duyuruları"
       ]
     },
     {
@@ -2148,7 +2140,7 @@ window.AI_TARAMA = {
         "SÖZLEŞMELİ GEMİ ADAMI ALIMI HAKKINDA DUYURU",
         "İKLİM DEĞİŞİKLİĞİ VE KURAKLIK",
         "Kamu Spotları İKLİM DEĞİŞİKLİĞİ VE KURAKLIK",
-        "2027 Yılı Üniversite Öğrencileri Staj Başvuruları"
+        "2027 Yılı Besilik Sığır İthalatı Başvuruları Başladı"
       ]
     },
     {
@@ -2962,10 +2954,7 @@ window.AI_TARAMA = {
       "httpCode": 200,
       "ozet": "Giriş veya bot koruması nedeniyle doğrudan okunamadı; toplayıcı siteler ve web aramasıyla çapraz kontrol edilir.",
       "sonDuyurular": [
-        "ACS Y Youthall Audit Career Summit Online Zirve Etkinlik 07 Ocak Son Başvuru 07 Ocak İncele",
-        "Commencis Cloud Camp 2027 Join us as we pave the way for a thriving digital society. We are Commencis! Commencis helps… Stajyer 31.12.2026 Hibrit",
-        "İnsan Kaynakları Stajyeri (Kısa Dönem) İnsan Kaynakları ekibimize, işe alım ve operasyonel İK süreçlerinde aktif rol alacak, öğrenmeye… Stajyer 24.01.2027 İstanbul",
-        "Commencis Commencis Cloud Camp 2027 Stajyer"
+        "ACS Y Youthall Audit Career Summit Online Zirve Etkinlik 07 Ocak Son Başvuru 07 Ocak İncele"
       ]
     },
     {
