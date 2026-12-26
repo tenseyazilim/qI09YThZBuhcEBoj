@@ -40,7 +40,7 @@ window.ILANLAR_1 = [
 ];
 
 window.YAKLASAN_BEKLENTI = {
-    metin: "Sağlık Bakanlığı'nın 29.061 sözleşmeli personel ÖSYM kılavuzu ile 34. Dönem POMEM duyurusu bekleniyor. Dikili Belediyesi 3 memur (2 İnşaat Müh., 1 Mimar; KPSS P3 70+, B ehliyet) alımı 8–10 Şubat 2027'de; İçişleri Bakanlığı İl Planlama Uzman Yrd. (İzmir dahil 15 il) başvuruları 29 Mart–2 Nisan 2027'de açılacak.",
+    metin: "Sağlık Bakanlığı'nın 29.061 sözleşmeli personel ÖSYM kılavuzu ile 34. Dönem POMEM duyurusu bekleniyor. Dikili Belediyesi 3 memur (2 İnşaat Müh., 1 Mimar; KPSS P3 70+, B ehliyet) alımı 8–10 Şubat 2027'de; İçişleri Bakanlığı İl Planlama Uzman Yrd. (İzmir 1 kadro, KPSSP33) başvuruları 29 Mart–2 Nisan 2027'de açılacak.",
     link: "https://www.seriq.com.tr/kamu-ilanlari/alim/izmir/",
     linkMetni: "SeriQ Takvimi ↗"
 };

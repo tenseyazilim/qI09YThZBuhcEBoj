@@ -1,18 +1,6 @@
 window.ILANLAR_2 = [
     {
         id: "p2_1",
-        kurum: "İZELMAN A.Ş. (İzmir Büyükşehir Belediyesi İştiraki)",
-        pozisyon: "1 Daimi Şehir Plancısı (Genel Müdürlük / Kahramanlar)",
-        kanalLabel: "🏢 Belediye Şirketi / İŞKUR",
-        sonTarih: "26 Aralık 2026",
-        baslangic: "2026-12-24",
-        bitis: "2026-12-26",
-        sartlar: "KPSS şartsız, daimi/tam zamanlı alımdır. Şehir ve Bölge Planlama lisans mezunu, en az 2 yıl deneyimli ve İzmir'de ikamet eden adayların 1 sayfalık fotoğraflı özgeçmişlerini BUGÜN (26 Aralık 2026) saat 17.30'a kadar basvuru@izelman.com.tr adresine e-posta ile göndermesi gerekir.",
-        link: "https://www.iskur.gov.tr/ilanlar/kurumdisi-kamu-isci-alim-ilanlari/?il=izmir&idId=izmir",
-        aciliyet: "high"
-    },
-    {
-        id: "p2_2",
         kurum: "Torbalı Belediyesi — TORBEL A.Ş. (Belediye Şirketi)",
         pozisyon: "1 Daimi Video Kurgu, Montaj ve Efekt Personeli",
         kanalLabel: "🏢 Belediye Şirketi / İŞKUR",
@@ -24,7 +12,7 @@ window.ILANLAR_2 = [
         aciliyet: "normal"
     },
     {
-        id: "p2_3",
+        id: "p2_2",
         kurum: "Torbalı Belediyesi — TORBEL A.Ş. (Belediye Şirketi)",
         pozisyon: "50 Daimi Beden İşçisi",
         kanalLabel: "🏢 Belediye Şirketi / İŞKUR",
