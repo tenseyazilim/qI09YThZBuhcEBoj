@@ -2,12 +2,12 @@ window.AI_TARAMA = {
   "tarih": "26 Aralık 2026",
   "tarihIso": "2026-12-26",
   "saat": "19:10",
-  "aktifIlanSayisi": 7,
+  "aktifIlanSayisi": 11,
   "ozet": {
     "toplam": 221,
-    "ilanVar": 8,
+    "ilanVar": 9,
     "ilanYok": 183,
-    "korumali": 22,
+    "korumali": 21,
     "hata": 8
   },
   "kayitlar": [
@@ -25,7 +25,11 @@ window.AI_TARAMA = {
         "MİLLİ SAVUNMA BAKANLIĞI KARA KUVVETLERİ KOMUTANLIĞI 2026 YILI (2026/3 DÖNEM) SÖZLEŞMELİ ER TEMİNİ 9 Aralık - 29 Aralık",
         "SAĞLIK BAKANLIĞI 8939 SüREKLİ İŞÇİ ALACAK 22 Aralık - 28 Aralık",
         "ANKARA KALKINMA AJANSI 2 SüREKLİ İŞÇİ ALACAK 25 Aralık - 11 Ocak"
-      ]
+      ],
+      "sonTarih": "28 Aralık 2026",
+      "bitis": "2026-12-28",
+      "baslangic": "2026-12-22",
+      "aciliyet": "high"
     },
     {
       "id": "m2",
@@ -41,7 +45,10 @@ window.AI_TARAMA = {
         "Kurumdışı Kamu İşçi Alım ...",
         "İŞKUR Gençlik Programı",
         "Engelli İş Koçluğu"
-      ]
+      ],
+      "sonTarih": "28 Aralık 2026",
+      "bitis": "2026-12-28",
+      "aciliyet": "high"
     },
     {
       "id": "m2_izmir",
@@ -57,7 +64,11 @@ window.AI_TARAMA = {
         "Torbalı Belediyesi — TORBEL A.Ş. (Belediye Şirketi): 1 Daimi Video Kurgu, Montaj ve Efekt Personeli (Son: 7 Ocak 2027)",
         "Ödemiş Sosyal Yardımlaşma ve Dayanışma Vakfı (SYDV): 3 Geçici Personel Alımı (2 Temizlik Görevlisi, 1 Yardımcı Hizmet Görevlisi) (Son: 31 Aralık 2026)",
         "Kamu Memur Alım İlanları"
-      ]
+      ],
+      "sonTarih": "31 Aralık 2026",
+      "bitis": "2026-12-31",
+      "baslangic": "2026-12-25",
+      "aciliyet": "medium"
     },
     {
       "id": "m3",
@@ -71,7 +82,10 @@ window.AI_TARAMA = {
       "sonDuyurular": [
         "Önlisans mezunları vakıf ilanlarına başvuruda bulunamamaktadır. Lisans Mezunu olarak olarak girilen KPSS sınavından alınan puan ile başvuru yapılabilmektdir.",
         "Başvurulacak ilanda 'Aynı ilçede oturuyor olma' şartı olup olmadığı kontrol edilmelidir.İlanda bu şart var ise ikamet edilmeyen vakfın ilanına başvuru yapılamamaktadır."
-      ]
+      ],
+      "sonTarih": "31 Aralık 2026",
+      "bitis": "2026-12-31",
+      "aciliyet": "medium"
     },
     {
       "id": "y11",
@@ -87,7 +101,11 @@ window.AI_TARAMA = {
         "Torbalı Belediyesi — TORBEL A.Ş. (Belediye Şirketi): 1 Daimi Video Kurgu, Montaj ve Efekt Personeli (Son: 7 Ocak 2027)",
         "ARAMIZDAN AYRILANLAR",
         "İHALELER İHALE İLANLARI"
-      ]
+      ],
+      "sonTarih": "7 Ocak 2027",
+      "bitis": "2027-01-07",
+      "baslangic": "2026-12-24",
+      "aciliyet": "normal"
     },
     {
       "id": "n12",
@@ -103,7 +121,11 @@ window.AI_TARAMA = {
         "20 Aralık 2026 2027 Yılı Sosyal Güvenlik Kurumu Özel Diyaliz Merkezlerinden Sağlık Hizmeti Satın Alım Sözleşmesi GENEL SAĞLIK SİGORTASI GENEL MÜDÜRLÜĞÜ",
         "24 Aralık 2026 2027 Yılı Sosyal Güvenlik Kurumu ile Sağlık Hizmeti Sunucuları Arasında Yapılan Sağlık Hizmeti Satın Alım Sözleşmeleri Hakkında GENEL SAĞLIK SİGORTASI GENEL MÜDÜRLÜĞÜ",
         "23 Aralık 2026 Young-Up Projesi Sözleşmeli Personel Seçme Sınavı İlanı SİGORTA PRİMLERİ GENEL MÜDÜRLÜĞÜ"
-      ]
+      ],
+      "sonTarih": "5 Şubat 2027",
+      "bitis": "2027-02-05",
+      "baslangic": "2026-12-23",
+      "aciliyet": "normal"
     },
     {
       "id": "n60",
@@ -119,7 +141,11 @@ window.AI_TARAMA = {
         "Sağlık Bakanlığı (İzmir — 96 Kontenjan): 8.939 Sürekli İşçi (4/D) Alımı (54 Temizlik, 34 Klinik Destek, 8 Silahsız Güvenlik) (Son: 28 Aralık 2026)",
         "2026-TUS 2. Dönem Ek Yerleştirme Sonuçları Hakkında Duyuru Başvurular Entegre Kurumsal İşlem Platformu (EKİP) üzerinden 4 Aralık 2026 – 17 Aralık 2026 tarihleri arasında alınacaktır.",
         "132.Dönem Devlet Hizmeti Yükümlülüğü Kurası Münhal Kadrolar yayımlanmıştır. Tercih Başvuruları 24 Aralık 2026 - 28 Aralık 2026 (saat 18:00'e kadar) tarihleri arasında Entegre Kurumsal ..."
-      ]
+      ],
+      "sonTarih": "28 Aralık 2026",
+      "bitis": "2026-12-28",
+      "baslangic": "2026-12-22",
+      "aciliyet": "high"
     },
     {
       "id": "e1",
@@ -132,7 +158,29 @@ window.AI_TARAMA = {
       "ozet": "Aktif: KKK 2026/3 Dönem Sözleşmeli Er Temini (elektronik son 28 Aralık 2026 23.59, ücret son 29 Aralık 2026 23.30). (Not: MSÜ 61 akademik personel ilanı İzmir dahil 8 Ocak 2027'ye kadar açık.)",
       "sonDuyurular": [
         "Millî Savunma Bakanlığı (Kara Kuvvetleri Komutanlığı): 2026/3 Dönem Sözleşmeli Er Temini (Türkiye Geneli / İzmir Dahil) (Son: 28 Aralık 2026)"
-      ]
+      ],
+      "sonTarih": "28 Aralık 2026",
+      "bitis": "2026-12-28",
+      "baslangic": "2026-12-09",
+      "aciliyet": "high"
+    },
+    {
+      "id": "e53",
+      "name": "Kariyer.net (İzmir)",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.kariyer.net/is-ilanlari/izmir",
+      "vip": false,
+      "durum": "ilan_var",
+      "httpCode": 200,
+      "ozet": "Doğrudan bot korumalı; Google dizini üzerinden İzmir IT Destek, Yardım Masası, Tıbbi Sekreter ve Hasta Kabul (Medicana, Medical Point, Acıbadem Kent, Tınaztepe) ilanları doğrulandı ve Size Özel İlanlar'a eklendi.",
+      "sonDuyurular": [
+        "Aliağa İş İlanları",
+        "Ödemiş İş İlanları",
+        "Amazon İş İlanları",
+        "Torbalı İş İlanları"
+      ],
+      "sonTarih": "Sürekli Güncel",
+      "aciliyet": "medium"
     },
     {
       "id": "h3",
@@ -2901,28 +2949,12 @@ window.AI_TARAMA = {
       "vip": false,
       "durum": "korumali",
       "httpCode": 200,
-      "ozet": "Giriş veya bot koruması nedeniyle doğrudan okunamadı; toplayıcı siteler ve web aramasıyla çapraz kontrol edilir.",
+      "ozet": "Giriş/bot korumalı; web araması ile İzmir IT Support / Help Desk / Bilgi İşlem arama bağlantıları çapraz kontrol edildi.",
       "sonDuyurular": [
         "Kalite Mühendisi Kalite Mühendisi İnka Tuzla Aktif Olarak İşe Alım Yapıyor 1 hafta önce",
         "Çevre Mühendisi Çevre Mühendisi Kalyon İnşaat Iğdır Aktif Olarak İşe Alım Yapıyor 1 hafta önce",
         "Engineering Lead Engineering Lead Kaizen Loyalty Türkiye Aktif Olarak İşe Alım Yapıyor 3 hafta önce",
         "Endüstri Mühendisi Endüstri Mühendisi Yıldız Entegre Kartepe Aktif Olarak İşe Alım Yapıyor 3 hafta önce"
-      ]
-    },
-    {
-      "id": "e53",
-      "name": "Kariyer.net (İzmir)",
-      "cat": "Yeni Linkler (Kontrol Edilecekler)",
-      "url": "https://www.kariyer.net/is-ilanlari/izmir",
-      "vip": false,
-      "durum": "korumali",
-      "httpCode": 200,
-      "ozet": "Giriş veya bot koruması nedeniyle doğrudan okunamadı; toplayıcı siteler ve web aramasıyla çapraz kontrol edilir.",
-      "sonDuyurular": [
-        "Aliağa İş İlanları",
-        "Ödemiş İş İlanları",
-        "Amazon İş İlanları",
-        "Torbalı İş İlanları"
       ]
     },
     {
@@ -2933,7 +2965,7 @@ window.AI_TARAMA = {
       "vip": false,
       "durum": "korumali",
       "httpCode": 200,
-      "ozet": "Giriş veya bot koruması nedeniyle doğrudan okunamadı; toplayıcı siteler ve web aramasıyla çapraz kontrol edilir.",
+      "ozet": "Doğrudan bot korumalı; web aramasında İzmir'de Biolab (Hasta Kayıt/Tıbbi Sekreter), Novar Poliklinik ve kurumsal bilgi işlem ilanları görüldü.",
       "sonDuyurular": [
         "Depo İşçisi (Kemalpaşa)",
         "Favori İş İlanları",
