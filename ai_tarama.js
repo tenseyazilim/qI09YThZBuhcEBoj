@@ -1,0 +1,3060 @@
+window.AI_TARAMA = {
+  "tarih": "26 Aralık 2026",
+  "tarihIso": "2026-12-26",
+  "saat": "04:12",
+  "aktifIlanSayisi": 5,
+  "ozet": {
+    "toplam": 221,
+    "ilanVar": 8,
+    "ilanYok": 182,
+    "korumali": 23,
+    "hata": 8
+  },
+  "kayitlar": [
+    {
+      "id": "m0",
+      "name": "Kamu İlan (SBB)",
+      "cat": "Merkezi",
+      "url": "https://kamuilan.sbb.gov.tr/",
+      "vip": true,
+      "durum": "ilan_var",
+      "httpCode": 200,
+      "ozet": "Aktif ilan doğrulandı: Sağlık Bakanlığı 8.939 sürekli işçi (İzmir 96 kontenjan, son 28 Aralık) ve MSB KKK 2026/3 sözleşmeli er temini.",
+      "sonDuyurular": [
+        "Sağlık Bakanlığı (İzmir — 96 Kontenjan): 8.939 Sürekli İşçi (4/D) Alımı (54 Temizlik, 34 Klinik Destek, 8 Silahsız Güvenlik) (Son: 28 Aralık 2026)",
+        "MİLLİ SAVUNMA BAKANLIĞI KARA KUVVETLERİ KOMUTANLIĞI 2026 YILI (2026/3 DÖNEM) SÖZLEŞMELİ ER TEMİNİ 9 Aralık - 29 Aralık",
+        "SAĞLIK BAKANLIĞI 8939 SüREKLİ İŞÇİ ALACAK 22 Aralık - 28 Aralık",
+        "ANKARA KALKINMA AJANSI 2 SüREKLİ İŞÇİ ALACAK 25 Aralık - 11 Ocak"
+      ]
+    },
+    {
+      "id": "m2",
+      "name": "İŞKUR Kurum Dışı İşçi İlanları",
+      "cat": "Merkezi",
+      "url": "https://www.iskur.gov.tr/ilanlar/kamu-memur-alim-ilanlari/",
+      "vip": true,
+      "durum": "ilan_var",
+      "httpCode": 200,
+      "ozet": "Sağlık Bakanlığı 8.939 sürekli işçi alımı (22–28 Aralık) İŞKUR üzerinden aktif.",
+      "sonDuyurular": [
+        "Kamu Memur Alım İlanları",
+        "Kurumdışı Kamu İşçi Alım ...",
+        "İŞKUR Gençlik Programı",
+        "Engelli İş Koçluğu"
+      ]
+    },
+    {
+      "id": "m2_izmir",
+      "name": "İŞKUR Kurum Dışı Kamu İşçi İlanları (İzmir)",
+      "cat": "Merkezi",
+      "url": "https://www.iskur.gov.tr/ilanlar/kurumdisi-kamu-isci-alim-ilanlari/?il=izmir&idId=izmir",
+      "vip": true,
+      "durum": "ilan_var",
+      "httpCode": 200,
+      "ozet": "İzmir için 96 sürekli işçi kontenjanı (Sağlık Bakanlığı 4/D, son 28 Aralık) aktif; belediye şirketi ilanları kontrol edildi.",
+      "sonDuyurular": [
+        "Kamu Memur Alım İlanları",
+        "Kurumdışı Kamu İşçi Alım ...",
+        "Kurumdışı Kamu İşçi Alım İlanları",
+        "İŞKUR Gençlik Programı"
+      ]
+    },
+    {
+      "id": "y15",
+      "name": "DSİ 2. Bölge Müdürlüğü (İzmir)",
+      "cat": "Onaylanmayan Linkler",
+      "url": "https://bolge02.dsi.gov.tr/",
+      "vip": false,
+      "durum": "ilan_var",
+      "httpCode": 200,
+      "ozet": "2027 yılı üniversite öğrencileri staj başvuruları (Ulusal Staj Programı) 11 Ocak 2027'ye kadar uzatıldı.",
+      "sonDuyurular": [
+        "17.12.2026 ÜNİVERSİTE ÖĞRENCİLERİ İÇİN 2027 YILI STAJ BAŞVURU SÜRESİ UZATILDI",
+        "26.11.2026 DSİ 2. BÖLGE MÜDÜRLÜĞÜ TAŞINMAZ MAL SATIŞ İLANI",
+        "ÜNİVERSİTE ÖĞRENCİLERİ İÇİN 2027 YILI STAJ BAŞVURU SÜRESİ UZATILDI",
+        "02.12.2026 İzmir Ödemiş Beydağ Sulaması 2. Kısım kapsamında toplulaştırma sahaları içerisinde bulunan parsellerin ilanı"
+      ]
+    },
+    {
+      "id": "n12",
+      "name": "SGK Duyurular",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.sgk.gov.tr/duyuru",
+      "vip": false,
+      "durum": "ilan_var",
+      "httpCode": 200,
+      "ozet": "Aktif ilan: Young-Up Projesi İzmir yerel ofis 3 sözleşmeli personel (1 Takım Lideri, 2 Operasyon Görevlisi — son 5 Şubat 2027).",
+      "sonDuyurular": [
+        "Sosyal Güvenlik Kurumu (SGK — Young-Up Projesi): İzmir Yerel Ofis 3 Sözleşmeli Personel (1 Yerel Takım Lideri, 2 Operasyon Görevlisi) (Son: 5 Şubat 2027)",
+        "20 Aralık 2026 2027 Yılı Sosyal Güvenlik Kurumu Özel Diyaliz Merkezlerinden Sağlık Hizmeti Satın Alım Sözleşmesi GENEL SAĞLIK SİGORTASI GENEL MÜDÜRLÜĞÜ",
+        "24 Aralık 2026 2027 Yılı Sosyal Güvenlik Kurumu ile Sağlık Hizmeti Sunucuları Arasında Yapılan Sağlık Hizmeti Satın Alım Sözleşmeleri Hakkında GENEL SAĞLIK SİGORTASI GENEL MÜDÜRLÜĞÜ",
+        "23 Aralık 2026 Young-Up Projesi Sözleşmeli Personel Seçme Sınavı İlanı SİGORTA PRİMLERİ GENEL MÜDÜRLÜĞÜ"
+      ]
+    },
+    {
+      "id": "n60",
+      "name": "Sağlık Bakanlığı YHGM",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://yhgm.saglik.gov.tr/",
+      "vip": false,
+      "durum": "ilan_var",
+      "httpCode": 200,
+      "ozet": "Aktif: 132. Dönem DHY kurası (tabip/uzman tabip) tercihleri 28 Aralık 2026 saat 18.00'e kadar açık.",
+      "sonDuyurular": [
+        "Sağlık Bakanlığı YHGM (132. Dönem DHY Kurası): Tabip ve Uzman Tabip Münhal Kadroları (İzmir Dahil 81 İl) (Son: 28 Aralık 2026)",
+        "Sağlık Bakanlığı (İzmir — 96 Kontenjan): 8.939 Sürekli İşçi (4/D) Alımı (54 Temizlik, 34 Klinik Destek, 8 Silahsız Güvenlik) (Son: 28 Aralık 2026)",
+        "2026-TUS 2. Dönem Ek Yerleştirme Sonuçları Hakkında Duyuru Başvurular Entegre Kurumsal İşlem Platformu (EKİP) üzerinden 4 Aralık 2026 – 17 Aralık 2026 tarihleri arasında alınacaktır.",
+        "132.Dönem Devlet Hizmeti Yükümlülüğü Kurası Münhal Kadrolar yayımlanmıştır. Tercih Başvuruları 24 Aralık 2026 - 28 Aralık 2026 (saat 18:00'e kadar) tarihleri arasında Entegre Kurumsal ..."
+      ]
+    },
+    {
+      "id": "e1",
+      "name": "MSB Personel Temin (İzmir Tersane vb.)",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://personeltemin.msb.gov.tr/",
+      "vip": false,
+      "durum": "ilan_var",
+      "httpCode": 200,
+      "ozet": "Aktif ilan bulundu: 2026/3 Dönem Sözleşmeli Er Temini (Türkiye Geneli / İzmir Dahil) (Son: 28 Aralık 2026).",
+      "sonDuyurular": [
+        "Millî Savunma Bakanlığı (Kara Kuvvetleri Komutanlığı): 2026/3 Dönem Sözleşmeli Er Temini (Türkiye Geneli / İzmir Dahil) (Son: 28 Aralık 2026)"
+      ]
+    },
+    {
+      "id": "e2",
+      "name": "ÖSYM Duyurular (Merkezi KPSS)",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.osym.gov.tr/",
+      "vip": false,
+      "durum": "ilan_var",
+      "httpCode": 200,
+      "ozet": "Aktif: KKK 2026/3 Dönem Sözleşmeli Er Temini (elektronik son 28 Aralık 2026, ücret son 29 Aralık 2026).",
+      "sonDuyurular": [
+        "TABLO-3. Lisans Mezunlarının Tercihleri Arasında Gösterebileceği Kadro ve Pozisyonlar",
+        "TABLO-2. Ön Lisans Mezunlarının Tercihleri Arasında Gösterebileceği Kadro ve Pozisyonlar",
+        "TABLO-1. Ortaöğretim Mezunlarının Tercihleri Arasında Gösterebileceği Kadro ve Pozisyonlar"
+      ]
+    },
+    {
+      "id": "h3",
+      "name": "İlan.gov.tr",
+      "cat": "Haber",
+      "url": "https://www.ilan.gov.tr/ilan/kategori/8/kamu-akademik-personel?aci=50&txv=8&order=desc&field=publish_time",
+      "vip": true,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": []
+    },
+    {
+      "id": "n116",
+      "name": "SeriQ — İzmir Kamu Takvimi",
+      "cat": "Haber",
+      "url": "https://www.seriq.com.tr/kamu-ilanlari/alim/izmir/",
+      "vip": true,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "İzmir kamu takvimi çapraz kontrol edildi; aktif açık ilanlar Acil İlanlar sekmesine eklendi.",
+      "sonDuyurular": [
+        "Sözleşmeli Personel Alımı",
+        "KPSS Şartsız Personel Alımı",
+        "Askerî Personel Alımı",
+        "77 Sürekli İşçi Alacak"
+      ]
+    },
+    {
+      "id": "m3",
+      "name": "Aile ve Sosyal Hizmetler",
+      "cat": "Merkezi",
+      "url": "https://vakifilan.aile.gov.tr/",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "Önlisans mezunları vakıf ilanlarına başvuruda bulunamamaktadır. Lisans Mezunu olarak olarak girilen KPSS sınavından alınan puan ile başvuru yapılabilmektdir.",
+        "Başvurulacak ilanda 'Aynı ilçede oturuyor olma' şartı olup olmadığı kontrol edilmelidir.İlanda bu şart var ise ikamet edilmeyen vakfın ilanına başvuru yapılamamaktadır."
+      ]
+    },
+    {
+      "id": "m4",
+      "name": "İzmir İl Milli Eğitim Müd.",
+      "cat": "Merkezi",
+      "url": "https://izmir.meb.gov.tr/www/duyurular/kategori/2",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": []
+    },
+    {
+      "id": "m5",
+      "name": "İzmir Orman Bölge Müd.",
+      "cat": "Merkezi",
+      "url": "https://www.ogm.gov.tr/izmirobm/duyurular",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": []
+    },
+    {
+      "id": "y13",
+      "name": "İzmir Adliyesi",
+      "cat": "Merkezi",
+      "url": "https://izmir.adalet.gov.tr/Arsiv/duyuru",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "31.07.2026 CTE SÖZLEŞMELİ İNFAZ VE KORUMA MEMURLUĞU ALIMI SÖZLÜ MÜLAHAT TARİHLERİNE İLİŞKİN DUYURU",
+        "11.07.2026 İZMİR ADALET KOMİSYONUNCA YAPILACAK OLAN SÖZLEŞMELİ KADIN VE ERKEK İNFAZ VE KORUMA MEMURLUĞU ALIMINA İLİŞKİN DUYURU",
+        "27.11.2026 İZMİR ADALET KOMİSYONUNCA YAPILAN SÖZLEŞMELİ KADIN VE ERKEK İNFAZ KORUMA MEMURLUĞU, ŞOFÖR, TEKNİSYEN VE AŞÇI ALIMLARI SÖZLÜ SINAVI SONUÇLARINA İLİŞKİN DUYURUDUR",
+        "31.07.2026 CTE SÖZLEŞMELİ AŞÇI ALIMI SÖZLÜ MÜLAKAT TARİHLERİNE İLİŞKİN DUYURU"
+      ]
+    },
+    {
+      "id": "u1",
+      "name": "Ege Üniversitesi",
+      "cat": "Üniversite",
+      "url": "https://personeldb.ege.edu.tr/",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "KPSS-2026/2 kapsamındaki 273 sözleşmeli (4/B) personel tercihi 24 Aralık 2026'da sona erdi; yeni idari/4-B ilan yok.",
+      "sonDuyurular": [
+        "Sözleşmeliden Memuriyete Geçiş İşlemleri",
+        "Kamu Hizmet Envanteri ve Standartı Kamu Hizmet Envanteri (İşçi İşlemleri Şube Müdürlüğü) Kamu Hizmet Standartı (İşçi İşlemleri Şube Müdürlüğü)",
+        "Aday Memurluk İşlemleri",
+        "İdari ve Sözleşmeli İşlemler"
+      ]
+    },
+    {
+      "id": "u2",
+      "name": "Dokuz Eylül Üniversitesi",
+      "cat": "Üniversite",
+      "url": "https://personel.deu.edu.tr/",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Kasım 2026 sözleşmeli personel sonuçları tamamlandı; yeni aktif alım ilanı yok.",
+      "sonDuyurular": [
+        "03.11.2026 Tarihli Sözleşmeli Personel Alımı Sonuçları",
+        "SÖZLEŞMELİ STATÜDEN KADROYA GEÇİŞ HAKKINDA DUYURU",
+        "YÜKSEKÖĞRETİM KURULU BAŞKANLIĞI MEMURLAR ARASI KARŞILIKLI YER DEĞİŞİKLİĞİ SONUÇLARINA İLİŞKİN 4. DUYURU",
+        "Analık İzninin Kullanımına İlişkin Duyuru"
+      ]
+    },
+    {
+      "id": "u3",
+      "name": "İzmir Yüksek Teknoloji Enstitüsü",
+      "cat": "Üniversite",
+      "url": "https://personel.iyte.edu.tr/",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Yeni idari/4-B alım yok. (Not: 18.12.2026 tarihli öğretim üyesi ilanı son 1 Ocak 2027).",
+      "sonDuyurular": [
+        "14.08.2026 Tarihli Sözleşmeli Personel Alımı İlanı Değerlendirme Sonuçlarına Göre Yedek Adayların Çağrılması (Duyuru-2 / 13.10.2026)",
+        "14.08.2026 Tarihli Sözleşmeli Personel Alımı İlanı Değerlendirme Sonuçlarına Göre Yedek Adayların Çağrılması (Duyuru-1 / 01.09.2026)",
+        "Enstitümüz Öğretim Üyesi Alımı İlanı (18.12.2026)",
+        "Enstitümüz Öğretim Elemanı İlanı (09.11.2026)"
+      ]
+    },
+    {
+      "id": "u4",
+      "name": "İzmir Kâtip Çelebi Üniversitesi",
+      "cat": "Üniversite",
+      "url": "https://personel.ikcu.edu.tr/",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "Personel Daire Başkanlığımızda 2026 Yılı İç Tetkik Programı Başarıyla Tamamlandı",
+        "İdari Personel Birimi",
+        "Personel Daire Başkanı",
+        "Akademik Personel Birimi"
+      ]
+    },
+    {
+      "id": "u5",
+      "name": "İzmir Demokrasi Üniversitesi",
+      "cat": "Üniversite",
+      "url": "https://pdb.idu.edu.tr/",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Yeni idari/4-B alım yok. (Not: Öğretim elemanı/üyesi ilanları son 4 Ocak 2027).",
+      "sonDuyurular": [
+        "Personel Daire Başkanlığı"
+      ]
+    },
+    {
+      "id": "u6",
+      "name": "İzmir Bakırçay Üniversitesi",
+      "cat": "Üniversite",
+      "url": "https://personel.bakircay.edu.tr/",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "İzmir Bakırçay Üniversitesi Personel Daire Başkanlığı"
+      ]
+    },
+    {
+      "id": "b3",
+      "name": "İZENERJİ A.Ş.",
+      "cat": "Belediye",
+      "url": "https://izenerji.com.tr",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "10 geçici özel güvenlik ilanı 25 Aralık 2026'da sona erdi; bugün yeni aktif ilan yok.",
+      "sonDuyurular": []
+    },
+    {
+      "id": "b4",
+      "name": "İZELMAN A.Ş.",
+      "cat": "Belediye",
+      "url": "https://www.izelman.com.tr",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Yeni aktif personel alım ilanı yok (görünen duyurular mal/hizmet ihalesidir).",
+      "sonDuyurular": [
+        "Mal Alımı AYAKLI YANGIN STANDI ALIMI Son: 28 Aralık 2026 3 gün",
+        "Hizmet Alımı NETSİS 3 ENTERPRİSE PROGRAMI LEM VERSİYON YAZILIM YENİLEME ALIMI Son: 28 Aralık 2026 3 gün",
+        "Hizmet Alımı İş Kamyonu (Katı Atık Sıkıştırma ve Taşıma Makineleri Operatörlük Belgesi Alımı (105.47) Son: Tarih belirtilmedi",
+        "AYAKLI YANGIN STANDI ALIMI"
+      ]
+    },
+    {
+      "id": "y2",
+      "name": "ESHOT Genel Müdürlüğü",
+      "cat": "Belediye",
+      "url": "https://www.eshot.gov.tr/tr/TumDuyurular/96",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "İSTANBUL ÜNİVERSITESI (AUZEF) 2026 ARALIK 412 HAT DUYURUSU",
+        "İSTANBUL ÜNİVERSITESI (AUZEF) FINAL SINAVLARI 2026",
+        "12167 İD.Lİ ŞATO DURAĞININ GÜN BOYU KULLANIM DIŞI KALMA DUYURUSU"
+      ]
+    },
+    {
+      "id": "b6",
+      "name": "Bornova Belediyesi",
+      "cat": "Belediye",
+      "url": "https://altinbilezikbornova.com",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "Altın Bilezik Bornova portalımız ile iş ve eleman bulanlar",
+        "Portalımıza üye olan özel sektördeki firmalarda çalışmak istiyorsanız",
+        "İş görüşmesinde başarılı olabilmek için dikkat etmeniz gereken noktaları kariyer portalımızda bulabilirsiniz.",
+        "Farklı iş arama kanalları ile iş bulma şansınızı nasıl artırabileceğinizi kariyer portalımızda bulabilirsiniz."
+      ]
+    },
+    {
+      "id": "b7",
+      "name": "Karşıyaka Belediyesi",
+      "cat": "Belediye",
+      "url": "https://www.karsiyaka.bel.tr/tr/duyurular",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "23 Aralık 2026 2026 Yılı KPSS ile Memur Alımı Sonuçlarının ve Atanmaya Hak Kazanan Adayların İlan Edilmesi Güncel",
+        "3 Aralık 2019 3 Aralık Dünya Engelliler Günü Geçmiş",
+        "6 Kasım 2025 Memur ve Daimi İşçileri Kapsayan Banka Promosyon İhale İlanı Geçmiş",
+        "13 Ağustos 2021 13.08.2021 Tarihli Geçici İşçi Kura Sonuçları Yayınlandı. Geçmiş"
+      ]
+    },
+    {
+      "id": "b8",
+      "name": "Buca Belediyesi",
+      "cat": "Belediye",
+      "url": "https://www.buca.bel.tr/",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "Meclis Toplantı İlanı",
+        "TÜM DUYURULARI GÖRÜNTÜLE"
+      ]
+    },
+    {
+      "id": "y8",
+      "name": "Çiğli Belediyesi",
+      "cat": "Belediye",
+      "url": "https://www.cigli.bel.tr/",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "Belediye Duyuruları",
+        "İstek-Başvuru Formu",
+        "Metruk Yapı İlanları",
+        "Parselasyon İlanları"
+      ]
+    },
+    {
+      "id": "y9",
+      "name": "Gaziemir Belediyesi",
+      "cat": "Belediye",
+      "url": "https://www.gaziemir.bel.tr/",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sürekli açık CV havuzu — son başvuru tarihli yeni ilan tespit edilmedi.",
+      "sonDuyurular": [
+        "01 Mart 2026 Basım, Tanıtım ve Duyuru Hizmeti Alımı İhale Belediye Tamamlandı",
+        "Basım, Tanıtım ve Duyuru Hizmeti Alımı",
+        "05 Eylül 2026 4 Adet Kiralama İhale İlanı İhale Belediye Tamamlandı",
+        "23 Kasım 2026 Yeni Yıl Festivali Alanı Kiralama İlanı İhale Belediye Tamamlandı"
+      ]
+    },
+    {
+      "id": "y10",
+      "name": "Karabağlar Belediyesi",
+      "cat": "Belediye",
+      "url": "https://www.karabaglar.bel.tr/",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "Belirsiz Süreli (Daimi) İşçi Alımı Mülakat Sonuçları 11.12.2026",
+        "Sözleşmeli Çevre Mühendisi Alımı Mülakat Sonucu İlanı 23.12.2026",
+        "Belirsiz Süreli (Daimi) İşçi Alımı Mülakat Sonuçları",
+        "Sözleşmeli Çevre Mühendisi Alımı Mülakat Sonucu İlanı"
+      ]
+    },
+    {
+      "id": "y11",
+      "name": "Torbalı Belediyesi",
+      "cat": "Belediye",
+      "url": "https://www.torbali.bel.tr/",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "ARAMIZDAN AYRILANLAR",
+        "İHALELER İHALE İLANLARI",
+        "İHALELER İhale Duyuruları",
+        "E-RUHSAT BAŞVURU E-Ruhsat Uygulaması"
+      ]
+    },
+    {
+      "id": "y12",
+      "name": "Menemen Belediyesi",
+      "cat": "Belediye",
+      "url": "https://www.menemen.bel.tr/",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "Menemenli gençlere tam destek! Menemen'de Üniversite sınavlarına hazırlanan gençlerin sınav harçlarını bu yıl da Menemen Belediyesi ödeyecek. 13 Şubat 2026"
+      ]
+    },
+    {
+      "id": "h1",
+      "name": "Memurlar.net",
+      "cat": "Haber",
+      "url": "https://ilan.memurlar.net",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "Memurlar.Net: Memur ve Kamu Personel Alım İlanları",
+        "TCDD İşletmesi KPSS şartsız 77 işçi alacak: Başvurular İŞKUR'dan",
+        "Daimi İşçi Alım İlanları",
+        "Geçici İşçi İlanları"
+      ]
+    },
+    {
+      "id": "h2",
+      "name": "Resmi Gazete",
+      "cat": "Haber",
+      "url": "https://www.resmigazete.gov.tr",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "–– İçme Suyu Arıtma Tesislerini İşletecek Personelin Eğitimi ve Sertifikalandırılmasına İlişkin Tebliğ"
+      ]
+    },
+    {
+      "id": "h4",
+      "name": "İz Gazete",
+      "cat": "Haber",
+      "url": "https://www.izgazete.net/resmi-ilanlar?date=&bik_id=",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "Sıvı Bazlı Jinekolojik ve Non-Jinekolojik Sitoloji Kiti Hizmet Alımı",
+        "Kapı ve Ahşap Malzeme Satın Alınacaktır",
+        "İzmir Yatırım İzleme ve Koordinasyon Başkanlığı İhale İlanı"
+      ]
+    },
+    {
+      "id": "h4_2",
+      "name": "İz Gazete (Son Dakika)",
+      "cat": "Haber",
+      "url": "https://www.izgazete.net/sondakika-haberleri",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "Somalı işçiler açlık grevini gündeme getirdi... TES-İŞ, işçilerin 1 milyar liralık alacağını Bakan Çiftçi'ye iletti"
+      ]
+    },
+    {
+      "id": "h5",
+      "name": "Yeni Asır",
+      "cat": "Haber",
+      "url": "https://www.yeniasir.com.tr/izmir",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "İzmirim Kart başvurularında yeni adres!"
+      ]
+    },
+    {
+      "id": "s1",
+      "name": "İzmir Şehir Hastanesi",
+      "cat": "Sağlık",
+      "url": "https://izmirsehir.saglik.gov.tr",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": []
+    },
+    {
+      "id": "s2",
+      "name": "Tepecik Eğitim Araştırma Hast.",
+      "cat": "Sağlık",
+      "url": "https://tepecikeah.saglik.gov.tr",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "400 kişilik İUP başvuruları (23–27 Kasım 2026) tamamlandı; yeni hastane ilanı yok.",
+      "sonDuyurular": [
+        "Hastanemizde İŞKUR İşgücü Uyum Programı (İUP) Kapsamında 400 Personel Alımı Gerçekleştirilecek",
+        "Ar-Ge Bilimsel Araştırma Başvuru Süreci"
+      ]
+    },
+    {
+      "id": "s3",
+      "name": "Dr. Behçet Uz Çocuk Hastanesi",
+      "cat": "Sağlık",
+      "url": "https://behcetuzch.saglik.gov.tr",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "ÇOCUK ACİL HEMŞİRELİĞİ SERTİFİKALI EĞİTİM PROGRAMI BAŞVURU İŞLEMLERİ"
+      ]
+    },
+    {
+      "id": "s4",
+      "name": "Bozyaka Eğitim Araştırma Hast.",
+      "cat": "Sağlık",
+      "url": "https://bozyakaeah.saglik.gov.tr",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 0,
+      "ozet": "Kapanmış kurum — tarama dışı bırakıldı.",
+      "sonDuyurular": []
+    },
+    {
+      "id": "s5",
+      "name": "İzmir İl Sağlık Müdürlüğü",
+      "cat": "Sağlık",
+      "url": "https://izmirism.saglik.gov.tr/TR-136621/duyurular.html",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "15 – 16 – 17 Aralık 2026 Aday Memur Temel ve Hazırlayıcı Eğitim Sınav Sonuçları",
+        "Aile Hekimliği Ek Yerleştirme İşlemi ve Listeler (15/12/2026)",
+        "2026 Yılı Özel Hastaneler Planlama Artırma İşi İlanı",
+        "Kasım Ayı AH ve ASÇ Performans İtiraz Başvuruları Komisyon Sonuçları"
+      ]
+    },
+    {
+      "id": "y18",
+      "name": "Atatürk Eğitim ve Araştırma Hast.",
+      "cat": "Sağlık",
+      "url": "https://izmirataturkeah.saglik.gov.tr/",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "AMELİYATHANE HEMŞİRELİĞİ RESERTİFİKASYON SINAVI",
+        "PALYATİF BAKIM HEMŞİRELİĞİ RESERTİFİKASYON SINAVI",
+        "Stoma ve Yara Bakım Hemşireliği Resertifikasyon Sınavı İlanı",
+        "Acil Bakım Hemşireliği Sertifikalı Eğitim Programı Başvuru İşlemleri"
+      ]
+    },
+    {
+      "id": "y19",
+      "name": "Dr. Suat Seren Göğüs Hastalıkları EAH",
+      "cat": "Sağlık",
+      "url": "https://izmirgoguseah.saglik.gov.tr/",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "Ulusal Staj Programı 2026 Başvuruları (6 Ocak- 16 Mart 2026)",
+        "İzmir İlaç ve Tıbbi Cihaz Dışı Girişimsel Araştırmalar Etik Kurulu Başvuruları Hakkında"
+      ]
+    },
+    {
+      "id": "y20",
+      "name": "Buca Seyfi Demirsoy EAH",
+      "cat": "Sağlık",
+      "url": "https://bucadh.saglik.gov.tr/",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "Haberler / Duyurular"
+      ]
+    },
+    {
+      "id": "y1",
+      "name": "İş'te İzmir (İBB İstihdam Portalı)",
+      "cat": "Onaylanmayan Linkler",
+      "url": "https://www.isteizmir.net/",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": []
+    },
+    {
+      "id": "y3",
+      "name": "İzmir Metro A.Ş.",
+      "cat": "Onaylanmayan Linkler",
+      "url": "https://www.izmirmetro.com.tr/",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "5 daimi personel alımı 24 Aralık 2026'da sona erdi; yeni aktif ilan yok.",
+      "sonDuyurular": []
+    },
+    {
+      "id": "y4",
+      "name": "İZBAN A.Ş.",
+      "cat": "Onaylanmayan Linkler",
+      "url": "https://www.izban.com.tr/Sayfalar/Basindan.aspx?MenuId=12",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "3.12.2026 3 Aralık Dünya Engelliler Günü",
+        "Yolculuk Kuralları",
+        "15.03.2012 40 Adet EMU Tren Seti Alımı Sözleşmesi İmza Töreni",
+        "13.01.2014 ÖNEMLİ DUYURU"
+      ]
+    },
+    {
+      "id": "y7",
+      "name": "İş'te Konak (Konak Belediyesi)",
+      "cat": "Onaylanmayan Linkler",
+      "url": "https://www.istekonak.com/",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "İşçi Tab Gida tic A.S (BURGER KING)",
+        "İş'te Konak portalımız ile iş ve eleman bulanlar",
+        "Forklift Operatörü İ.P.S İzmir Petrol Oto Tamiri Yedek Parç...",
+        "İş bulmanıza yardımcı olmak için İş'te Konak portalımız tarafından getirilen yenilikler"
+      ]
+    },
+    {
+      "id": "y14",
+      "name": "İzmir Gençlik ve Spor İl Müd. (GSB)",
+      "cat": "Onaylanmayan Linkler",
+      "url": "https://izmir.gsb.gov.tr/",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": []
+    },
+    {
+      "id": "y17",
+      "name": "İzmir Kalkınma Ajansı (İZKA)",
+      "cat": "Onaylanmayan Linkler",
+      "url": "https://izka.org.tr/duyurular/",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": []
+    },
+    {
+      "id": "n5",
+      "name": "İzmir Valiliği Duyurular",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.izmir.gov.tr/duyurular",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "2026 Yılı 4/B Sözleşmeli Personel Alımı 4 Katı Aday Belirlemesine İlişkin Duyuru",
+        "2026 Yılı Merkez ve Taşra Teşkilatında Çalıştırılmak Üzere 4/B Sözleşmeli Personel Alımına İlişkin Sözlü Sınav Duyurusu",
+        "Bakanlık Merkez ve Taşra Teşkilatında Çalıştırılmak Üzere 4/B Sözleşmeli Personel Alımına İlişkin Başvuru Süresinin Uzatılması Hakkında Duyuru",
+        "Sayın Valimizi Tebrik Ziyaretleri ve Çiçek-Çelenk Gönderilmesi Hakkında Duyuru"
+      ]
+    },
+    {
+      "id": "n6",
+      "name": "TCDD Genel Müdürlüğü",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.tcdd.gov.tr/duyurular",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "77 sürekli işçi alımı (İzmir dahil) 25 Aralık 2026'da sona erdi; noter kurası 14 Ocak 2027.",
+      "sonDuyurular": []
+    },
+    {
+      "id": "n7",
+      "name": "TCDD Taşımacılık A.Ş.",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.tcddtasimacilik.gov.tr/tr/ise_alim_ilanlari",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": []
+    },
+    {
+      "id": "n8",
+      "name": "Karayolları Gen. Müd. (KGM)",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.kgm.gov.tr/Sayfalar/KGM/SiteTr/Root/Duyurular.aspx",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "14 ADET SÖZLEŞMELİ PERSONEL ALIMINDA ASİL VE YEDEK ADAYLARA İLİŞKİN DUYURU",
+        "Sözleşmeli Personel Alım İlanı",
+        "Karayolları Genel Müdürlüğüne Bağlı İşyerlerine 50 Sürekli İşçi Alımı Sonuçları",
+        "Ankara İli Eski Hükümlü Aşçı Yardımcısı ve Beden İşçisi Alım Sonucuna İlişkin Duyuru"
+      ]
+    },
+    {
+      "id": "n9",
+      "name": "Gençlik ve Spor Bak. (GSB)",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://gsb.gov.tr/tr/duyurular/",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "2026 YILI SÖZLEŞMELİ BİLİŞİM PERSONELİ ALIMI SÖZLÜ/UYGULAMALI SINAV SONUÇ DUYURUSU 16 Aralık 2026",
+        "2026 YILI SÖZLEŞMELİ BİLİŞİM PERSONELİ ALIMI DUYURUSU 18 Eylül 2026",
+        "2026 YILI SÜREKLİ İŞÇİ ALIMI SÖZLÜ SINAV SONUÇ DUYURUSU 19 Ağustos 2026",
+        "2026 YILI SÖZLEŞMELİ ANTRENÖR ALIMI SÖZLÜ VE UYGULAMALI SINAV DUYURUSU 7 Eylül 2026"
+      ]
+    },
+    {
+      "id": "n10",
+      "name": "Adalet Bakanlığı (PGM)",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://pgm.adalet.gov.tr/",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "2026 Yılı Sözleşmeli Mühendis Alımı İlanı",
+        "Sözleşmeli Bilişim Personeli Alımı İlanı",
+        "20 – 21 ARALIK 2025 / 21 – 22 ARALIK 2024 (SORU İPTALİ) HÂKİM VE SAVCI YARDIMCILIĞI MÜLAKAT SONUÇLARI DUYURUSU",
+        "Hâkim ve Savcı Yardımcılığı Yazılı Yarışma Sınavı Mülakat Tarihi Güncellemesi (20–21 Aralık 2025)"
+      ]
+    },
+    {
+      "id": "n11",
+      "name": "Ceza ve Tevkifevleri (CTE)",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://cte.adalet.gov.tr/Home/TumHaberler/1",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "334 Sözleşmeli Pozisyon İçin Personel Alımı",
+        "334 Sözleşmeli Personel Alımı Tercih Yerleri",
+        "5766 Sözleşmeli Pozisyon İçin Personel Alımı",
+        "50 İdare Memuru Öğrencisi Alımı Tercih Yerleri"
+      ]
+    },
+    {
+      "id": "n13",
+      "name": "Gelir İdaresi Bşk. (GİB)",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.gib.gov.tr/",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": []
+    },
+    {
+      "id": "n14",
+      "name": "DHMİ Duyurular",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://dhmi.gov.tr/Sayfalar/DuyurularListesi.aspx",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "DHMİ GENEL MÜDÜRLÜĞÜ ARFF MEMURU ALIM İLANI",
+        "KPSS 2026/1 MERKEZİ YERLEŞTİRMESİ ATAMA DUYURUSU",
+        "KPSS 2026/1 MERKEZİ YERLEŞTİRMESİ İLE ÖSYM BAŞKANLIĞINCA KURULUŞUMUZ EMRİNE YERLEŞTİRİLEN ADAYLARA İLİŞKİN EVRAK TESLİM DUYURUSU",
+        "E-Doğrudan Temin Alım İlanları"
+      ]
+    },
+    {
+      "id": "n15",
+      "name": "AFAD Merkez Duyurular",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.afad.gov.tr/duyurular",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "Bağışçı İlişkileri Dairesi",
+        "Afet ve Acil Durum Yönetimi Denetçi Yardımcısı Alımı Kesin Olmayan Başvuru Sonuçları Hakkında",
+        "Afet ve Acil Durum Yönetimi Uzman Yardımcısı Alımı Kesin Olmayan Başvuru Sonuçları Hakkında Duyuru",
+        "Afet ve Acil DurumYönetimi Uzman Yardımcısı Alımı Kesin Başvuru Sonuçları ve Sözlü Sınav Takvimi Hakkında"
+      ]
+    },
+    {
+      "id": "n16",
+      "name": "Vakıflar Gen. Müd. (VGM)",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.vgm.gov.tr/duyurular",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "Vakıflar Genel Müdürlüğü 2026-2027 Eğitim Yılı Bursları 2026-2027 eğitim yılı Yükseköğrenim Burs Başvuruları 22/10/2026 Perşembe günü saat 10.00’da başlayacaktır.",
+        "Vakıflar Genel Müdürlüğü 2026-2027 Eğitim Yılı Bursları 2026-2027 eğitim yılı Yükseköğrenim Burs Başvuru tarihleri belli olmuştur.",
+        "Vakıflar Genel Müdürlüğü 2026-2027 Eğitim Yılı Eğitim Yardımı/burs Hizmetle... 2026-2027 Eğitim Yılı Eğitim Yardımı/Burs Başvuruları Sona Ermiştir.",
+        "2026 - 2027 Eğitim Yılı Eğitim Yardımları / Burs Hizmetleri Genel Müdürlüğümüz, Yükseköğrenim Burs Başvuru Sonuçları açıklanmıştır. Ayrıntılı bilgi için tıklayınız…"
+      ]
+    },
+    {
+      "id": "n17",
+      "name": "Ege Gümrük ve Dış Ticaret BM",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://ege.ticaret.gov.tr/duyurular",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "Yeşil Pasaport ve C Şekeri Başvurularına İlişkin Dokümanlara Yayınlar Kısmından Ulaşabilirsiniz.",
+        "İzmir Laboratuvar Müdürlüğü TÜRKAK Tarafından 9 Metotta Daha Akreditasyon Sertifikası Almaya Uygun Bulunmasına İlişkin Basın Duyurusu"
+      ]
+    },
+    {
+      "id": "n18",
+      "name": "Tapu ve Kadastro III. (İzmir) BM",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.tkgm.gov.tr/izmir-bm/duyurular",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "ADAY MEMUR HAZIRLAYICI EĞİTİM SINAVI SONUÇLARI",
+        "2025 YILI ADAY MEMUR TEMEL EĞİTİM SINAVI SONUÇLARI",
+        "2025 YILI ADAY MEMUR HAZIRLAYICI EĞİTİM SINAVI SONUÇLARI",
+        "Meb 1416 Bursları Başvuru Tanıtım Afişi Duyuru 23 Ekim 2026"
+      ]
+    },
+    {
+      "id": "n19",
+      "name": "İzmir İl Kültür ve Turizm Müd.",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://izmir.ktb.gov.tr/",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "502 SÖZLEŞMELİ PERSONEL ALIMI YEDEK ADAYLAR HAKKINDA DUYURU (16.12.2026)",
+        "67 SÖZLEŞMELİ PERSONEL ALIMI YEDEK ADAYLAR HAKKINDA DUYURU (16.12.2026) ​",
+        "6 SÖZLEŞMELİ RESTORATÖR ALIMI HAKKINDA DUYURU (08.12.2026)",
+        "162 SÖZLEŞMELİ KÜTÜPHANECİ ALIMI SÖZLÜ SINAV DUYURUSU (22.12.2026)"
+      ]
+    },
+    {
+      "id": "n20",
+      "name": "İzmir İl Müftülüğü",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://izmir.diyanet.gov.tr/",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "11.10.2024 Kötülüğe İyilikle Engel Olalım",
+        "GEÇİÇİ KUR'AN KURSU ÖĞRETİCİSİ VE BELLETMEN ALIMI SINAV SONUÇLARI YAYINLANDI !",
+        "14 NİSAN 2026 TARİHİNDE İZMİR İL MÜFTÜLÜĞÜNDE GERÇEKLEŞTİRİLEN VEKİL İMAM HATİP - MÜEZZİN KAYYIM SINAV SONUÇLARI",
+        "16 HAZİRAN 2026 TARİHİNDE İZMİR İL MÜFTÜLÜĞÜNDE YAPILACAK OLAN GEÇİCİ KUR'AN KURSU ÖĞRETİCİSİ VE BELLETMEN SINAV KOMİSYON LİSTESİ"
+      ]
+    },
+    {
+      "id": "n21",
+      "name": "İzmir İl Göç İdaresi Müd.",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://izmir.goc.gov.tr/duyurular",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "Mahalle Kapatma Duyurusu hk.",
+        "İkamet İzni Başvuruları Hakkında",
+        "GÜNDEM Haberler İlden Haberler Duyurular",
+        "Üniversete Öğrencileri Staj Başvuruları Hakkında"
+      ]
+    },
+    {
+      "id": "n23",
+      "name": "PTT Duyurular",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.ptt.gov.tr/duyurular",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "Ana Sayfa Duyurular"
+      ]
+    },
+    {
+      "id": "n25",
+      "name": "İBB CV Bankası (Ana Havuz)",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.izmir.bel.tr/tr/insankaynaklari/259",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sürekli açık CV havuzu — son başvuru tarihli yeni ilan tespit edilmedi.",
+      "sonDuyurular": [
+        "Engelli Hizmetlerimiz",
+        "Bireysel Başvuru Formu",
+        "CV Bankası Yeni Başvuru",
+        "Başvuru Güncelle/Sorgula"
+      ]
+    },
+    {
+      "id": "n26",
+      "name": "İBB Resmi Duyurular",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.izmir.bel.tr/tr/TumDuyurular/160",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "İZMİR BÜYÜKŞEHİR BELEDİYE BAŞKANLIĞI ZABITA MEMURU ALIMINA İLİŞKİN",
+        "Engelli Hizmetlerimiz",
+        "Bireysel Başvuru Formu",
+        "Başvuru Güncelle/Sorgula"
+      ]
+    },
+    {
+      "id": "n28",
+      "name": "İBB Meslek Fabrikası",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.ibbmeslekfabrikasi.com/",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "İSTİHDAM Meslek Fabrikası"
+      ]
+    },
+    {
+      "id": "n29",
+      "name": "İZSU Genel Müdürlüğü",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://izsu.gov.tr/duyurular",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "Laboratuvar Duyuruları",
+        "KVKK Bilgilendirme KVKK Duyuru",
+        "Staj İşlemleri Üniversite Stajı Mesleki ve Teknik Anadolu Lisesi Staj Başvuru Başvuru Sorgula Sıkça Sorulan Sorular",
+        "Laboratuvar Hizmetlerimiz Laboratuvar Hizmetleri Depo Dezenfeksiyonları Bilgi Föyü Analiz Ücretleri Laboratuvar Duyuruları Bakılan Parametreler Müşteri Memnuniyeti Anketi Laboratuvar Şikayet Bildirim Formu"
+      ]
+    },
+    {
+      "id": "n30",
+      "name": "İBB İtfaiye Duyurular",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://itfaiye.izmir.bel.tr/tr/TumDuyurular/1/62",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": []
+    },
+    {
+      "id": "n31",
+      "name": "İZULAŞ A.Ş. İş Başvurusu",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.izulas.com.tr/is-basvurusu.html",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "Personel Belge Talebi",
+        "İş başvuru formunu doldurmak için butona tıklayınız."
+      ]
+    },
+    {
+      "id": "n32",
+      "name": "İZDOĞA A.Ş. İş Başvurusu",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.izdoga.com.tr/insan-kaynaklari/is-basvurusu",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sürekli açık CV havuzu — son başvuru tarihli yeni ilan tespit edilmedi.",
+      "sonDuyurular": [
+        "İş İlanları Şirketimizin çeşitli departmanlarında çalışmak üzere personel alımlarımız devam etmektedir. Güncel duyurularımıza İŞKUR ilanlarından ulaşabilirsiniz. İlanları Görüntüle",
+        "Başvuru Güncelleme",
+        "İlanları Görüntüle",
+        "CV Bankası Yeni Başvuru"
+      ]
+    },
+    {
+      "id": "n33",
+      "name": "İZFAŞ İnsan Kaynakları",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.izfas.com.tr/insan-kaynaklari-insan-kaynaklari",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "Başvuru Formu İçin Tıklayınız"
+      ]
+    },
+    {
+      "id": "n35",
+      "name": "İZTARIM A.Ş.",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.iztarim.com.tr/",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "Haberler ve Duyurular"
+      ]
+    },
+    {
+      "id": "n36",
+      "name": "İZBETON A.Ş.",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.izbeton.com.tr/",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": []
+    },
+    {
+      "id": "n37",
+      "name": "Grand Plaza A.Ş.",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.grandplaza.com.tr/",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "Haberler & Duyurular"
+      ]
+    },
+    {
+      "id": "n39",
+      "name": "Buca Kariyer (İstihdam Ofisi)",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.bucakariyer.com/",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "Buca Kariyer portalımız ile iş ve eleman bulanlar",
+        "Beden İşçisi BAHTAŞ ORMAN ÜRÜNLERİ LİMİTED ŞİRKETİ...",
+        "Torbalı / İzmir 22/12/2026 güncelleme tarihi Engelli iş ilanı",
+        "Personel ihtiyacını Buca Kariyer portalımız üzerinden karşılayan bazı firmalar"
+      ]
+    },
+    {
+      "id": "n40",
+      "name": "İş'te Çiğli",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.istecigli.com/",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "Mavi Yakalılar / İşçiler",
+        "İş'te Çiğli portalımız ile iş ve eleman bulanlar",
+        "Vasıfsız İşçi Firma adını görebilmek için üye girişi yapınız",
+        "Personel ihtiyacını İş'te Çiğli portalımız üzerinden karşılayan tüm firmaları görmek için tıklayınız >>"
+      ]
+    },
+    {
+      "id": "n41",
+      "name": "Gaziemir CV Bank",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://cvbank.gaziemir.bel.tr/",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": []
+    },
+    {
+      "id": "n42",
+      "name": "Karabağlar BİO",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.karabaglarbio.com/",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "Beden İşçisi TEMEL CONTA SANAYİİ VE TİC. A.Ş.",
+        "Karabağlar BİO portalımız ile iş ve eleman bulanlar",
+        "Torbalı / İzmir 22/12/2026 güncelleme tarihi Engelli iş ilanı",
+        "Personel ihtiyacını Karabağlar BİO portalımız üzerinden karşılayan tüm firmaları görmek için tıklayınız >>"
+      ]
+    },
+    {
+      "id": "n43",
+      "name": "İş'te Torbalı",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.istetorbali.com/",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "İşçi ve İşveren arasında Köprü Oluyoruz",
+        "Tarım İşçisi EGE PLANTEK ÇİÇEKÇİLİK LTD. ŞTİ....",
+        "İş'te Torbalı portalımız ile iş ve eleman bulanlar",
+        "İş ararken size yardımcı olacak bilgileri İş'te Torbalı portalımızda bulabilirsiniz."
+      ]
+    },
+    {
+      "id": "n44",
+      "name": "Balçova İstihdam Ofisi",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.balcova.bel.tr/istihdam/jobs",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": []
+    },
+    {
+      "id": "n45",
+      "name": "Narlıdere İstihdam Ofisi",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.narlidereistihdam.com/",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "Kabin Memuru Pamukkale turizm",
+        "Memur, mühendis, satış, insan kaynakları, uzman, yönetici vb. pozisyonlarda iş arayanlar",
+        "Fabrika, özel güvenlik, inşaat, kurye, kaynakçı, beden işçisi vb. pozisyonlarda iş arayanlar",
+        "Personel ihtiyacını Narlıdere İstihdam Ofisi kariyer portalımız üzerinden karşılayan tüm firmaları görmek için tıklayınız >>"
+      ]
+    },
+    {
+      "id": "n46",
+      "name": "Bayraklı İstihdam Merkezi",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.bayrakli.bel.tr/istihdam-merkezi",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "2026 Yılı Görevde Yükselme Ve Unvan Değişikliği Sınav Sonuçları",
+        "2026 Yılı Görevde Yükselme Ve Unvan Değişikliği Sınav Sonuçları Devamını Gör",
+        "İş ilanı bulunamadı.",
+        "Kadınlar için İş İlanları İlanları İncele"
+      ]
+    },
+    {
+      "id": "n47",
+      "name": "İş'te Aliağa",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.istealiaga.com/",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "Beden İşçisi Firma ismi gizlidir. 3 gün önce",
+        "Çay Ocakları Personeli Yemekhane İşletmeleri Güncellenmiş ilan",
+        "Otomotiv Firması Genel Başvuru Otomotiv Firması Yeni",
+        "Bulaşık Personeli Euroserve Hizmet Güncellenmiş ilan"
+      ]
+    },
+    {
+      "id": "n48",
+      "name": "Kemalpaşa Kariyer",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.kemalpasakariyer.com/",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "CEYLAN KALIP YEDEK P...",
+        "Kemalpaşa Kariyer portalımız ile iş ve eleman bulanlar",
+        "Aday kayıt formunu doldurun. İş ilanlarına başvurun. İş bulmanıza yardımcı olalım.",
+        "Firma kayıt formunu doldurun. İlanlarınızı yayınlayın. Eleman bulmanıza yardımcı olalım."
+      ]
+    },
+    {
+      "id": "n49",
+      "name": "Çeşme Kariyer",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.cesmekariyer.com/",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "Çeşme Kariyer portalımız ile iş ve eleman bulanlar",
+        "Çeşme Kariyer portalımız vasıtasıyla eleman arayan bazı üye firmalarımız",
+        "Ücretsiz üye olun. İş ilanı oluşturun. Aradığınız elemanı bulmanıza yardımcı olalım.",
+        "Ücretsiz üye olun. Size uygun iş ilanlarına başvurun. Aradığınız işi bulmanıza yardımcı olalım."
+      ]
+    },
+    {
+      "id": "n50",
+      "name": "İş'te Tire",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.istetire.com/",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "İş'te Tire portalımız ile iş ve eleman bulanlar",
+        "Personel ihtiyacını İş'te Tire portalımız üzerinden karşılayan tüm firmaları görmek için tıklayınız >>",
+        "İş / Personel Bulun",
+        "İş'te Tire İş İlanları"
+      ]
+    },
+    {
+      "id": "n52",
+      "name": "Foça Belediyesi Duyurular",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.foca.bel.tr/guncel/duyurular",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": []
+    },
+    {
+      "id": "n53",
+      "name": "Menderes Belediyesi Duyurular",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.menderes.bel.tr/duyurular/",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "Başvuru Hizmetleri",
+        "Universe Online Başvuru",
+        "E-Belediye Universe Online Başvuru E-Ödeme Hizmetleri Online İmar Durumu Menderes Kent Rehberi Nöbetçi Eczane Başvuru Hizmetleri K.V.K.K. İmar ve Şehircilik Hizmetleri Bilgilendirme Hizmetleri"
+      ]
+    },
+    {
+      "id": "n54",
+      "name": "Urla Belediyesi Duyurular",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.urla.bel.tr/Duyurular.aspx",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "Urla Doğal Alan Ziyaretçi Davranış Kuralları",
+        "ARAÇ SATIŞI İLE İLGİLİ İHALE İLANI 20.10.2026 17:01",
+        "Urla İlçesi İskele ve Atatürk Mahalleleri Trampa Programı İlanı Hk. 09.07.2026 08:30",
+        "DUYURULAR 8 Duyuru Listeleniyor."
+      ]
+    },
+    {
+      "id": "n55",
+      "name": "Seferihisar Belediyesi Duyurular",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.seferihisar.bel.tr/duyurular",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "Cuma Halk Pazar Yeri Kura Tahsisiyle Tezgah Kazananlar Listesi Cuma Halk Pazar Yeri Kura Tahsisiyle Tezgah Kazananlar Listesi 9.10.2026 Detaylar »",
+        "Etik Kod ve Davranış Kuralları",
+        "Pazar Yeri Tahsis İlanı Hakkında Pazar Yeri Tahsis İlanı Hakkında 8.09.2026 Detaylar »",
+        "SEFERİHİSAR KENT KONSEYİ SEÇİMLİ GENEL KURUL DUYURUSU SEFERİHİSAR KENT KONSEYİ SEÇİMLİ GENEL KURUL DUYURUSU 25.09.2026 Detaylar »"
+      ]
+    },
+    {
+      "id": "n56",
+      "name": "Güzelbahçe Belediyesi Duyurular",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.guzelbahce.bel.tr/category/duyurular/",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "Parselasyon Planı Duyurusu"
+      ]
+    },
+    {
+      "id": "n57",
+      "name": "Ödemiş Belediyesi Duyurular",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.odemis.bel.tr/duyurular",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": []
+    },
+    {
+      "id": "n58",
+      "name": "Bergama Belediyesi Duyurular",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://bergama.bel.tr/belge-arsivi/duyurular/",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "16.12.2026 Tarihli İhale İlanı",
+        "Sözleşmeli Personel Disiplin Yönergesi",
+        "23.12.2026 Tarihli Pazarlık Usulü Kira İhale İlanı",
+        "21.12.2026 TARİHİNDE SINAVA HAK KAZANANLARIN LİSTESİ"
+      ]
+    },
+    {
+      "id": "n59",
+      "name": "Selçuk Belediyesi Duyurular",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.selcuk.bel.tr/duyurular",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": []
+    },
+    {
+      "id": "n61",
+      "name": "Çiğli Eğitim ve Araştırma Hast.",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://cigliegitimh.saglik.gov.tr/",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": []
+    },
+    {
+      "id": "n62",
+      "name": "Bornova Türkan Özilhan DH",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://bornovadh.saglik.gov.tr/",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "Hastanemiz İşitme Engelli Hastalar için İşaret Dili ile Sağlık Hizmeti Vermektedir."
+      ]
+    },
+    {
+      "id": "n63",
+      "name": "Alsancak Nevvar Salih İşgören DH",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://alsancakdh.saglik.gov.tr/",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "Ulusal Staj Programı Başvuru Tarihleri Yayınlandı",
+        "Hastanemiz SAĞLIK KURULU Birimine Başvuru Yapacak Olan Hastalarımız..."
+      ]
+    },
+    {
+      "id": "n64",
+      "name": "İBB Eşrefpaşa Hastanesi",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://esrefpasahastanesi.izmir.bel.tr/",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": []
+    },
+    {
+      "id": "n65",
+      "name": "Ege Duyuru (Ege Üni. / Hastane)",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://egeduyuru.ege.edu.tr/",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "egeduyuru@mail.ege.edu.tr",
+        "2025 KA171 Personel Ders Verme",
+        "2024 KA171 Personel Ders Verme İlanı",
+        "2025 PROJE DÖNEMİ ERASMUS+ STAJ HAREKETLİLİĞİ İLANI"
+      ]
+    },
+    {
+      "id": "n66",
+      "name": "Dokuz Eylül Üni. Hastanesi",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://hastane.deu.edu.tr/",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": []
+    },
+    {
+      "id": "n67",
+      "name": "İzmir Eğitim Diş Hastanesi",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://izmiredh.saglik.gov.tr/",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "Aday Memur Yemin Töreni",
+        "Çalışanlar; Kendilerine sunulan hizmetler, hizmet süreçlerinde karşılaştıkları sorunlar ya da kurum ve personel ile ilgili görüş, öneri ve şikayetlerini iletebilecekleri alanlar"
+      ]
+    },
+    {
+      "id": "n68",
+      "name": "Alsancak Ağız ve Diş Sağlığı Mrk.",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://alsancakadsm.saglik.gov.tr/TR-744729/duyurular.html",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "İş Gücü Uyum Programı Başvurusu Uygun Bulunanlar ve İstenilen Belgeler"
+      ]
+    },
+    {
+      "id": "n69",
+      "name": "Bornova Ağız ve Diş Sağlığı Mrk.",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://bornovaadsm.saglik.gov.tr/TR-103895/duyurular.html",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": []
+    },
+    {
+      "id": "n70",
+      "name": "Karşıyaka Ağız ve Diş Sağlığı Mrk.",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://karsiyakaadsm.saglik.gov.tr/",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "Haber ve Duyurular"
+      ]
+    },
+    {
+      "id": "n71",
+      "name": "Torbalı Devlet Hastanesi",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://torbalidh.saglik.gov.tr/",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "Personel Haberleri",
+        "Bakanlık Duyuruları"
+      ]
+    },
+    {
+      "id": "n72",
+      "name": "Menemen Devlet Hastanesi",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://menemendh.saglik.gov.tr/",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": []
+    },
+    {
+      "id": "n73",
+      "name": "Urla Devlet Hastanesi",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://urladh.saglik.gov.tr/",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "90 kişilik İUP başvuruları (23–27 Kasım 2026) tamamlandı; yeni aktif ilan yok.",
+      "sonDuyurular": [
+        "Hastanemize, İŞKUR İşgücü Uyum Programı Kapsamında Personel Alımı Yapılacaktır.",
+        "Yara Bakım Başvuru",
+        "Diyabet Okulu Başvuru"
+      ]
+    },
+    {
+      "id": "n74",
+      "name": "Aliağa Devlet Hastanesi",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://aliagadh.saglik.gov.tr/",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": []
+    },
+    {
+      "id": "n75",
+      "name": "İzmir Ekonomi Üniversitesi İK",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://ik.ieu.edu.tr/",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Yeni idari personel alımı yok. (Not: Akademik personel ilanı son 4 Ocak 2027).",
+      "sonDuyurular": [
+        "DUYURU TÜM DUYURULAR",
+        "Engelli Destek Birimi",
+        "Tam Zamanlı Öğretim Üyesi Kadro İlanı",
+        "Kampüs İEÜ'de Hayat İzmir Kütüphane Sağlık ve Psikolojik Danışma Yurtlar ve Barınma Kafe ve Restoran Öğrenci Kulüpleri Engelli Destek Birimi İEÜ Yayınevi"
+      ]
+    },
+    {
+      "id": "n77",
+      "name": "İzmir Tınaztepe Üniversitesi İK",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://tinaztepe.edu.tr/tr/p/insan-kaynaklari",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": []
+    },
+    {
+      "id": "n78",
+      "name": "İzmir Konak MYO (Eski Kavram)",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.konak.edu.tr/duyurular",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "2026-2027 Güz Dönemi Mazeret Sınavı Programı",
+        "25 Kas 2026-2027 Güz Dönemi Mazeret Sınavı Programı",
+        "2026-2027 Güz Dönemi Mazeret Sınav Programı (GÜNCELLENEN)",
+        "27 Kas 2026-2027 Güz Dönemi Mazeret Sınav Programı (GÜNCELLENEN)"
+      ]
+    },
+    {
+      "id": "n79",
+      "name": "Teknopark İzmir Kariyer (İYTE)",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://teknoparkizmir.com.tr/tr/kariyer/",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "İş sağlığı ve güvenliği kurallarına tam uyum.",
+        "Etik, ahlak ve saygı kurallarına dikkat eden,",
+        "Teknopark'ta Kariyer",
+        "Başvuru Adımları ve Belgeler"
+      ]
+    },
+    {
+      "id": "n80",
+      "name": "DEPARK / DEPORTAL (DEÜ)",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.depark.com/kariyer-deportal/",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "Kariyer (DEPORTAL)",
+        "Duyurular & Haberler"
+      ]
+    },
+    {
+      "id": "n81",
+      "name": "Ege Teknopark Tekno-Kariyer",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://egeteknopark.com.tr/tr/tekno-kariyer-basvuru",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sürekli açık CV havuzu — son başvuru tarihli yeni ilan tespit edilmedi.",
+      "sonDuyurular": [
+        "TeknoKariyer Genel Başvuru"
+      ]
+    },
+    {
+      "id": "n82",
+      "name": "İlan.gov.tr Akademik Filtresi",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.ilan.gov.tr/ilan/kategori/73/akademik-personel-alimlari",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": []
+    },
+    {
+      "id": "n83",
+      "name": "YÖK Duyurular",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.yok.gov.tr/announcements",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "20 Nisan 2026 Tarihli ve 33230 Sayılı Resmi Gazete'de Yayımlanan 35 Sözleşmeli Personel Alımı Yedek Aday Duyurusu",
+        "10.12.2026-11.12.2026 tarihlerinde yapılan Sözleşmeli Bilişim Personeli pozisyonu sözlü sınav sonuçları",
+        "Mısır Hükûmeti Bursu (2026-2027)",
+        "2 Kasım 2026 tarihli Sözleşmeli Bilişim Personeli İlanı Sözlü Sınav Tarihleri"
+      ]
+    },
+    {
+      "id": "n84",
+      "name": "İAOSB Özel İstihdam Bürosu",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.iaosb.org.tr/ozel-istihdam-burosu",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sürekli açık CV havuzu — son başvuru tarihli yeni ilan tespit edilmedi.",
+      "sonDuyurular": [
+        "Özel İstihdam Bürosu"
+      ]
+    },
+    {
+      "id": "n85",
+      "name": "ALOSBİ Kariyer Portalı",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.alosbi.org.tr/kariyer",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sürekli açık CV havuzu — son başvuru tarihli yeni ilan tespit edilmedi.",
+      "sonDuyurular": [
+        "ALOSBİ Kariyer İş Arayanlar"
+      ]
+    },
+    {
+      "id": "n86",
+      "name": "İTOB OSB İş İlanları",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://itob.org.tr/Kariyer/Isilanlari",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sürekli açık CV havuzu — son başvuru tarihli yeni ilan tespit edilmedi.",
+      "sonDuyurular": [
+        "Reklam Başvuru Talebi",
+        "Lisanssız Elektrik Başvurusu",
+        "KARİYER İş İlanları CV Yükle Staj Başvurusu",
+        "MEDYA Haberler Duyurular Fotoğraflar Projeler Ve Tesisler İTOB Panaroma Tanıtım"
+      ]
+    },
+    {
+      "id": "n87",
+      "name": "KOSBİ (Kemalpaşa OSB)",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.kosbi.org.tr/",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "01.06.2026 | KOSBİ 07.12.2026 - 27.12.2026 TARİHLİ ARSA ÖN TAHSİS İLANI 07.12.2026-27.12.2026 Tarihli ARSA ÖN TAHSİS İLANI Devamını Oku",
+        "01.06.2026 | KOSBİ 07.12.2026 - 27.12.2026 tarihli KOSBİ ARSA Tahsis İLANI 07.12.2026 - 27.12.2026 tarihli KOSBİ ARSA Tahsis İLANI Devamını Oku",
+        "30.04.2026 | KOSBİ Kosbi Dijital Altyapı Projesi Satın Alım ve Kurulum İşleri Kosbi Dijital Altyapı Projesi Satın Alım ve Kurulum İşleri Devamını Oku",
+        "12.03.2026 | KOSBİ İhale İlanı İZMİR KEMALPAŞA ORGANİZE SANAYİ BÖLGESİ KOSBİ 2.ETAP OPVC BORU VE BAĞLANTI ELEMANLARI SATIN ALIM İŞLERİ Devamını Oku"
+      ]
+    },
+    {
+      "id": "n88",
+      "name": "Torbalı OSB İK & İŞKUR",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.torbaliosb.org.tr/insan-kaynaklari-iskur-temsilciligi/",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "İnsan Kaynakları & İşkur Temsilciliği",
+        "02 Başvuru Dilekçesi",
+        "📄 02 Başvuru Dilekçesi",
+        "02-01 Yatırım Başvuru Formu"
+      ]
+    },
+    {
+      "id": "n89",
+      "name": "İZBAŞ (İzmir Serbest Bölgesi)",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.izbas.net/tr/insan-kaynaklari",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "YATIRIM Başvuru Prosedürü Faaliyet Ruhsatı",
+        "MEDYA MERKEZİ İZBAŞ'tan Haberler Basın Haberleri Duyurular Galeri E-Bülten"
+      ]
+    },
+    {
+      "id": "n91",
+      "name": "İMEAK Deniz Ticaret Odası İzmir",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://izmir.denizticaretodasi.org.tr/tr/isilani/tumu",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "Nemrut Limanlar Bölgesi Aliağa’da Beden İşçisi İlanı Özel İlan Aliağa / İzmir 04-12-2026 Detay",
+        "İŞKUR HİZMETLERİNİN SUNUMUNA İLİŞKİN PROTOKOL",
+        "26 Mayıs 2017 Tarihli Protokol Kapsamında DTO Hizmet Noktası Kanalıyla İŞKUR'a İletilen İş İlanları",
+        "Nemrut Limanlar Bölgesi Aliağa’da İşaretçilik Görevlisi İlanı Özel İlan Aliağa / İzmir 04-12-2026 Detay"
+      ]
+    },
+    {
+      "id": "n92",
+      "name": "İzmir Ticaret Borsası Kariyer",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://itb.org.tr/kariyer",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "İş Başvuru Formu Açık pozisyonlar için başvurunuzu çevrimiçi iletin. İncele",
+        "Staj Başvuru Formu",
+        "Kariyer İş Başvuru Formu Staj Başvuru Formu İk Politikası",
+        "Staj Başvuru Formu Öğrenci staj başvurularınızı buradan oluşturun. İncele"
+      ]
+    },
+    {
+      "id": "n93",
+      "name": "CVyolla İzmir / İAOSB Filtresi",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.cvyolla.com/izmir-ataturk-organize-sanayi-bolgesi-osb-iaosb-is-ilanlari",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sürekli açık CV havuzu — son başvuru tarihli yeni ilan tespit edilmedi.",
+      "sonDuyurular": [
+        "CNC Operatörü VSM MAKİNA OTO YEDEK SA.VE TİC.LTD.ŞTİ....",
+        "Proses Kalite Operatörü VSM MAKİNA OTO YEDEK SA.VE TİC.LTD.ŞTİ....",
+        "Kalite Kontrol Teknikeri VSM MAKİNA OTO YEDEK SA.VE TİC.LTD.ŞTİ....",
+        "CNC Yatay İşlem Operatörü VSM MAKİNA OTO YEDEK SA.VE TİC.LTD.ŞTİ...."
+      ]
+    },
+    {
+      "id": "n95",
+      "name": "Halkbank Kariyer",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://kariyer.halkbank.com.tr/",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "Kariyerin Senin Tercihin"
+      ]
+    },
+    {
+      "id": "n96",
+      "name": "VakıfBank Kariyer / Duyurular",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.vakifbank.com.tr/tr/bankamiz/hakkimizda/duyurular",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "18 Haziran 2026 Süresi İçinde Kaydileştirilmeyen Paylarla İlgili Duyuru Görüntüle"
+      ]
+    },
+    {
+      "id": "n97",
+      "name": "Türk Kızılay Kariyer (Harita)",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://basvuru.kizilaykariyer.com/w/kizilay/ilan/harita.aspx",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "Açık pozisyon listesi"
+      ]
+    },
+    {
+      "id": "n98",
+      "name": "TGS (Turkish Ground Services)",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://tgs.aero/insan-kaynaklari/basvuru-imkanlari",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "Kariyer Politikası",
+        "DUYURULAR İhale Duyuruları",
+        "İNSAN KAYNAKLARI İnsan Kaynakları Politikası Eğitim Politikası TGS Akademi Kariyer Politikası Staj İmkanları Başvuru İmkanları"
+      ]
+    },
+    {
+      "id": "n99",
+      "name": "SunExpress Kariyer",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://careers.sunexpress.com/openjobs",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": []
+    },
+    {
+      "id": "n100",
+      "name": "Çelebi Havacılık Kariyer",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.celebiaviation.com/tr/kariyer",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "Türkiye Çelebi Havacılık Holding Linkedin Kariyer.net Çelebi Hava Servisi A.Ş Linkedin Kariyer.net"
+      ]
+    },
+    {
+      "id": "n101",
+      "name": "TAV Havalimanları & Havaş",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://tavairports.com/kariyer",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": []
+    },
+    {
+      "id": "n103",
+      "name": "SOCAR Türkiye & Petkim",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://careers.socar.com.tr/viewalljobs/",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": []
+    },
+    {
+      "id": "n104",
+      "name": "Arkas Holding Kariyer",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://careers.arkas.com/",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "Aramıza Katılın Açık Pozisyonlar"
+      ]
+    },
+    {
+      "id": "n105",
+      "name": "Yaşar Topluluğu (Pınar vb.)",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://kariyer.yasar.com.tr/",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "İşe Alım & Oryantasyon Sürecimiz",
+        "Açık pozisyonlar için logoların üzerine tıklayın.",
+        "Yetkinlik ve başarıya dayalı işe alım süreci seninle.",
+        "Kariyer Programlarımız"
+      ]
+    },
+    {
+      "id": "n106",
+      "name": "HUGO BOSS İzmir",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://careers.hugoboss.com/tr/tr/turkey-jobs",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "YETENEK HAVUZUMUZA KATIL!"
+      ]
+    },
+    {
+      "id": "n108",
+      "name": "CMS Kariyer",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.cms.com.tr/tr/kariyer",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "İşe alım sürecinde beni neler bekliyor?",
+        "güncel ilanlarımıza"
+      ]
+    },
+    {
+      "id": "n109",
+      "name": "Ege Seramik İş Başvurusu",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.egeseramik.com/kurumsal/insan-kaynaklari/basvuru-formu",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": []
+    },
+    {
+      "id": "n110",
+      "name": "HABAŞ Kariyer",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.habas.com.tr/tr/kariyer",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "[başvuru formumuzu]"
+      ]
+    },
+    {
+      "id": "n112",
+      "name": "Türk Telekom Kariyer",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.turktelekomkariyer.com.tr/",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "Türk Telekom’da İşe Alım Süreci",
+        "Yetenek ve Kariyer Yönetimi",
+        "START Kariyerine hızlı bir başlangıç yap!",
+        "Yetenek Yönetimi : Liderlik İklimi ve Ekosistem Liderliği"
+      ]
+    },
+    {
+      "id": "n113",
+      "name": "KamudaİşVar — İzmir",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.kamudaisvar.com/category/izmir/",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Çapraz doğrulama yapıldı; güncel açık ilanlar (Sağlık 4/D 96 kontenjan) Acil İlanlar'a işlendi.",
+      "sonDuyurular": [
+        "Kamu işçi alımlarında kura sistemi nasıl işliyor?",
+        "İzmir Memur Alımları",
+        "İzmir KPSS'siz Alımlar",
+        "İzmir Kamu İşçi Alımları"
+      ]
+    },
+    {
+      "id": "n114",
+      "name": "KamudaİşVar — İBB Şirketleri",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.kamudaisvar.com/category/belediye-ilanlari/izmir-buyuksehir-belediyesi/",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Çapraz doğrulama yapıldı; İBB iştiraklerinde bugüne açık yeni ilan tespit edilmedi.",
+      "sonDuyurular": [
+        "Kamu işçi alımlarında kura sistemi nasıl işliyor?",
+        "Kamu işçi alımlarında ikamet şartı nedir?",
+        "İzmir Metro A.Ş. 1 Daimi Bakım Onarım İşçisi Alımı",
+        "İzmir İZELMAN A.Ş. 1 Daimi Büro Elemanı Alacak – Son Başvuru 5 Aralık 2026"
+      ]
+    },
+    {
+      "id": "n115",
+      "name": "Kamuİstihdam — İzmir",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://kamuistihdam.com.tr/il/izmir/personel-alimi",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "Akademik Personel Alımı",
+        "DUYURU (TYP PERSONEL ALIMI)",
+        "İzmir Kamu Personel Alımı İlanları",
+        "☆ DUYURU (TYP PERSONEL ALIMI) İzmir - Karabağlar Kaymakamlığı (İzmir) - 24.11.2025"
+      ]
+    },
+    {
+      "id": "n117",
+      "name": "Ege'de Sonsöz",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.egedesonsoz.com/",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Yerel haber tarandı; son başvuru tarihi açık yeni İzmir kamu alım ilanı görülmedi.",
+      "sonDuyurular": [
+        "Topluluk Kuralları | Ege'de Son Söz",
+        "Kooperatif davasının şifreleri: Bir dönem değil, bir ideoloji yargılanıyor!",
+        "Av. Murat Aydın Kooperatif davasının şifreleri: Bir dönem değil, bir ideoloji yargılanıyor!",
+        "Tugay’dan Bakan’a yanıt, kadro taleplerine rest: O gün de reddettim, bugün de reddederim! 3"
+      ]
+    },
+    {
+      "id": "n118",
+      "name": "Ege Telgraf",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.egetelgraf.com/",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "RESMİ İLANDIR Örnek No:55* T.C. İZMİR GAYRİMENKUL SATIŞ İCRA DAİRESİ 2026/735 TLMT. TAŞINMAZIN GAZETE VEYA İNTERNET HABER SİTESİ İLANI",
+        "İzmir'de ortaokul ve liselilere ödüllü proje fırsatı! Son başvuru tarihi açıklandı",
+        "Galatasaray'ın kadrosuna katmak istediği Tammy Abraham kimdir? Nereli, kaç yaşında? Transferi kesin mi?"
+      ]
+    },
+    {
+      "id": "n119",
+      "name": "Sonkale İzmir",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.sonkaleizmir.com/",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "Yeni yıl heyecanı ‘kurabiye’ye dönüştü İzmir Ekonomi Üniversitesi (İEÜ) Çocuk Üniversitesi Beyaz Köşk Uygulama Anaokulu öğrencileri, yeni yılı kendi elleriyle hazırladıkları rengârenk kurabiyelerle karşıladı.",
+        "Yeni yıl heyecanı ‘kurabiye’ye dönüştü",
+        "Özgür Özel'i İzmir'de bekleyen en büyük sınav"
+      ]
+    },
+    {
+      "id": "e5",
+      "name": "İzmir İl Tarım ve Orman Müd.",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://izmir.tarimorman.gov.tr/",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "SÖZLEŞMELİ GEMİ ADAMI ALIMI HAKKINDA DUYURU",
+        "İKLİM DEĞİŞİKLİĞİ VE KURAKLIK",
+        "Kamu Spotları İKLİM DEĞİŞİKLİĞİ VE KURAKLIK",
+        "2027 Yılı Üniversite Öğrencileri Staj Başvuruları"
+      ]
+    },
+    {
+      "id": "e6",
+      "name": "Çevre, Şehircilik ve İklim Değ. Bak.",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.csb.gov.tr/",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "30 Uzman Yrd. ilanı (son 31 Aralık 2026) yalnızca Ankara merkez teşkilatı içindir; İzmir kadrosu yok.",
+      "sonDuyurular": [
+        "17 Aralık 2026 Perşembe Sözleşmeli Personel Alımı İlanı...",
+        "24 Aralık 2026 Perşembe Çevre ve Şehircilik Uzman Yardımcısı Alım İlanı...",
+        "10 Aralık 2026 Perşembe Milli Emlak Uzman Yardımcısı ve Milli Emlak Denetmen Yardımcısı Yedek Aday Tercih Duyurusu...",
+        "23 Aralık 2026 Çarşamba Milli Emlak Uzman Yardımcılığı ve Milli Emlak Denetmen Yardımcılığı Yedek Aday Yerleştirme Sonuçları..."
+      ]
+    },
+    {
+      "id": "e7",
+      "name": "Aile ve Sosyal Hizmetler Bak. Merkez",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.aile.gov.tr/duyurular/",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "15 Ocak 2026 AİLE VE SOSYAL HİZMETLER BAKANLIĞI 3000 SÖZLEŞMELİ PERSONEL ALIM SONUÇ DUYURUSU",
+        "15 Ocak 2026 Aile ve Sosyal Hizmetler Bakanlığı 3.000 Sözleşmeli Personel Alımı Tavan ve Taban Puanları Hakkında Duyuru",
+        "16 Ocak 2026 Aile ve Sosyal Hizmetler Bakanlığı 3.000 Sözleşmeli Personel Alımı Kapsamında Yerleşen Adaylardan İstenilen Belgelere İlişkin Duyuru",
+        "02 Haziran 2026 Aile ve Sosyal Hizmetler Bakanlığı 2026 Yılı 680 Sözleşmeli Personel Alımı Kapsamında Yerleşen Adaylardan İstenilen Belgelere İlişkin Duyuru"
+      ]
+    },
+    {
+      "id": "e8",
+      "name": "İçişleri Bakanlığı Merkez Duyurular",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.icisleri.gov.tr/duyurular",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "2026 Yılı 4/B Sözleşmeli Personel Alımı 4 Katı Aday Belirlemesine İlişkin Duyuru",
+        "2026 Yılı Merkez ve Taşra Teşkilatında Çalıştırılmak Üzere 4/B Sözleşmeli Personel Alımına İlişkin Sözlü Sınav Duyurusu",
+        "Bakanlık Merkez ve Taşra Teşkilatında Çalıştırılmak Üzere 4/B Sözleşmeli Personel Alımına İlişkin Başvuru Süresinin Uzatılması Hakkında Duyuru",
+        "2026 Yılı Görevde Yükselme Ve Unvan Değişikliği Yazılı Sınav Sonuçları Duyurusu"
+      ]
+    },
+    {
+      "id": "e11",
+      "name": "BOTAŞ (Aliağa LNG vb.)",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.botas.gov.tr/",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "10-14 Kasım 2025 Tarihli Personel Alımına Yönelik İŞKUR İlanları Hakkında",
+        "Sivas Kompresör İstasyonu Yedek Ünite Kurulumu",
+        "Halfeti İlçesi Doğal Gaz Boru Hattı Çelik Boru Alımı",
+        "Varto İlçesi Doğal Gaz Boru Hattı Projesi Çelik Boru Mal Alımı"
+      ]
+    },
+    {
+      "id": "e12",
+      "name": "TMO (Toprak Mahsulleri Ofisi)",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.tmo.gov.tr/",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "KPSS 2026/1 Yerleştirme Döneminde Kurumumuza Yerleşen Adayların Dikkatine 24-07-2026",
+        "Buğday Alım Fiyatı 16.500 TL 16-07-2026",
+        "Hububat Alım Ödemeleri Başladı 16-07-2026",
+        "TMO Haftada 6 Gün Alım Yapacak 16-07-2026"
+      ]
+    },
+    {
+      "id": "e13",
+      "name": "Et ve Süt Kurumu (ESK)",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.esk.gov.tr/",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "2027 Yılı İthal Besilik Sığır Satışları 2027_10 ve 2027_11 Numaralı Sözleşmeye Davet Listeleri Hakkında Duyuru",
+        "4857 Sayılı Kanuna Tabi Sürekli İşçi Alımı Hakkında Duyuru (Evrak Kontrolü)",
+        "4857 Sayılı Kanuna Tâbi Sürekli İşçi Alımı Belge Değerlendirme ve İtiraz İşlemleri Hakkında Duyuru",
+        "2027 Yılı İthal Besilik Sığır Satışı ve Kesimlik Sığır Temini 2027_12 Numaralı Sözleşmeye Davet Listesi Hakkında Duyuru"
+      ]
+    },
+    {
+      "id": "e14",
+      "name": "İLBANK (İller Bankası)",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.ilbank.gov.tr/",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": []
+    },
+    {
+      "id": "e15",
+      "name": "TÜBİTAK Kariyer",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://kariyer.tubitak.gov.tr/",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": []
+    },
+    {
+      "id": "e16",
+      "name": "TCMB (Merkez Bankası) İK",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://insankaynaklari.tcmb.gov.tr/",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "İşe Alım Duyuruları",
+        "Kariyer Fırsatları"
+      ]
+    },
+    {
+      "id": "e17",
+      "name": "Ziraat Katılım Kariyer",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.ziraatkatilim.com.tr/",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "2.El Araç Alım Satım İşlemleri",
+        "Tarımsal Finansman Başvurusu"
+      ]
+    },
+    {
+      "id": "e18",
+      "name": "Vakıf Katılım Kariyer",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.vakifkatilim.com.tr/",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": []
+    },
+    {
+      "id": "e19",
+      "name": "Emlak Katılım Kariyer",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.emlakkatilim.com.tr/",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "Kıymetli Maden Alım Satım",
+        "Elektronik Ürün Senedi (ELÜS) Alım Finansmanı"
+      ]
+    },
+    {
+      "id": "e20",
+      "name": "Bornova Belediyesi (Resmi Duyurular)",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.bornova.bel.tr/",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "TAŞINMAZ MAL İLANLARI"
+      ]
+    },
+    {
+      "id": "e21",
+      "name": "Konak Belediyesi (Resmi Duyurular)",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.konak.bel.tr/",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "Geçici İşçi Alımı Kura Sonuçları",
+        "Beden İşçisi Yedek Listesi",
+        "Beden İşçisi Asil Listesi"
+      ]
+    },
+    {
+      "id": "e22",
+      "name": "Dikili Belediyesi",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.dikili.bel.tr/",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 0,
+      "ozet": "Resmi siteye bağlantı sağlanamadı ancak web doğrulamasında 3 memur alımının (2 İnşaat Müh., 1 Mimar) 8–10 Şubat 2027'de açılacağı teyit edildi.",
+      "sonDuyurular": []
+    },
+    {
+      "id": "e23",
+      "name": "Karaburun Belediyesi",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.karaburun.bel.tr/",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "E-İmar Online Başvuru"
+      ]
+    },
+    {
+      "id": "e24",
+      "name": "Kınık Belediyesi",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.kinik.bel.tr/",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "16 Ara 2026 30 ARALIK 2026 TARİHİNDE YAPILACAK KINIK BELEDİYESİ TAŞINMAZ KİRALAMA İHALE İLANI",
+        "25 Ara 2026 06.01.2027 TARİHLİ KINIK BELEDİYESİ TAŞINMAZ SATIŞ İHALE İLANI",
+        "10 Ara 2026 KINIK BELEDİYESİ TAŞINMAZ SATIŞ İHALE İLANI",
+        "3 Ara 2026 KINIK BELEDİYESİ TAŞINMAZ KİRALAMA İHALE İLANI"
+      ]
+    },
+    {
+      "id": "e25",
+      "name": "Kiraz Belediyesi",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.kiraz.bel.tr/",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "Duyuru 01.12.2026 Tarihli Kiraz Belediye Meclisi Karar Özetleri Kiraz Belediye Meclisinin 1 Aralık 2026 tarihli olağan toplantısına ait karar özetleri. 09 Aralık 2026",
+        "Duyuru 01.12.2026 Tarihli Kiraz Belediyesi Meclis Toplantı Gündemi Kiraz Belediye Meclisinin 1 Aralık 2026 tarihli olağan toplantısının altı maddelik gündemi. 30 Kasım 2026",
+        "3 Aralık Dünya Engelliler Günü 03 Aralık 2024",
+        "Engelliler Haftası - Yeni Demgem Özel Eğitime Etkinlik 03 Ocak 2026"
+      ]
+    },
+    {
+      "id": "e26",
+      "name": "Beydağ Belediyesi",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.beydag.bel.tr/",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "AKARYAKIT SATIN ALINACAKTIR BEYDAĞ BELEDİYESİ",
+        "AKARYAKIT SATIN ALINACAKTIR BEYDAĞ BELEDİYESİ AKARYAKIT SATIN ALINACAKTIR BEYDAĞ BELEDİYESİ"
+      ]
+    },
+    {
+      "id": "e27",
+      "name": "Bayındır Belediyesi",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.bayindir.bel.tr/",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "27. Uluslararası Bayındır Çiçek Festivali Stand Kura Çekimi Duyuru"
+      ]
+    },
+    {
+      "id": "e28",
+      "name": "Bergama Necla-Mithat Öztüre DH",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://bergamadh.saglik.gov.tr/",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": []
+    },
+    {
+      "id": "e29",
+      "name": "Ödemiş Devlet Hastanesi",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://odemisdh.saglik.gov.tr/",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "Engelli Dostu Hastane",
+        "İşgücü Uyum Programı (İUP) Başvuru Sonuçları ve Evrak Teslim Duyurusu"
+      ]
+    },
+    {
+      "id": "e30",
+      "name": "Tire Devlet Hastanesi",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://tiredh.saglik.gov.tr/",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": []
+    },
+    {
+      "id": "e31",
+      "name": "Kemalpaşa Devlet Hastanesi",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://kemalpasadh.saglik.gov.tr/",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "Hastanemizde İŞKUR İşgücü Uyum Programı (İUP) Kapsamında Personel Alım Sonuçları",
+        "İŞGÜCÜ UYUM PROGRAMI (İUP) MÜLAKAT ..."
+      ]
+    },
+    {
+      "id": "e32",
+      "name": "Çeşme Alper Çizgenakat DH",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://cesmedh.saglik.gov.tr/",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "Ziyaretci ve Refakatçi Kuralları"
+      ]
+    },
+    {
+      "id": "e33",
+      "name": "Seferihisar Necat Hepkon DH",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://seferihisardh.saglik.gov.tr/",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "İşgücü Uyum Programı (UİP) Mülakatı"
+      ]
+    },
+    {
+      "id": "e34",
+      "name": "Selçuk Devlet Hastanesi",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://selcukdh.saglik.gov.tr/",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": []
+    },
+    {
+      "id": "e35",
+      "name": "Foça Devlet Hastanesi",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://focadh.saglik.gov.tr/",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": []
+    },
+    {
+      "id": "e36",
+      "name": "Dikili Devlet Hastanesi",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://dikilidh.saglik.gov.tr/",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "Yeni Hastanemizin açılışından bu yana katkı yapan bağışçılarımıza hastanemizce plaket ...",
+        "Hastaların Hak İhlalinde Başvuru Kanalları"
+      ]
+    },
+    {
+      "id": "e37",
+      "name": "İşin Olsa (Kamu & İŞKUR Toplayıcı)",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.isinolsa.com/",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "Kamu & Özel Memur Personel Alımı Bugün 8 Kurumdan 272 Personel ve Memur Alımı İlanı Geldi! 25 Aralık 2026",
+        "Bugün 8 Kurumdan 272 Personel ve Memur Alımı İlanı Geldi! 25 Aralık 2026",
+        "Memur Alımı İçişleri Bakanlığı 45 Memur Alımı Yapacak! 3 Yeni İlan Yayımlandı",
+        "Memur Alımı KPSS 2026/2 Merkezi Atamada Yerleşenler Ne Zaman Göreve Başlayacak?"
+      ]
+    },
+    {
+      "id": "e38",
+      "name": "İZTO (İzmir Ticaret Odası)",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://izto.org.tr/",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": []
+    },
+    {
+      "id": "e39",
+      "name": "EBSO (Ege Bölgesi Sanayi Odası)",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.ebso.org.tr/",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "Etik Kurallar ve Değerler"
+      ]
+    },
+    {
+      "id": "e40",
+      "name": "EİB (Ege İhracatçı Birlikleri)",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.eib.org.tr/",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": []
+    },
+    {
+      "id": "e41",
+      "name": "İZQ İnovasyon Merkezi",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.izq.com.tr/",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "Claude 101 | Herkes İçin Yapay Zeka 15 Aralık 2026 18:00 16 Aralık 2026 11:43 Claude 101 | Herkes İçin Yapay Zeka 👾 Yapay zekâ ile hayatımızı kolaylaştıralım!Yapay zekâya soru sormak iyi bir başlangıç.... Detaylı Bilgi",
+        "Var Mısın? 9 Aralık 2026 13:00 7 Aralık 2026 14:05 Var Mısın? Kariyerinizi şekillendirmeye var mısınız?Geleceğinize yön verecek fikirler, ilham veren konuşmacılar ve yeni... Detaylı Bilgi"
+      ]
+    },
+    {
+      "id": "e42",
+      "name": "GDZ Elektrik (Gediz)",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.gdzelektrik.com.tr/",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "Şikayet Talep Başvuru",
+        "Bağlantı süreci başvurularını online yapabilir miyim?",
+        "Bilgi Merkezi Yeni Bağlantı Süreçleri Yasal Bildirimler Lisanssız Elektrik Üretimi Lisanslı Elektrik Üretimi İhaleler Duyurular Sıkça Sorulan Sorular",
+        "Kurumsal Hakkımızda Misyon, Vizyon ve Değerlerimiz Tarihçe Kurumsal Sosyal Sorumluluk Projeleri Bilgi Toplumu Hizmetleri Kariyer Hizmetlerimiz Yönetim Kurulu Genel Müdür"
+      ]
+    },
+    {
+      "id": "e43",
+      "name": "İzmirgaz",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.izmirgaz.com.tr/",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": []
+    },
+    {
+      "id": "e44",
+      "name": "JTI Türkiye Kariyer (Torbalı)",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://jobs.jti.com/",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": []
+    },
+    {
+      "id": "e45",
+      "name": "BMC Kariyer (Pınarbaşı)",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.bmc.com.tr/",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "Hizmetler Satın Alma Kampanyalar Yedek Parça Garanti Yazılım Güncellemeleri Kataforez Hizmet Satışı Laboratuvar ve Akreditasyon Hizmetleri",
+        "BMC GENÇ YETENEK PROGRAMLARI, “GENÇLERİN YOLUNU AÇANLAR\" KATEGORİSİNDE ÖDÜLE LAYIK GÖRÜLDÜ!"
+      ]
+    },
+    {
+      "id": "e49",
+      "name": "Abalıoğlu / Lezita (Kemalpaşa)",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.lezita.com.tr/",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": []
+    },
+    {
+      "id": "m1",
+      "name": "Cumhurbaşkanlığı Kariyer Kapısı",
+      "cat": "Merkezi",
+      "url": "https://kariyerkapisi.gov.tr/Ilanlar/UyeIlanlar",
+      "vip": true,
+      "durum": "korumali",
+      "httpCode": 200,
+      "ozet": "Giriş veya bot koruması nedeniyle doğrudan okunamadı; toplayıcı siteler ve web aramasıyla çapraz kontrol edilir.",
+      "sonDuyurular": []
+    },
+    {
+      "id": "m0_vip",
+      "name": "e-Devlet Kamu İşe Alım",
+      "cat": "Merkezi",
+      "url": "https://www.turkiye.gov.tr/cumhurbaskanligi-kamu-ise-alim?islem=ilan",
+      "vip": true,
+      "durum": "korumali",
+      "httpCode": 200,
+      "ozet": "Giriş veya bot koruması nedeniyle doğrudan okunamadı; toplayıcı siteler ve web aramasıyla çapraz kontrol edilir.",
+      "sonDuyurular": [
+        "Cumhurbaşkanlığı Kariyer Kapısı Kamu İşe Alım"
+      ]
+    },
+    {
+      "id": "n1",
+      "name": "İŞKUR e-Şube (İzmir Açık İşler)",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanAra.aspx?mid=&il=35",
+      "vip": false,
+      "durum": "korumali",
+      "httpCode": 200,
+      "ozet": "Giriş veya bot koruması nedeniyle doğrudan okunamadı; toplayıcı siteler ve web aramasıyla çapraz kontrol edilir.",
+      "sonDuyurular": [
+        "Beden İşçisi (Genel)",
+        "Son Başvuru Tarihi",
+        "Baktıklarınıza Benzer İlanlar",
+        "Benzer Adayların Baktığı İlanlar"
+      ]
+    },
+    {
+      "id": "n2",
+      "name": "İŞKUR İUP Arama Ekranı",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://esube.iskur.gov.tr/Istihdam/IstIupArama.aspx",
+      "vip": false,
+      "durum": "korumali",
+      "httpCode": 200,
+      "ozet": "Giriş veya bot koruması nedeniyle doğrudan okunamadı; toplayıcı siteler ve web aramasıyla çapraz kontrol edilir.",
+      "sonDuyurular": [
+        "İşgücü Çizelgesi Toplu Personel Bildirim Formu"
+      ]
+    },
+    {
+      "id": "n3",
+      "name": "İŞKUR TYP Arama Ekranı",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://esube.iskur.gov.tr/Typ/TypArama.aspx",
+      "vip": false,
+      "durum": "korumali",
+      "httpCode": 200,
+      "ozet": "Giriş veya bot koruması nedeniyle doğrudan okunamadı; toplayıcı siteler ve web aramasıyla çapraz kontrol edilir.",
+      "sonDuyurular": [
+        "İşgücü Çizelgesi Toplu Personel Bildirim Formu"
+      ]
+    },
+    {
+      "id": "n4",
+      "name": "İŞKUR Gençlik Programı",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://esube.iskur.gov.tr/Istihdam/IstIskurGenclikProgramArama.aspx",
+      "vip": false,
+      "durum": "korumali",
+      "httpCode": 200,
+      "ozet": "Giriş veya bot koruması nedeniyle doğrudan okunamadı; toplayıcı siteler ve web aramasıyla çapraz kontrol edilir.",
+      "sonDuyurular": [
+        "İŞKUR Gençlik Programı Arama İşlemleri",
+        "İşgücü Çizelgesi Toplu Personel Bildirim Formu"
+      ]
+    },
+    {
+      "id": "n22",
+      "name": "TSE Aday Özgeçmiş Havuzu",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://aday.tse.org.tr/",
+      "vip": false,
+      "durum": "korumali",
+      "httpCode": 200,
+      "ozet": "Giriş veya bot koruması nedeniyle doğrudan okunamadı; toplayıcı siteler ve web aramasıyla çapraz kontrol edilir.",
+      "sonDuyurular": []
+    },
+    {
+      "id": "n24",
+      "name": "Cumhurbaşkanlığı Yetenek Kapısı",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.yetenekkapisi.org/",
+      "vip": false,
+      "durum": "korumali",
+      "httpCode": 0,
+      "ozet": "Giriş veya bot koruması nedeniyle doğrudan okunamadı; toplayıcı siteler ve web aramasıyla çapraz kontrol edilir.",
+      "sonDuyurular": []
+    },
+    {
+      "id": "n34",
+      "name": "İzmir Teknoloji (İZTEKNOLOJİ)",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.izmirteknoloji.com.tr/insan-kaynaklari/is-basvurusu",
+      "vip": false,
+      "durum": "korumali",
+      "httpCode": 200,
+      "ozet": "Giriş veya bot koruması nedeniyle doğrudan okunamadı; toplayıcı siteler ve web aramasıyla çapraz kontrol edilir.",
+      "sonDuyurular": []
+    },
+    {
+      "id": "n38",
+      "name": "İZDENİZ A.Ş. & Egeşehir A.Ş.",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.kariyer.net/firma-profil/izdeniz-67183-141795",
+      "vip": false,
+      "durum": "korumali",
+      "httpCode": 200,
+      "ozet": "Giriş veya bot koruması nedeniyle doğrudan okunamadı; toplayıcı siteler ve web aramasıyla çapraz kontrol edilir.",
+      "sonDuyurular": []
+    },
+    {
+      "id": "n76",
+      "name": "Yaşar Üniversitesi İK",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://ik.yasar.edu.tr/",
+      "vip": false,
+      "durum": "korumali",
+      "httpCode": 403,
+      "ozet": "Giriş veya bot koruması nedeniyle doğrudan okunamadı; toplayıcı siteler ve web aramasıyla çapraz kontrol edilir.",
+      "sonDuyurular": []
+    },
+    {
+      "id": "n90",
+      "name": "ESBAŞ (Ege Serbest Bölgesi)",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.kariyer.net/firma-profil/esbas-ege-serbest-bolge-kurucu-ve-isleticisi-a-s-45632-126713",
+      "vip": false,
+      "durum": "korumali",
+      "httpCode": 200,
+      "ozet": "Giriş veya bot koruması nedeniyle doğrudan okunamadı; toplayıcı siteler ve web aramasıyla çapraz kontrol edilir.",
+      "sonDuyurular": []
+    },
+    {
+      "id": "n102",
+      "name": "KoçKariyerim (Tüpraş İzmir)",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.kockariyerim.com/jobAd/list",
+      "vip": false,
+      "durum": "korumali",
+      "httpCode": 200,
+      "ozet": "Giriş veya bot koruması nedeniyle doğrudan okunamadı; toplayıcı siteler ve web aramasıyla çapraz kontrol edilir.",
+      "sonDuyurular": [
+        "Koç Kariyerim bu tarayıcı ile çalışamıyor.",
+        "Bilgisayarının özellikleri Koç Kariyerim için yeterli değil",
+        "TR English Türkçe İş İlanları Şirketler İçinde Koç Var Giriş"
+      ]
+    },
+    {
+      "id": "n111",
+      "name": "Vestel Kariyer",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.vestelkariyer.com/",
+      "vip": false,
+      "durum": "korumali",
+      "httpCode": 200,
+      "ozet": "Giriş veya bot koruması nedeniyle doğrudan okunamadı; toplayıcı siteler ve web aramasıyla çapraz kontrol edilir.",
+      "sonDuyurular": []
+    },
+    {
+      "id": "e3",
+      "name": "DSİ e-Devlet Kariyer Kapısı",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://turkiye.gov.tr/devlet-su-isleri-kariyer-kapisi-kamu-ise-alim",
+      "vip": false,
+      "durum": "korumali",
+      "httpCode": 200,
+      "ozet": "Giriş veya bot koruması nedeniyle doğrudan okunamadı; toplayıcı siteler ve web aramasıyla çapraz kontrol edilir.",
+      "sonDuyurular": [
+        "Devlet Su İşleri Genel Müdürlüğü Kariyer Kapısı - Kamu İşe Alım"
+      ]
+    },
+    {
+      "id": "e9",
+      "name": "TEİAŞ (3. Bölge İzmir)",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.teias.gov.tr/",
+      "vip": false,
+      "durum": "korumali",
+      "httpCode": 200,
+      "ozet": "Giriş veya bot koruması nedeniyle doğrudan okunamadı; toplayıcı siteler ve web aramasıyla çapraz kontrol edilir.",
+      "sonDuyurular": []
+    },
+    {
+      "id": "e10",
+      "name": "EÜAŞ Duyurular",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.euas.gov.tr/",
+      "vip": false,
+      "durum": "korumali",
+      "httpCode": 200,
+      "ozet": "Giriş veya bot koruması nedeniyle doğrudan okunamadı; toplayıcı siteler ve web aramasıyla çapraz kontrol edilir.",
+      "sonDuyurular": []
+    },
+    {
+      "id": "e47",
+      "name": "Eldor Elektronik (ESBAŞ)",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.eldorgroup.com/",
+      "vip": false,
+      "durum": "korumali",
+      "httpCode": 403,
+      "ozet": "Giriş veya bot koruması nedeniyle doğrudan okunamadı; toplayıcı siteler ve web aramasıyla çapraz kontrol edilir.",
+      "sonDuyurular": []
+    },
+    {
+      "id": "e51",
+      "name": "Eleman.net — İZBAN Profili",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.eleman.net/marka/izban",
+      "vip": false,
+      "durum": "korumali",
+      "httpCode": 200,
+      "ozet": "Giriş veya bot koruması nedeniyle doğrudan okunamadı; toplayıcı siteler ve web aramasıyla çapraz kontrol edilir.",
+      "sonDuyurular": [
+        "KPSS Merkezi Atamada Yerleşip Göreve Başlamayanlar Tekrar Tercih Yapabilir mi?"
+      ]
+    },
+    {
+      "id": "e52",
+      "name": "LinkedIn İş İlanları (İzmir)",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.linkedin.com/jobs/search/?location=%C4%B0zmir%2C%20T%C3%BCrkiye",
+      "vip": false,
+      "durum": "korumali",
+      "httpCode": 200,
+      "ozet": "Giriş veya bot koruması nedeniyle doğrudan okunamadı; toplayıcı siteler ve web aramasıyla çapraz kontrol edilir.",
+      "sonDuyurular": [
+        "Kalite Mühendisi Kalite Mühendisi İnka Tuzla Aktif Olarak İşe Alım Yapıyor 1 hafta önce",
+        "Çevre Mühendisi Çevre Mühendisi Kalyon İnşaat Iğdır Aktif Olarak İşe Alım Yapıyor 1 hafta önce",
+        "Engineering Lead Engineering Lead Kaizen Loyalty Türkiye Aktif Olarak İşe Alım Yapıyor 3 hafta önce",
+        "Endüstri Mühendisi Endüstri Mühendisi Yıldız Entegre Kartepe Aktif Olarak İşe Alım Yapıyor 3 hafta önce"
+      ]
+    },
+    {
+      "id": "e53",
+      "name": "Kariyer.net (İzmir)",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.kariyer.net/is-ilanlari/izmir",
+      "vip": false,
+      "durum": "korumali",
+      "httpCode": 200,
+      "ozet": "Giriş veya bot koruması nedeniyle doğrudan okunamadı; toplayıcı siteler ve web aramasıyla çapraz kontrol edilir.",
+      "sonDuyurular": [
+        "Aliağa İş İlanları",
+        "Ödemiş İş İlanları",
+        "Amazon İş İlanları",
+        "Torbalı İş İlanları"
+      ]
+    },
+    {
+      "id": "e54",
+      "name": "Eleman.net (İzmir)",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.eleman.net/is-ilanlari/izmir",
+      "vip": false,
+      "durum": "korumali",
+      "httpCode": 200,
+      "ozet": "Giriş veya bot koruması nedeniyle doğrudan okunamadı; toplayıcı siteler ve web aramasıyla çapraz kontrol edilir.",
+      "sonDuyurular": [
+        "Depo İşçisi (Kemalpaşa)",
+        "Favori İş İlanları",
+        "Mağaza Personeli ,",
+        "Engelli Büro Elemanı"
+      ]
+    },
+    {
+      "id": "e55",
+      "name": "Youthall (Genç Yetenek & Staj)",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.youthall.com/",
+      "vip": false,
+      "durum": "korumali",
+      "httpCode": 200,
+      "ozet": "Giriş veya bot koruması nedeniyle doğrudan okunamadı; toplayıcı siteler ve web aramasıyla çapraz kontrol edilir.",
+      "sonDuyurular": [
+        "ACS Y Youthall Audit Career Summit Online Zirve Etkinlik 07 Ocak Son Başvuru 07 Ocak İncele",
+        "Commencis Cloud Camp 2027 Join us as we pave the way for a thriving digital society. We are Commencis! Commencis helps… Stajyer 31.12.2026 Hibrit",
+        "İnsan Kaynakları Stajyeri (Kısa Dönem) İnsan Kaynakları ekibimize, işe alım ve operasyonel İK süreçlerinde aktif rol alacak, öğrenmeye… Stajyer 24.01.2027 İstanbul",
+        "Commencis Commencis Cloud Camp 2027 Stajyer"
+      ]
+    },
+    {
+      "id": "n27",
+      "name": "Bizİzmir İstihdam / Askıda İş",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.bizizmir.com/tr/Askidais",
+      "vip": false,
+      "durum": "hata",
+      "httpCode": 410,
+      "ozet": "Sayfa HTTP 410 hatası döndürdü.",
+      "sonDuyurular": []
+    },
+    {
+      "id": "n51",
+      "name": "MERBEL A.Ş. CV Bankası",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://mer-bel.com.tr/cvbank.aspx",
+      "vip": false,
+      "durum": "hata",
+      "httpCode": 404,
+      "ozet": "Sayfa HTTP 404 hatası döndürdü.",
+      "sonDuyurular": []
+    },
+    {
+      "id": "n94",
+      "name": "Ziraat Bankası Kariyer",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.ziraatbank.com.tr/tr/bankamiz/insan-kaynaklari/acik-pozisyonlar",
+      "vip": false,
+      "durum": "hata",
+      "httpCode": 404,
+      "ozet": "Sayfa HTTP 404 hatası döndürdü.",
+      "sonDuyurular": []
+    },
+    {
+      "id": "n107",
+      "name": "Philip Morris Türkiye",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.pmi.com/markets/turkey/tr/careers",
+      "vip": false,
+      "durum": "hata",
+      "httpCode": 0,
+      "ozet": "Sayfaya ulaşılamadı: SSL bağlantı hatası.",
+      "sonDuyurular": []
+    },
+    {
+      "id": "e4",
+      "name": "Tarım ve Orman Bakanlığı Duyurular",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.tarimorman.gov.tr/Duyurular",
+      "vip": false,
+      "durum": "hata",
+      "httpCode": 404,
+      "ozet": "Sayfa HTTP 404 hatası döndürdü.",
+      "sonDuyurular": []
+    },
+    {
+      "id": "e46",
+      "name": "Schneider Electric Kariyer",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://careers.se.com/",
+      "vip": false,
+      "durum": "hata",
+      "httpCode": 0,
+      "ozet": "Sayfaya ulaşılamadı: Bağlantı zaman aşımına uğradı.",
+      "sonDuyurular": []
+    },
+    {
+      "id": "e48",
+      "name": "İzmir Demir Çelik (İDÇ)",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.idc.com.tr/",
+      "vip": false,
+      "durum": "hata",
+      "httpCode": 0,
+      "ozet": "Sayfaya ulaşılamadı: Bağlantı zaman aşımına uğradı.",
+      "sonDuyurular": []
+    },
+    {
+      "id": "e50",
+      "name": "Coca-Cola İçecek Kariyer",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://kariyer.cci.com.tr/",
+      "vip": false,
+      "durum": "hata",
+      "httpCode": 0,
+      "ozet": "Sayfaya ulaşılamadı: Bağlantı hatası (ConnectionError).",
+      "sonDuyurular": []
+    }
+  ]
+};
