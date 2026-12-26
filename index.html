@@ -4,6 +4,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
     <title>İzmir Kamu İstihdam Takip Rehberi</title>
+    <meta name="theme-color" content="#020617">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="İzmir İlan">
+    <link rel="manifest" href="manifest.webmanifest">
+    <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+    <link rel="apple-touch-icon" href="icon-192.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
@@ -63,6 +70,11 @@
                 <div class="flex flex-wrap items-center gap-2">
                     <h1 id="headerTitle" class="text-lg sm:text-xl font-bold text-slate-100 tracking-tight">İlerleme Durumu</h1>
                     <span id="headerUpdateBadge" class="hidden px-2 py-0.5 rounded-full text-[10px] sm:text-[11px] font-medium bg-slate-800 text-slate-300 border border-slate-700"></span>
+                    <button id="pwaInstallBtn" type="button" onclick="installPwaApp()" class="hidden items-center gap-1 px-2.5 py-0.5 rounded-full text-[10px] sm:text-[11px] font-semibold bg-blue-600/20 hover:bg-blue-600 text-blue-300 hover:text-white border border-blue-500/40 transition-all active:scale-95">
+                        <span>📲</span>
+                        <span class="hidden sm:inline">Uygulamayı Yükle</span>
+                        <span class="sm:hidden">Yükle</span>
+                    </button>
                 </div>
                 <p id="headerSubtitle" class="text-xs sm:text-sm text-slate-400 mt-1 leading-snug">İlanları kaçırmamak için tüm sekmeleri kontrol edin</p>
             </div>
@@ -115,18 +127,6 @@
                 Sıfırla
             </button>
         </div>
-
-        <section class="bg-blue-900/10 p-5 rounded-2xl border border-blue-900/40">
-            <h3 class="font-semibold text-blue-400 mb-3 flex items-center gap-2 text-sm sm:text-base">
-                <span class="text-lg">💡</span> Günlük Tarama İpuçları &amp; Notlar
-            </h3>
-            <ul class="text-[13px] sm:text-sm text-blue-200/70 space-y-3 list-disc list-outside ml-4 sm:ml-5">
-                <li>Resmi duyurular genellikle mesai bitimine doğru <strong class="text-blue-200">16:00 - 17:30</strong> arası güncellenir.</li>
-                <li>İzmir'deki Üniversite alımlarında <strong class="text-blue-200">Yedek Liste</strong> duyurularını da mutlaka takip edin (Örn: Bakırçay Üniversitesi).</li>
-                <li><strong class="text-blue-200">Günlük link tikleri gece yarısı sıfırlanır</strong>; CV Bankası ve Acil İlan durumları kalıcıdır.</li>
-                <li>Linkleri düzenlemek, VIP yapmak veya kategori değiştirmek için sadece <strong class="text-amber-300">linkler.js</strong> dosyasını düzenlemeniz yeterlidir.</li>
-            </ul>
-        </section>
     </section>
 
     <section id="view-cv" class="hidden space-y-3.5">
@@ -1094,6 +1094,51 @@
         `;
 
         renderAiScanListOnly();
+    }
+
+    let deferredInstallPrompt = null;
+
+    function isRunningStandalone() {
+        return window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone === true;
+    }
+
+    function updateInstallBtnVisibility(show) {
+        const btn = document.getElementById('pwaInstallBtn');
+        if (!btn) return;
+        if (show && !isRunningStandalone()) {
+            btn.classList.remove('hidden');
+            btn.classList.add('inline-flex');
+        } else {
+            btn.classList.add('hidden');
+            btn.classList.remove('inline-flex');
+        }
+    }
+
+    window.addEventListener('beforeinstallprompt', (e) => {
+        e.preventDefault();
+        deferredInstallPrompt = e;
+        updateInstallBtnVisibility(true);
+    });
+
+    window.addEventListener('appinstalled', () => {
+        deferredInstallPrompt = null;
+        updateInstallBtnVisibility(false);
+        showToast('Uygulama yüklendi!');
+    });
+
+    function installPwaApp() {
+        if (!deferredInstallPrompt) return;
+        deferredInstallPrompt.prompt();
+        deferredInstallPrompt.userChoice.finally(() => {
+            deferredInstallPrompt = null;
+            updateInstallBtnVisibility(false);
+        });
+    }
+
+    if ('serviceWorker' in navigator && window.location.protocol !== 'file:') {
+        window.addEventListener('load', () => {
+            navigator.serviceWorker.register('./sw.js').catch(() => {});
+        });
     }
 
     document.addEventListener('DOMContentLoaded', loadExternalScripts);
