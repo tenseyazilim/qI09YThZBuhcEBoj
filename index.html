@@ -105,6 +105,7 @@
             </div>
             <a id="urgentUpcomingLink" href="#" target="_blank" rel="noopener noreferrer" class="shrink-0 text-amber-400 hover:text-amber-300 font-semibold underline"></a>
         </div>
+        <section id="cloudScanSection" class="pt-4 mt-2 border-t border-slate-800/80 space-y-2.5"></section>
         <section id="aiScanSection" class="pt-4 mt-2 border-t border-slate-800/80 space-y-3"></section>
     </section>
 
@@ -338,7 +339,7 @@
     }
 
     function loadExternalScripts() {
-        const files = ['linkler.js', 'ilanlar1.js', 'ilanlar2.js', 'ilanlar3.js', 'ai_tarama.js'];
+        const files = ['linkler.js', 'ilanlar1.js', 'ilanlar2.js', 'ilanlar3.js', 'bulut_tarama.js', 'ai_tarama.js'];
         const ver = Date.now();
         let remaining = files.length;
         const onDone = () => {
@@ -375,6 +376,7 @@
         cvStatuses = loadStatusMap(CV_STATUS_KEY, LEGACY_CV_KEY);
 
         renderUrgentBanner();
+        renderCloudScanSection();
         renderAiScanSection();
         renderChecklist();
         renderCvBanks();
@@ -590,6 +592,7 @@
         }
         localStorage.setItem(URGENT_STATUS_KEY, JSON.stringify(urgentStatuses));
         renderUrgentBanner();
+        renderCloudScanSection();
     }
 
     function setUrgentStatusFilter(val) {
@@ -951,6 +954,68 @@
                 </li>
             `;
         }).join('');
+    }
+
+    function renderCloudScanSection() {
+        const sec = document.getElementById('cloudScanSection');
+        if (!sec) return;
+
+        const data = window.BULUT_TARAMA;
+        const rawJobs = data && Array.isArray(data.ilanlar) ? data.ilanlar : [];
+        const enriched = rawJobs.map((j, idx) => ({
+            j,
+            idx,
+            jobId: getStableJobId(j),
+            st: getJobDateStatus(j)
+        }));
+        enriched.sort((a, b) => {
+            const aNot = urgentStatuses[a.jobId] === 'not_for_me' ? 1 : 0;
+            const bNot = urgentStatuses[b.jobId] === 'not_for_me' ? 1 : 0;
+            if (!a.st.expired && !b.st.expired && aNot !== bNot) return aNot - bNot;
+            return (a.st.sortGroup - b.st.sortGroup) || (a.st.sortVal - b.st.sortVal);
+        });
+
+        const activeItems = enriched.filter(x => !x.st.expired);
+        const expiredItems = enriched.filter(x => x.st.expired);
+        const stamp = data && data.guncelleme ? String(data.guncelleme) : '';
+        const statusMsg = (data && data.durumMesaji) ? String(data.durumMesaji) : 'PC açık olduğu günler yerel tarama çalışır; PC açılmayan günlerde saat 20:00 bulut yedeği burada görünür.';
+
+        const rightPill = activeItems.length > 0
+            ? `<span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-sky-500/15 text-sky-300 border border-sky-500/30">${activeItems.length} Aktif</span>`
+            : `<span class="px-2.5 py-0.5 rounded-full text-[11px] font-medium bg-slate-800 text-slate-400 border border-slate-700">Yedek Beklemede</span>`;
+
+        let bodyHtml = '';
+        if (activeItems.length > 0) {
+            bodyHtml = `<div class="flex flex-col gap-2.5">${activeItems.map(x => renderUrgentJobCard(x)).join('')}</div>`;
+            if (expiredItems.length > 0) {
+                bodyHtml += `
+                    <details class="mt-1 rounded-xl border border-slate-800/80 bg-slate-950/40">
+                        <summary class="cursor-pointer select-none px-3.5 py-2.5 text-xs font-semibold text-slate-500 hover:text-slate-300 flex items-center justify-between">
+                            <span>⛔ Süresi Dolmuş Bulut İlanları (${expiredItems.length})</span>
+                            <span class="text-[11px] font-normal">Göster / Gizle</span>
+                        </summary>
+                        <div class="p-2.5 pt-0 flex flex-col gap-2">
+                            ${expiredItems.map(x => renderUrgentJobCard(x)).join('')}
+                        </div>
+                    </details>
+                `;
+            }
+        } else {
+            bodyHtml = `<div class="rounded-2xl border border-slate-800/85 bg-slate-900/60 px-4 py-3 text-xs text-slate-400 leading-relaxed">${escapeHtml(statusMsg)}</div>`;
+        }
+
+        sec.innerHTML = `
+            <div class="flex flex-wrap items-center justify-between gap-2">
+                <div class="flex flex-wrap items-center gap-2">
+                    <h2 class="text-base sm:text-lg font-bold text-slate-100 tracking-tight flex items-center gap-2">
+                        <span>☁️</span> Bulut Taraması
+                    </h2>
+                    ${stamp ? `<span class="px-2 py-0.5 rounded-full text-[10px] sm:text-[11px] font-medium bg-slate-800 text-slate-300 border border-slate-700">${escapeHtml(stamp)}</span>` : ''}
+                </div>
+                ${rightPill}
+            </div>
+            ${bodyHtml}
+        `;
     }
 
     function setAiScanFilter(val) {
