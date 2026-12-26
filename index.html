@@ -951,6 +951,7 @@
         const records = data && Array.isArray(data.kayitlar) ? data.kayitlar : [];
         const q = aiScanQuery.trim().toLocaleLowerCase('tr-TR');
         return records.filter(item => {
+            if (item.durum === 'ilan_yok') return false;
             if (aiScanFilter !== 'all' && item.durum !== aiScanFilter) return false;
             if (!q) return true;
             const hay = `${item.name || ''} ${item.cat || ''} ${item.ozet || ''} ${(item.sonDuyurular || []).join(' ')}`.toLocaleLowerCase('tr-TR');
@@ -1033,19 +1034,19 @@
         const ilanYok = oz.ilanYok ?? data.kayitlar.filter(x => x.durum === 'ilan_yok').length;
         const korumali = oz.korumali ?? data.kayitlar.filter(x => x.durum === 'korumali').length;
         const hata = oz.hata ?? data.kayitlar.filter(x => x.durum === 'hata').length;
+        const visibleTotal = ilanVar + korumali + hata;
+        if (aiScanFilter === 'ilan_yok') aiScanFilter = 'all';
         const stamp = [data.tarih, data.saat].filter(Boolean).join(' • ');
 
         const statCards = [
             { key: 'ilan_var', icon: '🟢', label: 'İlan Bulundu', count: ilanVar, cls: 'border-emerald-500/35 bg-emerald-950/20 text-emerald-300' },
-            { key: 'ilan_yok', icon: '⚪', label: 'Aktif İlan Yok', count: ilanYok, cls: 'border-slate-700/80 bg-slate-900/80 text-slate-200' },
             { key: 'korumali', icon: '🔒', label: 'Giriş / Korumalı', count: korumali, cls: 'border-amber-500/30 bg-amber-950/15 text-amber-300' },
             { key: 'hata', icon: '⚠️', label: 'Erişilemedi', count: hata, cls: 'border-rose-500/30 bg-rose-950/15 text-rose-300' }
         ];
 
         const filterPills = [
-            { key: 'all', label: `Tümü (${total})` },
+            { key: 'all', label: `Tümü (${visibleTotal})` },
             { key: 'ilan_var', label: `🟢 İlan Bulunanlar (${ilanVar})` },
-            { key: 'ilan_yok', label: `⚪ Aktif İlan Yok (${ilanYok})` },
             { key: 'korumali', label: `🔒 Giriş / Korumalı (${korumali})` },
             { key: 'hata', label: `⚠️ Erişilemedi (${hata})` }
         ];
@@ -1061,17 +1062,19 @@
                 <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-indigo-500/15 text-indigo-300 border border-indigo-500/30">${total} Kaynak</span>
             </div>
 
-            <div class="grid grid-cols-2 sm:grid-cols-4 gap-2">
+            <div class="grid grid-cols-3 gap-2">
                 ${statCards.map(sc => {
                     const ring = aiScanFilter === sc.key ? 'ring-2 ring-indigo-400/70' : '';
                     return `
                         <button type="button" onclick="setAiScanFilter('${aiScanFilter === sc.key ? 'all' : sc.key}')" class="rounded-2xl border ${sc.cls} ${ring} px-3 py-2.5 text-left transition-all active:scale-[0.98] hover:brightness-110">
-                            <div class="text-[11px] font-medium opacity-85 truncate">${sc.icon} ${sc.label}</div>
+                            <div class="text-[10.5px] sm:text-[11px] font-medium opacity-85 truncate">${sc.icon} ${sc.label}</div>
                             <div class="text-xl sm:text-2xl font-black tracking-tight mt-0.5">${sc.count}</div>
                         </button>
                     `;
                 }).join('')}
             </div>
+
+            <p class="text-[11.5px] sm:text-xs text-slate-400 px-0.5">Toplam <strong class="text-slate-200">${total}</strong> kaynak tarandı • <strong class="text-slate-300">${ilanYok}</strong> kaynakta aktif ilan olmadığı için gizlendi.</p>
 
             <div class="relative">
                 <input id="aiScanSearchInput" type="search" value="${escapeHtml(aiScanQuery)}" oninput="setAiScanQuery(this.value)" placeholder="Kurum adı, kategori veya sonuç ara..." class="w-full rounded-xl bg-slate-900/90 border border-slate-700/80 focus:border-indigo-500 focus:outline-none px-3.5 py-2.5 text-xs sm:text-sm text-slate-100 placeholder:text-slate-500 transition-colors">
