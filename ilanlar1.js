@@ -33,14 +33,14 @@ window.ILANLAR_1 = [
         sonTarih: "5 Şubat 2027",
         baslangic: "2026-12-23",
         bitis: "2027-02-05",
-        sartlar: "AB destekli Young-Up Projesi kapsamında 4857 sayılı Kanun'a tabi belirli süreli (20 ay), KPSS şartsız alımdır. Başvurular sgk.gov.tr'deki form ve belgelerle 5 Şubat 2027 mesai bitimine kadar elden veya posta yoluyla yapılır.",
+        sartlar: "AB destekli Young-Up Projesi kapsamında 4857 sayılı Kanun'a tabi belirli süreli (20 ay), devlet memurluğu dışındaki tam zamanlı alımdır. Başvurular sgk.gov.tr'deki duyuru ve belgelerle 5 Şubat 2027 mesai bitimine kadar yapılır.",
         link: "https://www.sgk.gov.tr/duyuru",
         aciliyet: "normal"
     }
 ];
 
 window.YAKLASAN_BEKLENTI = {
-    metin: "Sağlık Bakanlığı'nın 29.061 sözleşmeli personel tercih kılavuzu ÖSYM'ye gönderildi; 34. Dönem POMEM duyurusu da bekleniyor. İBB 90 Zabıta sınavları 11 Ocak 2027'de başlayacak. Dikili Belediyesi 3 memur alımı 8–10 Şubat 2027'de; İçişleri Bakanlığı İl Planlama Uzman Yrd. (İzmir 1 kadro, KPSSP33) başvuruları 29 Mart–2 Nisan 2027'de açılacak.",
+    metin: "Sağlık Bakanlığı'nın 29.061 sözleşmeli personel tercih kılavuzu ÖSYM'ye gönderildi (henüz yayımlanmadı); 34. Dönem POMEM duyurusu da bekleniyor. İBB 90 Zabıta sınavları 11 Ocak 2027'de başlayacak. Dikili Belediyesi 3 memur alımı (2 İnşaat Müh., 1 Mimar, KPSS P3 ≥ 70) 8–10 Şubat 2027'de; İçişleri Bakanlığı İl Planlama Uzman Yrd. (İzmir 1 kadro, KPSSP33) başvuruları 29 Mart–2 Nisan 2027'de açılacak.",
     link: "https://www.seriq.com.tr/kamu-ilanlari/alim/izmir/",
     linkMetni: "SeriQ Takvimi ↗"
 };

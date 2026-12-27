@@ -7,7 +7,7 @@ window.ILANLAR_2 = [
         sonTarih: "29 Aralık 2026",
         baslangic: "2026-12-28",
         bitis: "2026-12-29",
-        sartlar: "Alanında en az ön lisans mezunu, Buca ilçesi ikameti şartlı daimi kadrodur. Başvurular 28–29 Aralık 2026 tarihlerinde info@bucamar.com.tr adresine e-posta ile alınır.",
+        sartlar: "Belediye şirketi daimi işçi alımıdır (KPSS şartsız, alanında en az ön lisans mezunu, Buca ilçesi ikameti, haftalık 45 saat). Başvurular 28–29 Aralık 2026 tarihlerinde info@bucamar.com.tr adresine CV, diploma, adli sicil ve mesleki belgelerle e-posta ile alınır.",
         link: "https://www.iskur.gov.tr/ilanlar/kurumdisi-kamu-isci-alim-ilanlari/?il=izmir&idId=izmir",
         aciliyet: "high"
     },
@@ -17,7 +17,7 @@ window.ILANLAR_2 = [
         pozisyon: "1 Daimi Video Kurgu, Montaj ve Efekt Personeli",
         kanalLabel: "🏢 Belediye Şirketi / İŞKUR",
         sonTarih: "7 Ocak 2027",
-        baslangic: "2026-12-24",
+        baslangic: "2026-12-23",
         bitis: "2027-01-07",
         sartlar: "Belediye şirketi daimi işçi alımıdır (haftalık 45 saat). Kamera, gimbal, drone ile Adobe Premiere Pro, After Effects ve CapCut bilgisi aranır. Başvurular 7 Ocak 2027'ye kadar Torbalı Belediyesi İK Müdürlüğü Kat:1'e şahsen yapılır; mülakat 8 Ocak 2027'dedir.",
         link: "https://www.iskur.gov.tr/ilanlar/kurumdisi-kamu-isci-alim-ilanlari/?il=izmir&idId=izmir",

@@ -7,7 +7,7 @@ window.ILANLAR_3 = [
         sonTarih: "28 Aralık 2026",
         baslangic: "2026-12-22",
         bitis: "2026-12-28",
-        sartlar: "KPSS ve mülakat şartı olmadan noter kurasıyla alım (İzmir kurası 2 Şubat 2027). Başvurular yarın (28 Aralık 2026) sona eriyor; ikamet adresine göre esube.iskur.gov.tr üzerinden tek meslek ve tek iş yeri seçilerek yapılır.",
+        sartlar: "KPSS ve mülakat şartı olmadan noter kurasıyla alım (İzmir kurası 2 Şubat 2027, Ankara). Başvurular yarın (28 Aralık 2026) sona eriyor; ikamet adresine göre esube.iskur.gov.tr üzerinden tek meslek ve tek iş yeri seçilerek yapılır.",
         link: "https://kamuilan.sbb.gov.tr/",
         aciliyet: "high"
     },
