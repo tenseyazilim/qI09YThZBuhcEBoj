@@ -1,14 +1,14 @@
 window.AI_TARAMA = {
-  "tarih": "26 Aralık 2026",
-  "tarihIso": "2026-12-26",
-  "saat": "19:10",
-  "aktifIlanSayisi": 11,
+  "tarih": "27 Aralık 2026",
+  "tarihIso": "2026-12-27",
+  "saat": "13:41",
+  "aktifIlanSayisi": 12,
   "ozet": {
     "toplam": 221,
-    "ilanVar": 9,
-    "ilanYok": 183,
+    "ilanVar": 10,
+    "ilanYok": 180,
     "korumali": 21,
-    "hata": 8
+    "hata": 10
   },
   "kayitlar": [
     {
@@ -39,7 +39,7 @@ window.AI_TARAMA = {
       "vip": true,
       "durum": "ilan_var",
       "httpCode": 200,
-      "ozet": "Sağlık Bakanlığı 8.939 sürekli işçi alımı (22–28 Aralık) İŞKUR üzerinden aktif.",
+      "ozet": "Sağlık Bakanlığı 8.939 sürekli işçi alımı (22–28 Aralık) İŞKUR üzerinden aktif; yarın son gün.",
       "sonDuyurular": [
         "Kamu Memur Alım İlanları",
         "Kurumdışı Kamu İşçi Alım ...",
@@ -58,17 +58,17 @@ window.AI_TARAMA = {
       "vip": true,
       "durum": "ilan_var",
       "httpCode": 200,
-      "ozet": "Aktif İzmir İŞKUR / Kurum Dışı ilanları: Sağlık 4/D 96 kontenjan (28 Aralık), Ödemiş SYDV 3 geçici personel (31 Aralık), TORBEL 1 Video Kurgu (7 Ocak) ve 50 Beden İşçisi (23 Ocak). (İZELMAN 1 Şehir Plancısı bugün 17.30'da sona erdi.)",
+      "ozet": "Aktif İzmir İŞKUR / Kurum Dışı ilanları: Sağlık 4/D 96 kontenjan (yarın son!), Buca İmar 1 Afet Müdahale (28–29 Aralık), Ödemiş SYDV 3 geçici (31 Aralık), TORBEL 1 Video Kurgu (7 Ocak) ve 50 Beden İşçisi (23 Ocak).",
       "sonDuyurular": [
-        "Torbalı Belediyesi — TORBEL A.Ş. (Belediye Şirketi): 50 Daimi Beden İşçisi (Son: 23 Ocak 2027)",
         "Torbalı Belediyesi — TORBEL A.Ş. (Belediye Şirketi): 1 Daimi Video Kurgu, Montaj ve Efekt Personeli (Son: 7 Ocak 2027)",
         "Ödemiş Sosyal Yardımlaşma ve Dayanışma Vakfı (SYDV): 3 Geçici Personel Alımı (2 Temizlik Görevlisi, 1 Yardımcı Hizmet Görevlisi) (Son: 31 Aralık 2026)",
+        "Buca Belediyesi — Buca İmar A.Ş. (BUCAMAR): 1 Daimi Afet Müdahale Elemanı (Son: 29 Aralık 2026)",
         "Kamu Memur Alım İlanları"
       ],
-      "sonTarih": "31 Aralık 2026",
-      "bitis": "2026-12-31",
-      "baslangic": "2026-12-25",
-      "aciliyet": "medium"
+      "sonTarih": "28 Aralık 2026",
+      "bitis": "2026-12-28",
+      "baslangic": "2026-12-28",
+      "aciliyet": "high"
     },
     {
       "id": "m3",
@@ -86,6 +86,24 @@ window.AI_TARAMA = {
       "sonTarih": "31 Aralık 2026",
       "bitis": "2026-12-31",
       "aciliyet": "medium"
+    },
+    {
+      "id": "b8",
+      "name": "Buca Belediyesi",
+      "cat": "Belediye",
+      "url": "https://www.buca.bel.tr/",
+      "vip": false,
+      "durum": "ilan_var",
+      "httpCode": 200,
+      "ozet": "Buca İmar A.Ş. (BUCAMAR) 1 daimi Afet Müdahale Elemanı ilanı (ön lisans, Buca ikameti; başvuru 28–29 Aralık 2026 info@bucamar.com.tr).",
+      "sonDuyurular": [
+        "Meclis Toplantı İlanı",
+        "TÜM DUYURULARI GÖRÜNTÜLE"
+      ],
+      "sonTarih": "29 Aralık 2026",
+      "bitis": "2026-12-29",
+      "baslangic": "2026-12-28",
+      "aciliyet": "high"
     },
     {
       "id": "y11",
@@ -172,7 +190,7 @@ window.AI_TARAMA = {
       "vip": false,
       "durum": "ilan_var",
       "httpCode": 200,
-      "ozet": "Doğrudan bot korumalı; Google dizini üzerinden İzmir IT Destek, Yardım Masası, Tıbbi Sekreter ve Hasta Kabul (Medicana, Medical Point, Acıbadem Kent, Tınaztepe) ilanları doğrulandı ve Size Özel İlanlar'a eklendi.",
+      "ozet": "Doğrudan bot korumalı; web dizininde Kardemir Çelik, IKEA Bornova, Özdilek Holding, Probel (HBYS), Amerikan Hastanesi, Medical Point ve Acıbadem Kent IT/ofis/sağlık ilanları doğrulandı.",
       "sonDuyurular": [
         "Aliağa İş İlanları",
         "Ödemiş İş İlanları",
@@ -358,8 +376,8 @@ window.AI_TARAMA = {
       "httpCode": 200,
       "ozet": "1 Daimi Şehir Plancısı ilanı bugün (26 Aralık 2026) saat 17.30 itibarıyla sona erdi; şu an yeni aktif alım ilanı yok. Sitedeki diğer kayıtlar mal/hizmet ihalesidir.",
       "sonDuyurular": [
-        "Mal Alımı AYAKLI YANGIN STANDI ALIMI Son: 28 Aralık 2026 2 gün",
-        "Hizmet Alımı NETSİS 3 ENTERPRİSE PROGRAMI LEM VERSİYON YAZILIM YENİLEME ALIMI Son: 28 Aralık 2026 2 gün",
+        "Mal Alımı AYAKLI YANGIN STANDI ALIMI Son: 28 Aralık 2026 1 gün",
+        "Hizmet Alımı NETSİS 3 ENTERPRİSE PROGRAMI LEM VERSİYON YAZILIM YENİLEME ALIMI Son: 28 Aralık 2026 1 gün",
         "Hizmet Alımı İş Kamyonu (Katı Atık Sıkıştırma ve Taşıma Makineleri Operatörlük Belgesi Alımı (105.47) Son: Tarih belirtilmedi",
         "AYAKLI YANGIN STANDI ALIMI"
       ]
@@ -375,8 +393,7 @@ window.AI_TARAMA = {
       "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
       "sonDuyurular": [
         "İSTANBUL ÜNİVERSITESI (AUZEF) 2026 ARALIK 412 HAT DUYURUSU",
-        "İSTANBUL ÜNİVERSITESI (AUZEF) FINAL SINAVLARI 2026",
-        "12167 İD.Lİ ŞATO DURAĞININ GÜN BOYU KULLANIM DIŞI KALMA DUYURUSU"
+        "İSTANBUL ÜNİVERSITESI (AUZEF) FINAL SINAVLARI 2026"
       ]
     },
     {
@@ -409,20 +426,6 @@ window.AI_TARAMA = {
         "3 Aralık 2019 3 Aralık Dünya Engelliler Günü Geçmiş",
         "6 Kasım 2025 Memur ve Daimi İşçileri Kapsayan Banka Promosyon İhale İlanı Geçmiş",
         "13 Ağustos 2021 13.08.2021 Tarihli Geçici İşçi Kura Sonuçları Yayınlandı. Geçmiş"
-      ]
-    },
-    {
-      "id": "b8",
-      "name": "Buca Belediyesi",
-      "cat": "Belediye",
-      "url": "https://www.buca.bel.tr/",
-      "vip": false,
-      "durum": "ilan_yok",
-      "httpCode": 200,
-      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
-      "sonDuyurular": [
-        "Meclis Toplantı İlanı",
-        "TÜM DUYURULARI GÖRÜNTÜLE"
       ]
     },
     {
@@ -511,9 +514,7 @@ window.AI_TARAMA = {
       "durum": "ilan_yok",
       "httpCode": 200,
       "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
-      "sonDuyurular": [
-        "–– İçme Suyu Arıtma Tesislerini İşletecek Personelin Eğitimi ve Sertifikalandırılmasına İlişkin Tebliğ"
-      ]
+      "sonDuyurular": []
     },
     {
       "id": "h4",
@@ -524,11 +525,7 @@ window.AI_TARAMA = {
       "durum": "ilan_yok",
       "httpCode": 200,
       "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
-      "sonDuyurular": [
-        "Sıvı Bazlı Jinekolojik ve Non-Jinekolojik Sitoloji Kiti Hizmet Alımı",
-        "Kapı ve Ahşap Malzeme Satın Alınacaktır",
-        "İzmir Yatırım İzleme ve Koordinasyon Başkanlığı İhale İlanı"
-      ]
+      "sonDuyurular": []
     },
     {
       "id": "h4_2",
@@ -539,9 +536,7 @@ window.AI_TARAMA = {
       "durum": "ilan_yok",
       "httpCode": 200,
       "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
-      "sonDuyurular": [
-        "CHP’den emekçiye vefa: Kılıçdaroğlu ve Gülsever, geçimini kağıt işçiliğiyle sağlayan Aslan ailesiyle buluştu"
-      ]
+      "sonDuyurular": []
     },
     {
       "id": "h5",
@@ -552,9 +547,7 @@ window.AI_TARAMA = {
       "durum": "ilan_yok",
       "httpCode": 200,
       "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
-      "sonDuyurular": [
-        "İzmirim Kart başvurusu nerede yapılır? Nasıl yapılır?"
-      ]
+      "sonDuyurular": []
     },
     {
       "id": "s1",
@@ -1339,21 +1332,6 @@ window.AI_TARAMA = {
       "sonDuyurular": []
     },
     {
-      "id": "n53",
-      "name": "Menderes Belediyesi Duyurular",
-      "cat": "Yeni Linkler (Kontrol Edilecekler)",
-      "url": "https://www.menderes.bel.tr/duyurular/",
-      "vip": false,
-      "durum": "ilan_yok",
-      "httpCode": 200,
-      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
-      "sonDuyurular": [
-        "Başvuru Hizmetleri",
-        "Universe Online Başvuru",
-        "E-Belediye Universe Online Başvuru E-Ödeme Hizmetleri Online İmar Durumu Menderes Kent Rehberi Nöbetçi Eczane Başvuru Hizmetleri K.V.K.K. İmar ve Şehircilik Hizmetleri Bilgilendirme Hizmetleri"
-      ]
-    },
-    {
       "id": "n54",
       "name": "Urla Belediyesi Duyurular",
       "cat": "Yeni Linkler (Kontrol Edilecekler)",
@@ -1864,10 +1842,10 @@ window.AI_TARAMA = {
       "httpCode": 200,
       "ozet": "Sürekli açık CV havuzu — son başvuru tarihli yeni ilan tespit edilmedi.",
       "sonDuyurular": [
-        "Beden İşçisi Egeplast Ege Plastik Ticaret ve Sanayi A...",
-        "CNC Dikey İşlem Operatörü VSM MAKİNA OTO YEDEK SA.VE TİC.LTD.ŞTİ....",
+        "Vasıfsız İşçi US GRUP LOJİSTİK TAŞIMACILIK PAKETLEME T...",
+        "Proses Kalite Operatörü VSM MAKİNA OTO YEDEK SA.VE TİC.LTD.ŞTİ....",
         "CNC Yatay İşlem Operatörü VSM MAKİNA OTO YEDEK SA.VE TİC.LTD.ŞTİ....",
-        "Yurt Dışı Satış Personeli"
+        "Makine-Resim-Konstrüksiyon DEMAŞ MAKİNA YEDEK PARÇA SANAYİ VE TİCAR..."
       ]
     },
     {
@@ -2037,19 +2015,6 @@ window.AI_TARAMA = {
       "sonDuyurular": []
     },
     {
-      "id": "n110",
-      "name": "HABAŞ Kariyer",
-      "cat": "Yeni Linkler (Kontrol Edilecekler)",
-      "url": "https://www.habas.com.tr/tr/kariyer",
-      "vip": false,
-      "durum": "ilan_yok",
-      "httpCode": 200,
-      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
-      "sonDuyurular": [
-        "[başvuru formumuzu]"
-      ]
-    },
-    {
       "id": "n112",
       "name": "Türk Telekom Kariyer",
       "cat": "Yeni Linkler (Kontrol Edilecekler)",
@@ -2123,7 +2088,6 @@ window.AI_TARAMA = {
       "httpCode": 200,
       "ozet": "Yerel haber tarandı; aktif açık ilanlar resmi kaynaklardan çapraz doğrulanarak eklendi.",
       "sonDuyurular": [
-        "Ünsal’dan işçilere: Sözümü tuttum!",
         "Topluluk Kuralları | Ege'de Son Söz",
         "Kooperatif davasının şifreleri: Bir dönem değil, bir ideoloji yargılanıyor!",
         "Av. Murat Aydın Kooperatif davasının şifreleri: Bir dönem değil, bir ideoloji yargılanıyor!"
@@ -2139,7 +2103,7 @@ window.AI_TARAMA = {
       "httpCode": 200,
       "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
       "sonDuyurular": [
-        "RESMİ İLANDIR Örnek No:55* T.C. İZMİR GAYRİMENKUL SATIŞ İCRA DAİRESİ 2026/735 TLMT. TAŞINMAZIN GAZETE VEYA İNTERNET HABER SİTESİ İLANI"
+        "RESMİ İLANDIR Örnek No:55* T.C. SELÇUK (SULH HUKUK MAH.) SATIŞ MEMURLUĞU 2026/3 SATIŞ TAŞINMAZIN GAZETE VEYA İNTERNET HABER SİTESİ"
       ]
     },
     {
@@ -2152,7 +2116,6 @@ window.AI_TARAMA = {
       "httpCode": 200,
       "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
       "sonDuyurular": [
-        "Türkiye Kupası'nda son 16 eşleşmeleri belli oldu Ziraat Türkiye Kupası'nda son 16 turu eşleşmeleri yapılan kura çekiminin ardından belli oldu",
         "Özgür Özel'i İzmir'de bekleyen en büyük sınav"
       ]
     },
@@ -2167,9 +2130,9 @@ window.AI_TARAMA = {
       "ozet": "4–7 Ocak 2027 başvurusu e-YDS 2027/1 sınavına aittir; KPSS-2026/2 tercihleri 24 Aralık'ta sona erdi. Sağlık 29.061 kılavuzu bekleniyor.",
       "sonDuyurular": [
         "Başvuru Tarihi: 04.01.2027 - 07.01.2027",
+        "Başvuru Tarihi: 06.01.2027 - 13.01.2027",
         "18.12.2026 2026-YÖK-YKDS: Sınav Sonuçları Açıklandı",
-        "25.12.2026 2026-İcra Sınavı Sınav Sonuçları Açıklandı",
-        "Geç Başvuru Tarihi: 29.12.2026 10:00 - 29.12.2026 23:59"
+        "25.12.2026 2026-İcra Sınavı Sınav Sonuçları Açıklandı"
       ]
     },
     {
@@ -2603,10 +2566,10 @@ window.AI_TARAMA = {
       "httpCode": 200,
       "ozet": "25 Aralık 8 kurum / 272 kadro derlemesinde DHMİ 82 memur İzmir dışı, İçişleri 45 memur (İl Planlama Uzman Yrd. İzmir 1 kadro) Mart 2027'de açılacak; MSÜ 61 akademik personel ilanı İzmir dahil 8 Ocak 2027'ye kadar açık.",
       "sonDuyurular": [
-        "Kamu & Özel Memur Personel Alımı Bugün 8 Kurumdan 272 Personel ve Memur Alımı İlanı Geldi! 25 Aralık 2026",
-        "Bugün 8 Kurumdan 272 Personel ve Memur Alımı İlanı Geldi! 25 Aralık 2026",
-        "Memur Alımı İçişleri Bakanlığı 45 Memur Alımı Yapacak! 3 Yeni İlan Yayımlandı",
-        "Memur Alımı KPSS 2026/2 Merkezi Atamada Yerleşenler Ne Zaman Göreve Başlayacak?"
+        "İŞKUR’da KPSS Şartsız 9 Bin 9 Kamu İşçisi Alımında Son 2 Gün!",
+        "Memur Alımı KPSS 2026/2 Sonuçları Yılbaşından Önce Açıklanır mı? Son 3 Yılın Takvimi Ne Diyor?",
+        "İşçi Alımı Sağlık Bakanlığında KPSS’siz İşçi Olanların Tayin Hakkı Var mı? 2 Yıl ve Eş Durumu Şartı",
+        "DHMİ 70 KPSS Puanı ile 82 Memur Alımı Yapacak!"
       ]
     },
     {
@@ -3023,6 +2986,17 @@ window.AI_TARAMA = {
       "sonDuyurular": []
     },
     {
+      "id": "n53",
+      "name": "Menderes Belediyesi Duyurular",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.menderes.bel.tr/duyurular/",
+      "vip": false,
+      "durum": "hata",
+      "httpCode": 503,
+      "ozet": "Sayfa HTTP 503 hatası döndürdü.",
+      "sonDuyurular": []
+    },
+    {
       "id": "n94",
       "name": "Ziraat Bankası Kariyer",
       "cat": "Yeni Linkler (Kontrol Edilecekler)",
@@ -3042,6 +3016,17 @@ window.AI_TARAMA = {
       "durum": "hata",
       "httpCode": 0,
       "ozet": "Sayfaya ulaşılamadı: SSL bağlantı hatası.",
+      "sonDuyurular": []
+    },
+    {
+      "id": "n110",
+      "name": "HABAŞ Kariyer",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.habas.com.tr/tr/kariyer",
+      "vip": false,
+      "durum": "hata",
+      "httpCode": 0,
+      "ozet": "Sayfaya ulaşılamadı: Bağlantı zaman aşımına uğradı.",
       "sonDuyurular": []
     },
     {
