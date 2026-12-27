@@ -2,12 +2,12 @@ window.AI_TARAMA = {
   "tarih": "27 Aralık 2026",
   "tarihIso": "2026-12-27",
   "saat": "13:41",
-  "aktifIlanSayisi": 12,
+  "aktifIlanSayisi": 8,
   "ozet": {
     "toplam": 221,
-    "ilanVar": 10,
+    "ilanVar": 9,
     "ilanYok": 180,
-    "korumali": 21,
+    "korumali": 22,
     "hata": 10
   },
   "kayitlar": [
@@ -181,24 +181,6 @@ window.AI_TARAMA = {
       "bitis": "2026-12-28",
       "baslangic": "2026-12-09",
       "aciliyet": "high"
-    },
-    {
-      "id": "e53",
-      "name": "Kariyer.net (İzmir)",
-      "cat": "Yeni Linkler (Kontrol Edilecekler)",
-      "url": "https://www.kariyer.net/is-ilanlari/izmir",
-      "vip": false,
-      "durum": "ilan_var",
-      "httpCode": 200,
-      "ozet": "Doğrudan bot korumalı; web dizininde Kardemir Çelik, IKEA Bornova, Özdilek Holding, Probel (HBYS), Amerikan Hastanesi, Medical Point ve Acıbadem Kent IT/ofis/sağlık ilanları doğrulandı.",
-      "sonDuyurular": [
-        "Aliağa İş İlanları",
-        "Ödemiş İş İlanları",
-        "Amazon İş İlanları",
-        "Torbalı İş İlanları"
-      ],
-      "sonTarih": "Sürekli Güncel",
-      "aciliyet": "medium"
     },
     {
       "id": "h3",
@@ -2918,6 +2900,22 @@ window.AI_TARAMA = {
         "Çevre Mühendisi Çevre Mühendisi Kalyon İnşaat Iğdır Aktif Olarak İşe Alım Yapıyor 1 hafta önce",
         "Engineering Lead Engineering Lead Kaizen Loyalty Türkiye Aktif Olarak İşe Alım Yapıyor 3 hafta önce",
         "Endüstri Mühendisi Endüstri Mühendisi Yıldız Entegre Kartepe Aktif Olarak İşe Alım Yapıyor 3 hafta önce"
+      ]
+    },
+    {
+      "id": "e53",
+      "name": "Kariyer.net (İzmir)",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.kariyer.net/is-ilanlari/izmir",
+      "vip": false,
+      "durum": "korumali",
+      "httpCode": 200,
+      "ozet": "Giriş/bot korumalı; web dizininde Kardemir Çelik, IKEA Bornova, Özdilek Holding, Probel (HBYS), Amerikan Hastanesi, Medical Point ve Acıbadem Kent IT/ofis/sağlık ilanları görüldü.",
+      "sonDuyurular": [
+        "Aliağa İş İlanları",
+        "Ödemiş İş İlanları",
+        "Amazon İş İlanları",
+        "Torbalı İş İlanları"
       ]
     },
     {
