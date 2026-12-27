@@ -1,4 +1,4 @@
-window.SON_GUNCELLEME = "27 Aralık 2026";
+window.SON_GUNCELLEME = "28 Aralık 2026";
 
 window.ILANLAR_1 = [
     {
@@ -9,7 +9,7 @@ window.ILANLAR_1 = [
         sonTarih: "28 Aralık 2026",
         baslangic: "2026-12-09",
         bitis: "2026-12-28",
-        sartlar: "KPSS şartsız sözleşmeli er temininde elektronik başvurular yarın (28 Aralık 2026, 23.59), sınav ücreti (250 TL) ödemesi 29 Aralık 2026'da (23.30) sona eriyor. Başvurular e-Devlet ile personeltemin.msb.gov.tr üzerinden yapılır.",
+        sartlar: "KPSS şartsız sözleşmeli er temininde elektronik başvurular bugün (28 Aralık 2026, 23.59), sınav ücreti (250 TL) ödemesi yarın (29 Aralık 2026, 23.30) sona eriyor. Başvurular e-Devlet ile personeltemin.msb.gov.tr üzerinden yapılır.",
         link: "https://personeltemin.msb.gov.tr/",
         aciliyet: "high"
     },
@@ -23,7 +23,7 @@ window.ILANLAR_1 = [
         bitis: "2026-12-31",
         sartlar: "KPSS şartsız, 18–45 yaş ve Ödemiş ikameti şartlı geçici alımdır (Ocak–Aralık 2027; Temizlik için en az ilkokul, Yardımcı Hizmet için en az lise ve erkek adaylarda B sınıfı ehliyet). Başvurular 31 Aralık 2026 saat 17.00'ye kadar Ödemiş SYDV'ye şahsen yapılır; mülakat 6 Ocak 2027'dedir.",
         link: "https://www.iskur.gov.tr/ilanlar/kurumdisi-kamu-isci-alim-ilanlari/?il=izmir&idId=izmir",
-        aciliyet: "medium"
+        aciliyet: "high"
     },
     {
         id: "p1_3",
@@ -33,7 +33,7 @@ window.ILANLAR_1 = [
         sonTarih: "5 Şubat 2027",
         baslangic: "2026-12-23",
         bitis: "2027-02-05",
-        sartlar: "AB destekli Young-Up Projesi kapsamında 4857 sayılı Kanun'a tabi belirli süreli (20 ay), devlet memurluğu dışındaki tam zamanlı alımdır. Başvurular sgk.gov.tr'deki duyuru ve belgelerle 5 Şubat 2027 mesai bitimine kadar yapılır.",
+        sartlar: "AB destekli Young-Up Projesi kapsamında 4857 sayılı Kanun'a tabi belirli süreli (20 ay), devlet memurluğu dışındaki tam zamanlı alımdır (KPSS şartsız, en az lisans ve deneyim şartlı). Başvurular sgk.gov.tr'deki duyuru ve belgelerle kapalı zarfta elden/posta yoluyla 5 Şubat 2027 mesai bitimine kadar yapılır.",
         link: "https://www.sgk.gov.tr/duyuru",
         aciliyet: "normal"
     }
