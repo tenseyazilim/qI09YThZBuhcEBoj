@@ -21,12 +21,24 @@ window.ILANLAR_1 = [
         sonTarih: "31 Aralık 2026",
         baslangic: "2026-12-25",
         bitis: "2026-12-31",
-        sartlar: "KPSS şartsız, 18–45 yaş ve Ödemiş ikameti şartlı geçici alımdır (Ocak–Aralık 2027; Temizlik için en az ilkokul, Yardımcı Hizmet için en az lise ve erkek adaylarda B sınıfı ehliyet). Başvurular 31 Aralık 2026 saat 17.00'ye kadar Ödemiş SYDV'ye şahsen yapılır; mülakat 6 Ocak 2027'dedir.",
+        sartlar: "KPSS şartsız, 18–45 yaş ve Ödemiş ikameti şartlı geçici alımdır (Ocak–Aralık 2027; Temizlik için en az ilkokul, Yardımcı Hizmet için en az lise ve erkek adaylarda B sınıfı ehliyet). Başvurular 31 Aralık 2026 saat 17.00'ye kadar Ödemiş SYDV'ye (Atatürk Mah. Yarbay Cad. No: 38A-40A) şahsen yapılır; mülakat 6 Ocak 2027'dedir.",
         link: "https://www.iskur.gov.tr/ilanlar/kurumdisi-kamu-isci-alim-ilanlari/?il=izmir&idId=izmir",
         aciliyet: "high"
     },
     {
         id: "p1_3",
+        kurum: "Kıyı Emniyeti Genel Müdürlüğü",
+        pozisyon: "96 Daimi İşçi Alımı (24 İkinci Kaptan, 24 İkinci Mühendis, 24 Gemici, 24 Yağcı — Türkiye Geneli)",
+        kanalLabel: "⚓ Kıyı Emniyeti / İŞKUR",
+        sonTarih: "4 Ocak 2027",
+        baslangic: "2026-12-28",
+        bitis: "2027-01-04",
+        sartlar: "Adaylar kuruluşun öngördüğü liman/gemide çalışmayı kabul etmiş sayılır. İkinci Kaptan ve Mühendis için ilgili lisans, yeterlilik belgesi, KPSS P3 ve sözlü sınav; Gemici ve Yağcı için en az lise, 3 yıl deniz hizmeti ve 36 yaşından gün almamış olma şartıyla KPSS şartsız noter kurası (17 Nisan 2027) uygulanır. Başvurular 28 Aralık 2026–4 Ocak 2027 arasında yalnız İŞKUR (esube.iskur.gov.tr veya hizmet merkezleri) üzerinden yapılır.",
+        link: "https://kiyiemniyeti.gov.tr/Haberler",
+        aciliyet: "medium"
+    },
+    {
+        id: "p1_4",
         kurum: "Sosyal Güvenlik Kurumu (SGK — Young-Up Projesi)",
         pozisyon: "İzmir Yerel Ofis 3 Sözleşmeli Personel (1 Yerel Takım Lideri, 2 Operasyon Görevlisi)",
         kanalLabel: "🏛️ SGK Proje Alımı",
@@ -40,7 +52,7 @@ window.ILANLAR_1 = [
 ];
 
 window.YAKLASAN_BEKLENTI = {
-    metin: "Sağlık Bakanlığı'nın 29.061 sözleşmeli personel tercih kılavuzu ÖSYM'ye gönderildi (henüz yayımlanmadı); 34. Dönem POMEM duyurusu da bekleniyor. İBB 90 Zabıta sınavları 11 Ocak 2027'de başlayacak. Dikili Belediyesi 3 memur alımı (2 İnşaat Müh., 1 Mimar, KPSS P3 ≥ 70) 8–10 Şubat 2027'de; İçişleri Bakanlığı İl Planlama Uzman Yrd. (İzmir 1 kadro, KPSSP33) başvuruları 29 Mart–2 Nisan 2027'de açılacak.",
+    metin: "Sağlık Bakanlığı'nın 29.061 sözleşmeli personel tercih kılavuzu ÖSYM'ye gönderildi (henüz yayımlanmadı); 34. Dönem POMEM duyurusu da bekleniyor. İçişleri Bakanlığı 4/B sözlü sınav tarih ve yer bilgileri 28 Aralık 2026'da e-Devlet'te açıldı. İBB 90 Zabıta sınavları 11 Ocak 2027'de başlayacak. Dikili Belediyesi 3 memur alımı (2 İnşaat Müh., 1 Mimar, KPSS P3 ≥ 70) 8–10 Şubat 2027'de; İçişleri Bakanlığı İl Planlama Uzman Yrd. (İzmir 1 kadro, KPSSP33) başvuruları 29 Mart–2 Nisan 2027'de açılacak.",
     link: "https://www.seriq.com.tr/kamu-ilanlari/alim/izmir/",
     linkMetni: "SeriQ Takvimi ↗"
 };
