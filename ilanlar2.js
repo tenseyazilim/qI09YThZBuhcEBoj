@@ -7,7 +7,7 @@ window.ILANLAR_2 = [
         sonTarih: "29 Aralık 2026",
         baslangic: "2026-12-28",
         bitis: "2026-12-29",
-        sartlar: "Belediye şirketi daimi işçi alımıdır (KPSS şartsız, alanında en az ön lisans mezunu, Buca ilçesi ikameti, erkek adaylar için askerlikle ilişiği olmayan, haftalık 45 saat). Başvurular bugün (28 Aralık) başladı; son gün yarın (29 Aralık 2026), info@bucamar.com.tr adresine CV, diploma, adli sicil ve mesleki belgelerle e-posta ile alınır.",
+        sartlar: "Belediye şirketi daimi işçi alımıdır (KPSS şartsız, alanında en az ön lisans mezunu, Buca ilçesi ikameti, erkek adaylar için askerlikle ilişiği olmayan, haftalık 45 saat). Son başvuru günü bugün (29 Aralık 2026); info@bucamar.com.tr adresine CV, diploma, adli sicil ve mesleki belgelerle e-posta ile alınır.",
         link: "https://www.iskur.gov.tr/ilanlar/kurumdisi-kamu-isci-alim-ilanlari/?il=izmir&idId=izmir",
         aciliyet: "high"
     },
@@ -19,7 +19,7 @@ window.ILANLAR_2 = [
         sonTarih: "31 Aralık 2026",
         baslangic: "2026-12-29",
         bitis: "2026-12-31",
-        sartlar: "Belediye şirketi geçici işçi alımıdır (3 ay: 01.01.2027–31.03.2027, hafta içi 08.00–17.00, KPSS şartsız). Ödemiş ilçe sınırlarında ikamet, 18 yaşını doldurmuş olma, emeklilik/yaşlılık/malullük aylığı almama ve adli sicil şartı aranır. Başvurular 29–31 Aralık 2026 arasında dilekçe, kimlik fotokopisi, ikametgâh, diploma ve adli sicil kaydıyla Cumhuriyet Mah. Atatürk Cad. No:14 Ödemiş / İzmir adresine şahsen yapılır.",
+        sartlar: "Belediye şirketi geçici işçi alımıdır (3 ay: 01.01.2027–31.03.2027, hafta içi 08.00–17.00, KPSS şartsız). Ödemiş ilçe sınırlarında ikamet, 18 yaşını doldurmuş olma, emeklilik/yaşlılık/malullük aylığı almama ve adli sicil şartı aranır. Başvurular bugün (29 Aralık) başladı; 31 Aralık 2026'ya kadar dilekçe, kimlik fotokopisi, ikametgâh, diploma ve adli sicil kaydıyla Cumhuriyet Mah. Atatürk Cad. No:14 Ödemiş / İzmir adresine şahsen yapılır.",
         link: "https://www.iskur.gov.tr/ilanlar/kurumdisi-kamu-isci-alim-ilanlari/?il=izmir&idId=izmir",
         aciliyet: "high"
     },
