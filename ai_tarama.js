@@ -2,7 +2,7 @@ window.AI_TARAMA = {
   "tarih": "28 Aralık 2026",
   "tarihIso": "2026-12-28",
   "saat": "18:03",
-  "aktifIlanSayisi": 8,
+  "aktifIlanSayisi": 9,
   "ozet": {
     "toplam": 221,
     "ilanVar": 9,
@@ -58,9 +58,9 @@ window.AI_TARAMA = {
       "vip": true,
       "durum": "ilan_var",
       "httpCode": 200,
-      "ozet": "Aktif İzmir İŞKUR / Kurum Dışı ilanları: Sağlık 4/D 96 kontenjan (bu gece 23.59 son!), Buca İmar 1 Afet Müdahale (28–29 Aralık), Ödemiş SYDV 3 geçici (31 Aralık), TORBEL 1 Video Kurgu (7 Ocak) ve 50 Beden İşçisi (23 Ocak). (Dikili Jeotermal 3 sürücü 24 Aralık'ta sona erdi.)",
+      "ozet": "Aktif İzmir İŞKUR / Kurum Dışı ilanları: Sağlık 4/D 96 kontenjan (bu gece 23.59 son!), Buca İmar 1 Afet Müdahale (28–29 Aralık), Ödemiş SYDV 3 geçici (31 Aralık 17.00), Tire SYDV 1 geçici büro işçisi (29–31 Aralık 17.30), TORBEL 1 Video Kurgu (7 Ocak) ve 50 Beden İşçisi (23 Ocak). (Dikili Jeotermal 3 sürücü 24 Aralık'ta sona erdi.)",
       "sonDuyurular": [
-        "Torbalı Belediyesi — TORBEL A.Ş. (Belediye Şirketi): 1 Daimi Video Kurgu, Montaj ve Efekt Personeli (Son: 7 Ocak 2027)",
+        "Tire Sosyal Yardımlaşma ve Dayanışma Vakfı (SYDV): 1 Geçici Büro İşçisi (9 Ay) (Son: 31 Aralık 2026)",
         "Ödemiş Sosyal Yardımlaşma ve Dayanışma Vakfı (SYDV): 3 Geçici Personel Alımı (2 Temizlik Görevlisi, 1 Yardımcı Hizmet Görevlisi) (Son: 31 Aralık 2026)",
         "Buca Belediyesi — Buca İmar A.Ş. (BUCAMAR): 1 Daimi Afet Müdahale Elemanı (Son: 29 Aralık 2026)",
         "Kamu Memur Alım İlanları"
@@ -78,7 +78,7 @@ window.AI_TARAMA = {
       "vip": false,
       "durum": "ilan_var",
       "httpCode": 200,
-      "ozet": "Aktif SYDV alımı doğrulandı: Ödemiş SYDV 3 geçici personel (2 Temizlik, 1 Yardımcı Hizmet; son 31 Aralık 2026 saat 17.00, şahsen başvuru).",
+      "ozet": "Aktif SYDV alımları doğrulandı: Ödemiş SYDV 3 geçici personel (2 Temizlik, 1 Yardımcı Hizmet; son 31 Aralık 2026 saat 17.00) ve Tire SYDV 1 geçici büro işçisi (9 ay; 29–31 Aralık 2026 saat 17.30, şahsen başvuru).",
       "sonDuyurular": [
         "Önlisans mezunları vakıf ilanlarına başvuruda bulunamamaktadır. Lisans Mezunu olarak olarak girilen KPSS sınavından alınan puan ile başvuru yapılabilmektdir.",
         "Başvurulacak ilanda 'Aynı ilçede oturuyor olma' şartı olup olmadığı kontrol edilmelidir.İlanda bu şart var ise ikamet edilmeyen vakfın ilanına başvuru yapılamamaktadır."
@@ -255,7 +255,7 @@ window.AI_TARAMA = {
       "vip": false,
       "durum": "ilan_yok",
       "httpCode": 200,
-      "ozet": "KPSS-2026/2 kapsamındaki 273 sözleşmeli (4/B) personel tercihi 24 Aralık 2026'da sona erdi; yeni idari/4-B ilan yok.",
+      "ozet": "KPSS-2026/2 kapsamındaki 273 sözleşmeli (4/B) personel yerleştirme sonuçları 28 Aralık 2026'da açıklandı; yeni idari/4-B ilan yok.",
       "sonDuyurular": [
         "Sözleşmeliden Memuriyete Geçiş İşlemleri",
         "Kamu Hizmet Envanteri ve Standartı Kamu Hizmet Envanteri (İşçi İşlemleri Şube Müdürlüğü) Kamu Hizmet Standartı (İşçi İşlemleri Şube Müdürlüğü)",
@@ -2046,7 +2046,7 @@ window.AI_TARAMA = {
       "vip": false,
       "durum": "ilan_yok",
       "httpCode": 200,
-      "ozet": "Çapraz doğrulama yapıldı: Sağlık 4/D 96 kontenjan (bu gece 23.59 son!), Kıyı Emniyeti 96 daimi işçi (4 Ocak 2027), Buca İmar 1 Afet Müdahale, Ödemiş SYDV 3 geçici ve TORBEL ilanları Acil İlanlar'da. (MSÜ İzmir 2 Öğr. Gör. kadrosu 8 Ocak 2027'ye kadar açık.)",
+      "ozet": "Çapraz doğrulama yapıldı: Sağlık 4/D 96 kontenjan (bu gece 23.59 son!), Kıyı Emniyeti 96 daimi işçi (4 Ocak 2027), Buca İmar 1 Afet Müdahale, Ödemiş SYDV 3 geçici, Tire SYDV 1 geçici büro işçisi (29–31 Aralık) ve TORBEL ilanları Acil İlanlar'da. (MSÜ İzmir 2 Öğr. Gör. kadrosu 8 Ocak 2027'ye kadar açık.)",
       "sonDuyurular": [
         "İzmir Memur Alımları",
         "İzmir KPSS'siz Alımlar",
@@ -2138,7 +2138,7 @@ window.AI_TARAMA = {
       "vip": false,
       "durum": "ilan_yok",
       "httpCode": 200,
-      "ozet": "4–7 Ocak 2027 başvurusu e-YDS 2027/1 sınavına aittir; KPSS-2026/2 tercihleri 24 Aralık'ta sona erdi. Sağlık 29.061 tercih kılavuzu henüz yayımlanmadı.",
+      "ozet": "KPSS-2026/2 yerleştirme sonuçları bugün (28 Aralık 2026, saat 15.30) sonuc.osym.gov.tr'de açıklandı; 4–7 Ocak 2027 başvurusu e-YDS 2027/1 sınavına aittir. Sağlık 29.061 tercih kılavuzu henüz yayımlanmadı.",
       "sonDuyurular": []
     },
     {
@@ -2176,7 +2176,7 @@ window.AI_TARAMA = {
       "vip": false,
       "durum": "ilan_yok",
       "httpCode": 200,
-      "ozet": "498 sözleşmeli personel (KPSS-2026/2) tercihi 24 Aralık'ta bitti; 24 Aralık tarihli 30 Uzman Yrd. ilanı yalnızca Ankara merkez teşkilatı içindir.",
+      "ozet": "498 sözleşmeli personel (KPSS-2026/2) yerleştirme sonuçları 28 Aralık 2026'da açıklandı; 24 Aralık tarihli 30 Uzman Yrd. ilanı yalnızca Ankara merkez teşkilatı içindir.",
       "sonDuyurular": [
         "17 Aralık 2026 Perşembe Sözleşmeli Personel Alımı İlanı...",
         "24 Aralık 2026 Perşembe Çevre ve Şehircilik Uzman Yardımcısı Alım İlanı...",

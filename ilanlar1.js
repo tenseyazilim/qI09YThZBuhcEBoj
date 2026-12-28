@@ -27,6 +27,18 @@ window.ILANLAR_1 = [
     },
     {
         id: "p1_3",
+        kurum: "Tire Sosyal Yardımlaşma ve Dayanışma Vakfı (SYDV)",
+        pozisyon: "1 Geçici Büro İşçisi (9 Ay)",
+        kanalLabel: "🤝 SYDV / İŞKUR Kurum Dışı",
+        sonTarih: "31 Aralık 2026",
+        baslangic: "2026-12-29",
+        bitis: "2026-12-31",
+        sartlar: "KPSS şartsız, 9 ay süreli geçici alımdır (21–49 yaş, en az lise mezunu, Tire ilçesinde en az 6 aydır ikamet, en az B sınıfı ehliyet ve aktif araç kullanımı, Office/grafik/internet bilgisi, erkeklerde askerlikle ilişiği olmayan). Başvurular 29–31 Aralık 2026 (son gün saat 17.30'a kadar) Kurtuluş Mah. Adnan Menderes Cad. No:33/1 Hükümet Konağı Tire / İzmir adresindeki Tire SYDV'ye şahsen yapılır; posta veya e-posta kabul edilmez.",
+        link: "https://www.iskur.gov.tr/ilanlar/kurumdisi-kamu-isci-alim-ilanlari/?il=izmir&idId=izmir",
+        aciliyet: "high"
+    },
+    {
+        id: "p1_4",
         kurum: "Kıyı Emniyeti Genel Müdürlüğü",
         pozisyon: "96 Daimi İşçi Alımı (24 İkinci Kaptan, 24 İkinci Mühendis, 24 Gemici, 24 Yağcı — Türkiye Geneli)",
         kanalLabel: "⚓ Kıyı Emniyeti / İŞKUR",
@@ -38,7 +50,7 @@ window.ILANLAR_1 = [
         aciliyet: "medium"
     },
     {
-        id: "p1_4",
+        id: "p1_5",
         kurum: "Sosyal Güvenlik Kurumu (SGK — Young-Up Projesi)",
         pozisyon: "İzmir Yerel Ofis 3 Sözleşmeli Personel (1 Yerel Takım Lideri, 2 Operasyon Görevlisi)",
         kanalLabel: "🏛️ SGK Proje Alımı",
@@ -52,7 +64,7 @@ window.ILANLAR_1 = [
 ];
 
 window.YAKLASAN_BEKLENTI = {
-    metin: "Sağlık Bakanlığı'nın 29.061 sözleşmeli personel tercih kılavuzu ÖSYM'ye gönderildi (henüz yayımlanmadı); 34. Dönem POMEM duyurusu da bekleniyor. İçişleri Bakanlığı 4/B sözlü sınav tarih ve yer bilgileri 28 Aralık 2026'da e-Devlet'te açıldı. İBB 90 Zabıta sınavları 11 Ocak 2027'de başlayacak. Dikili Belediyesi 3 memur alımı (2 İnşaat Müh., 1 Mimar, KPSS P3 ≥ 70) 8–10 Şubat 2027'de; İçişleri Bakanlığı İl Planlama Uzman Yrd. (İzmir 1 kadro, KPSSP33) başvuruları 29 Mart–2 Nisan 2027'de açılacak.",
+    metin: "KPSS-2026/2 yerleştirme sonuçları bugün (28 Aralık 2026, 15.30) sonuc.osym.gov.tr'de açıklandı. Sağlık Bakanlığı'nın 29.061 sözleşmeli personel tercih kılavuzu ÖSYM'ye gönderildi (henüz yayımlanmadı); 34. Dönem POMEM duyurusu da bekleniyor. İçişleri Bakanlığı 4/B sözlü sınav tarih ve yer bilgileri 28 Aralık 2026'da e-Devlet'te açıldı. İBB 90 Zabıta sınavları 11 Ocak 2027'de başlayacak. Dikili Belediyesi 3 memur alımı (2 İnşaat Müh., 1 Mimar, KPSS P3 ≥ 70) 8–10 Şubat 2027'de; İçişleri Bakanlığı İl Planlama Uzman Yrd. (İzmir 1 kadro, KPSSP33) başvuruları 29 Mart–2 Nisan 2027'de açılacak.",
     link: "https://www.seriq.com.tr/kamu-ilanlari/alim/izmir/",
     linkMetni: "SeriQ Takvimi ↗"
 };
