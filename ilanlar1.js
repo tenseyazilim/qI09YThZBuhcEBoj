@@ -21,7 +21,7 @@ window.ILANLAR_1 = [
         sonTarih: "31 Aralık 2026",
         baslangic: "2026-12-25",
         bitis: "2026-12-31",
-        sartlar: "KPSS şartsız, 18–45 yaş ve Ödemiş ikameti şartlı geçici alımdır (Ocak–Aralık 2027; Temizlik için en az ilkokul, Yardımcı Hizmet için en az lise ve erkek adaylarda B sınıfı ehliyet). Başvurular 31 Aralık 2026 saat 17.00'ye kadar Ödemiş SYDV'ye (Atatürk Mah. Yarbay Cad. No: 38A-40A) şahsen yapılır; mülakat 6 Ocak 2027'dedir.",
+        sartlar: "KPSS şartsız, 18–45 yaş ve Ödemiş ikameti şartlı geçici alımdır (Ocak–Aralık 2027; 2 Temizlik Görevlisi [VEFA] için en az ilkokul, 1 Yardımcı Hizmet Görevlisi [Sosyal Market] için en az lise, erkek adaylarda askerlikle ilişiği olmayan ve B sınıfı ehliyet). Başvurular 31 Aralık 2026 saat 17.00'ye kadar Ödemiş SYDV'ye (Atatürk Mah. Yarbay Cad. No: 38A-40A) şahsen yapılır; mülakat 6 Ocak 2027'dedir (Temizlik 14.00, Yardımcı Hizmet 15.00).",
         link: "https://www.iskur.gov.tr/ilanlar/kurumdisi-kamu-isci-alim-ilanlari/?il=izmir&idId=izmir",
         aciliyet: "high"
     },
@@ -64,7 +64,7 @@ window.ILANLAR_1 = [
 ];
 
 window.YAKLASAN_BEKLENTI = {
-    metin: "KPSS-2026/2 yerleştirme sonuçları bugün (28 Aralık 2026, 15.30) sonuc.osym.gov.tr'de açıklandı. Sağlık Bakanlığı'nın 29.061 sözleşmeli personel tercih kılavuzu ÖSYM'ye gönderildi (henüz yayımlanmadı); 34. Dönem POMEM duyurusu da bekleniyor. İçişleri Bakanlığı 4/B sözlü sınav tarih ve yer bilgileri 28 Aralık 2026'da e-Devlet'te açıldı. İBB 90 Zabıta sınavları 11 Ocak 2027'de başlayacak. Dikili Belediyesi 3 memur alımı (2 İnşaat Müh., 1 Mimar, KPSS P3 ≥ 70) 8–10 Şubat 2027'de; İçişleri Bakanlığı İl Planlama Uzman Yrd. (İzmir 1 kadro, KPSSP33) başvuruları 29 Mart–2 Nisan 2027'de açılacak.",
+    metin: "KPSS-2026/2 yerleştirme sonuçları bugün (28 Aralık 2026, 15.30) sonuc.osym.gov.tr'de açıklandı. Sağlık Bakanlığı'nın 29.061 sözleşmeli personel tercih kılavuzu ÖSYM'ye gönderildi (henüz yayımlanmadı); 34. Dönem POMEM duyurusu da bekleniyor. İçişleri Bakanlığı 4/B sözlü sınav tarih ve yer bilgileri 28 Aralık 2026'da e-Devlet'te açıldı (sınavlar 4–19 Ocak 2027). İBB 90 Zabıta sınavları 11 Ocak 2027'de başlayacak. Dikili Belediyesi 3 memur alımı (2 İnşaat Müh., 1 Mimar, KPSS P3 ≥ 70) 8–10 Şubat 2027'de; İçişleri Bakanlığı İl Planlama Uzman Yrd. (İzmir 1 kadro, KPSSP33) başvuruları 29 Mart–2 Nisan 2027'de açılacak.",
     link: "https://www.seriq.com.tr/kamu-ilanlari/alim/izmir/",
     linkMetni: "SeriQ Takvimi ↗"
 };

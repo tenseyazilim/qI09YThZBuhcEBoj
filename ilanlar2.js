@@ -13,6 +13,18 @@ window.ILANLAR_2 = [
     },
     {
         id: "p2_2",
+        kurum: "Ödemiş Belediyesi — Ödemiş Belediyesi Personel Ltd. Şti. (Belediye Şirketi)",
+        pozisyon: "100 Geçici Beden İşçisi (Genel — 3 Aylık)",
+        kanalLabel: "🏢 Belediye Şirketi / İŞKUR",
+        sonTarih: "31 Aralık 2026",
+        baslangic: "2026-12-29",
+        bitis: "2026-12-31",
+        sartlar: "Belediye şirketi geçici işçi alımıdır (3 ay: 01.01.2027–31.03.2027, hafta içi 08.00–17.00, KPSS şartsız). Ödemiş ilçe sınırlarında ikamet, 18 yaşını doldurmuş olma, emeklilik/yaşlılık/malullük aylığı almama ve adli sicil şartı aranır. Başvurular 29–31 Aralık 2026 arasında dilekçe, kimlik fotokopisi, ikametgâh, diploma ve adli sicil kaydıyla Cumhuriyet Mah. Atatürk Cad. No:14 Ödemiş / İzmir adresine şahsen yapılır.",
+        link: "https://www.iskur.gov.tr/ilanlar/kurumdisi-kamu-isci-alim-ilanlari/?il=izmir&idId=izmir",
+        aciliyet: "high"
+    },
+    {
+        id: "p2_3",
         kurum: "Torbalı Belediyesi — TORBEL A.Ş. (Belediye Şirketi)",
         pozisyon: "1 Daimi Video Kurgu, Montaj ve Efekt Personeli",
         kanalLabel: "🏢 Belediye Şirketi / İŞKUR",
@@ -24,7 +36,7 @@ window.ILANLAR_2 = [
         aciliyet: "normal"
     },
     {
-        id: "p2_3",
+        id: "p2_4",
         kurum: "Torbalı Belediyesi — TORBEL A.Ş. (Belediye Şirketi)",
         pozisyon: "50 Daimi Beden İşçisi",
         kanalLabel: "🏢 Belediye Şirketi / İŞKUR",

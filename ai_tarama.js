@@ -1,14 +1,14 @@
 window.AI_TARAMA = {
   "tarih": "28 Aralık 2026",
   "tarihIso": "2026-12-28",
-  "saat": "18:03",
-  "aktifIlanSayisi": 9,
+  "saat": "18:30",
+  "aktifIlanSayisi": 10,
   "ozet": {
     "toplam": 221,
-    "ilanVar": 9,
-    "ilanYok": 183,
+    "ilanVar": 10,
+    "ilanYok": 181,
     "korumali": 22,
-    "hata": 7
+    "hata": 8
   },
   "kayitlar": [
     {
@@ -58,7 +58,7 @@ window.AI_TARAMA = {
       "vip": true,
       "durum": "ilan_var",
       "httpCode": 200,
-      "ozet": "Aktif İzmir İŞKUR / Kurum Dışı ilanları: Sağlık 4/D 96 kontenjan (bu gece 23.59 son!), Buca İmar 1 Afet Müdahale (28–29 Aralık), Ödemiş SYDV 3 geçici (31 Aralık 17.00), Tire SYDV 1 geçici büro işçisi (29–31 Aralık 17.30), TORBEL 1 Video Kurgu (7 Ocak) ve 50 Beden İşçisi (23 Ocak). (Dikili Jeotermal 3 sürücü 24 Aralık'ta sona erdi.)",
+      "ozet": "Aktif İzmir İŞKUR / Kurum Dışı ilanları: Sağlık 4/D 96 kontenjan (bu gece 23.59 son!), Buca İmar 1 Afet Müdahale (28–29 Aralık), Ödemiş Belediyesi Personel Ltd. Şti. 100 geçici Beden İşçisi (29–31 Aralık), Ödemiş SYDV 3 geçici (31 Aralık 17.00), Tire SYDV 1 geçici büro işçisi (29–31 Aralık 17.30), TORBEL 1 Video Kurgu (7 Ocak) ve 50 Beden İşçisi (23 Ocak). (Dikili Jeotermal 3 sürücü 24 Aralık'ta sona erdi.)",
       "sonDuyurular": [
         "Tire Sosyal Yardımlaşma ve Dayanışma Vakfı (SYDV): 1 Geçici Büro İşçisi (9 Ay) (Son: 31 Aralık 2026)",
         "Ödemiş Sosyal Yardımlaşma ve Dayanışma Vakfı (SYDV): 3 Geçici Personel Alımı (2 Temizlik Görevlisi, 1 Yardımcı Hizmet Görevlisi) (Son: 31 Aralık 2026)",
@@ -146,6 +146,21 @@ window.AI_TARAMA = {
       "aciliyet": "normal"
     },
     {
+      "id": "n57",
+      "name": "Ödemiş Belediyesi Duyurular",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.odemis.bel.tr/duyurular",
+      "vip": false,
+      "durum": "ilan_var",
+      "httpCode": 200,
+      "ozet": "Ödemiş Belediyesi Personel Ltd. Şti. bünyesinde 100 geçici Beden İşçisi (3 aylık: 01.01.2027–31.03.2027, Ödemiş ikameti; başvurular 29–31 Aralık 2026, Cumhuriyet Mah. Atatürk Cad. No:14 şahsen) ilanı İŞKUR Kurum Dışı'nda yayımlandı.",
+      "sonDuyurular": [],
+      "sonTarih": "31 Aralık 2026",
+      "bitis": "2026-12-31",
+      "baslangic": "2026-12-29",
+      "aciliyet": "high"
+    },
+    {
       "id": "n60",
       "name": "Sağlık Bakanlığı YHGM",
       "cat": "Yeni Linkler (Kontrol Edilecekler)",
@@ -175,7 +190,10 @@ window.AI_TARAMA = {
       "httpCode": 200,
       "ozet": "Aktif: KKK 2026/3 Dönem Sözleşmeli Er Temini (elektronik son bugün 28 Aralık 2026 23.59, ücret son 29 Aralık 2026 23.30). (Not: MSÜ 61 akademik personel ilanında İzmir Teknik İngilizce Eğitim Merkezi 2 Öğretim Görevlisi kadrosu 8 Ocak 2027'ye kadar açık; YDS ≥ 85, şahsen başvuru.)",
       "sonDuyurular": [
-        "Millî Savunma Bakanlığı (Kara Kuvvetleri Komutanlığı): 2026/3 Dönem Sözleşmeli Er Temini (Türkiye Geneli / İzmir Dahil) (Son: 28 Aralık 2026)"
+        "Millî Savunma Bakanlığı (Kara Kuvvetleri Komutanlığı): 2026/3 Dönem Sözleşmeli Er Temini (Türkiye Geneli / İzmir Dahil) (Son: 28 Aralık 2026)",
+        "KARA KUVVETLERİ KOMUTANLIĞI 2026 YILI (2026/3 DÖNEM) SÖZLEŞMELİ ER TEMİNİ",
+        "MİLLÎ SAVUNMA BAKANLIĞI 42 ENGELLİ VE 106 TMSY SÜREKLİ İŞÇİ TEMİNİ KURA SONUÇ DUYURUSU",
+        "2026 YILI TABİP, DİŞ TABİBİ SINIFI SÖZLEŞMELİ/MUVAZZAF SUBAY VE ÖZEL NİTELİKLİ BEDEN EĞİTİMİ ÖĞRETMENİ SINIFI MUVAZZAF SUBAY ADAYI TEMİNİ ÇAĞRI İLANI"
       ],
       "sonTarih": "28 Aralık 2026",
       "bitis": "2026-12-28",
@@ -286,9 +304,14 @@ window.AI_TARAMA = {
       "url": "https://personel.iyte.edu.tr/",
       "vip": false,
       "durum": "ilan_yok",
-      "httpCode": 0,
+      "httpCode": 200,
       "ozet": "Yeni idari/4-B alım yok. (Not: 18.12.2026 tarihli 6 öğretim üyesi ilanı son 1 Ocak 2027).",
-      "sonDuyurular": []
+      "sonDuyurular": [
+        "14.08.2026 Tarihli Sözleşmeli Personel Alımı İlanı Değerlendirme Sonuçlarına Göre Yedek Adayların Çağrılması (Duyuru-2 / 13.10.2026)",
+        "14.08.2026 Tarihli Sözleşmeli Personel Alımı İlanı Değerlendirme Sonuçlarına Göre Yedek Adayların Çağrılması (Duyuru-1 / 01.09.2026)",
+        "Enstitümüz Öğretim Üyesi Alımı İlanı (18.12.2026)",
+        "Enstitümüz Öğretim Elemanı İlanı (09.11.2026)"
+      ]
     },
     {
       "id": "u4",
@@ -1375,17 +1398,6 @@ window.AI_TARAMA = {
       ]
     },
     {
-      "id": "n57",
-      "name": "Ödemiş Belediyesi Duyurular",
-      "cat": "Yeni Linkler (Kontrol Edilecekler)",
-      "url": "https://www.odemis.bel.tr/duyurular",
-      "vip": false,
-      "durum": "ilan_yok",
-      "httpCode": 200,
-      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
-      "sonDuyurular": []
-    },
-    {
       "id": "n58",
       "name": "Bergama Belediyesi Duyurular",
       "cat": "Yeni Linkler (Kontrol Edilecekler)",
@@ -1838,9 +1850,9 @@ window.AI_TARAMA = {
       "ozet": "Sürekli açık CV havuzu — son başvuru tarihli yeni ilan tespit edilmedi.",
       "sonDuyurular": [
         "Tornacı VSM MAKİNA OTO YEDEK SA.VE TİC.LTD.ŞTİ....",
-        "Kalite Kontrol Teknikeri VSM MAKİNA OTO YEDEK SA.VE TİC.LTD.ŞTİ....",
-        "CNC Dikey İşlem Operatörü VSM MAKİNA OTO YEDEK SA.VE TİC.LTD.ŞTİ....",
-        "Yeni Mezun Mühendis Gelişim Programı VSM MAKİNA OTO YEDEK SA.VE TİC.LTD.ŞTİ...."
+        "Vasıfsız İşçi CEB METAL PLASTİK TEKSTİL BOYA SAN. TİC....",
+        "Yeni Mezun Mühendis Gelişim Programı VSM MAKİNA OTO YEDEK SA.VE TİC.LTD.ŞTİ....",
+        "Yurt Dışı Satış Personeli"
       ]
     },
     {
@@ -2010,19 +2022,6 @@ window.AI_TARAMA = {
       "sonDuyurular": []
     },
     {
-      "id": "n110",
-      "name": "HABAŞ Kariyer",
-      "cat": "Yeni Linkler (Kontrol Edilecekler)",
-      "url": "https://www.habas.com.tr/tr/kariyer",
-      "vip": false,
-      "durum": "ilan_yok",
-      "httpCode": 200,
-      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
-      "sonDuyurular": [
-        "[başvuru formumuzu]"
-      ]
-    },
-    {
       "id": "n112",
       "name": "Türk Telekom Kariyer",
       "cat": "Yeni Linkler (Kontrol Edilecekler)",
@@ -2046,7 +2045,7 @@ window.AI_TARAMA = {
       "vip": false,
       "durum": "ilan_yok",
       "httpCode": 200,
-      "ozet": "Çapraz doğrulama yapıldı: Sağlık 4/D 96 kontenjan (bu gece 23.59 son!), Kıyı Emniyeti 96 daimi işçi (4 Ocak 2027), Buca İmar 1 Afet Müdahale, Ödemiş SYDV 3 geçici, Tire SYDV 1 geçici büro işçisi (29–31 Aralık) ve TORBEL ilanları Acil İlanlar'da. (MSÜ İzmir 2 Öğr. Gör. kadrosu 8 Ocak 2027'ye kadar açık.)",
+      "ozet": "Çapraz doğrulama yapıldı: Sağlık 4/D 96 kontenjan (bu gece 23.59 son!), Kıyı Emniyeti 96 daimi işçi (4 Ocak 2027), Buca İmar 1 Afet Müdahale, Ödemiş Belediyesi Personel Ltd. Şti. 100 geçici Beden İşçisi (29–31 Aralık), Ödemiş SYDV 3 geçici, Tire SYDV 1 geçici büro işçisi (29–31 Aralık) ve TORBEL ilanları Acil İlanlar'da. (MSÜ İzmir 2 Öğr. Gör. kadrosu 8 Ocak 2027'ye kadar açık.)",
       "sonDuyurular": [
         "İzmir Memur Alımları",
         "İzmir KPSS'siz Alımlar",
@@ -2097,6 +2096,7 @@ window.AI_TARAMA = {
       "ozet": "Yerel haber ve 28 Aralık Resmî Gazete (33474) tarandı; yeni İzmir belediye/kurum ilanı yok, aktif ilanlar Acil İlanlar sekmesinde.",
       "sonDuyurular": [
         "Topluluk Kuralları | Ege'de Son Söz",
+        "Türkiye'den Küba'ya yönelik \"güvenlik ve seyahat\" duyurusu",
         "Kooperatif davasının şifreleri: Bir dönem değil, bir ideoloji yargılanıyor!",
         "Av. Murat Aydın Kooperatif davasının şifreleri: Bir dönem değil, bir ideoloji yargılanıyor!"
       ]
@@ -3004,6 +3004,17 @@ window.AI_TARAMA = {
       "durum": "hata",
       "httpCode": 0,
       "ozet": "Sayfaya ulaşılamadı: SSL bağlantı hatası.",
+      "sonDuyurular": []
+    },
+    {
+      "id": "n110",
+      "name": "HABAŞ Kariyer",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.habas.com.tr/tr/kariyer",
+      "vip": false,
+      "durum": "hata",
+      "httpCode": 0,
+      "ozet": "Sayfaya ulaşılamadı: Bağlantı zaman aşımına uğradı.",
       "sonDuyurular": []
     },
     {
