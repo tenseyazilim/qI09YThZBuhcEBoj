@@ -52,7 +52,7 @@ window.ILANLAR_1 = [
 ];
 
 window.YAKLASAN_BEKLENTI = {
-    metin: "Sağlık Bakanlığı 8.939 sürekli işçi (İzmir 96 kontenjan) başvuruları 28 Aralık 2026'da sona erdi (kura 2 Şubat 2027). Sağlık Bakanlığı'nın 29.061 sözleşmeli personel ÖSYM tercih kılavuzu henüz yayımlanmadı; 34. Dönem POMEM duyurusu da bekleniyor. KPSS-2026/2 yerleştirme sonuçları 28 Aralık 2026'da sonuc.osym.gov.tr'de açıklandı. İçişleri Bakanlığı 4/B sözlü sınavları 4–19 Ocak 2027'de, İBB 90 Zabıta sınavları 11 Ocak 2027'de başlayacak. Dikili Belediyesi 3 memur alımı (2 İnşaat Müh., 1 Mimar, KPSS P3 ≥ 70) 8–10 Şubat 2027'de; İçişleri Bakanlığı İl Planlama Uzman Yrd. (İzmir 1 kadro, KPSSP33) başvuruları 29 Mart–2 Nisan 2027'de açılacak.",
+    metin: "Sağlık Bakanlığı 29.061 sözleşmeli personel (İzmir 775 kontenjan) KPSS-2026/3 ÖSYM tercih kılavuzu bugün (29 Aralık 2026) yayımlandı; tercihler 30 Aralık 2026 11.00 – 7 Ocak 2027 23.59 arasında yapılacak (Acil İlanlar'da listelendi). Sağlık Bakanlığı 8.939 sürekli işçi (İzmir 96 kontenjan) başvuruları 28 Aralık 2026'da sona erdi (kura 2 Şubat 2027); 34. Dönem POMEM duyurusu bekleniyor. KPSS-2026/2 yerleştirme sonuçları 28 Aralık 2026'da sonuc.osym.gov.tr'de açıklandı. İçişleri Bakanlığı 4/B sözlü sınavları 4–19 Ocak 2027'de, İBB 90 Zabıta sınavları 11 Ocak 2027'de başlayacak. Dikili Belediyesi 3 memur alımı (2 İnşaat Müh., 1 Mimar, KPSS P3 ≥ 70) 8–10 Şubat 2027'de; İçişleri Bakanlığı İl Planlama Uzman Yrd. (İzmir 1 kadro, KPSSP33) başvuruları 29 Mart–2 Nisan 2027'de açılacak.",
     link: "https://www.seriq.com.tr/kamu-ilanlari/alim/izmir/",
     linkMetni: "SeriQ Takvimi ↗"
 };
