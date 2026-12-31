@@ -1,14 +1,14 @@
 window.AI_TARAMA = {
-  "tarih": "30 Aralık 2026",
-  "tarihIso": "2026-12-30",
-  "saat": "13:43",
-  "aktifIlanSayisi": 11,
+  "tarih": "31 Aralık 2026",
+  "tarihIso": "2026-12-31",
+  "saat": "13:08",
+  "aktifIlanSayisi": 14,
   "ozet": {
     "toplam": 221,
-    "ilanVar": 12,
-    "ilanYok": 180,
+    "ilanVar": 14,
+    "ilanYok": 179,
     "korumali": 21,
-    "hata": 8
+    "hata": 7
   },
   "kayitlar": [
     {
@@ -19,12 +19,12 @@ window.AI_TARAMA = {
       "vip": true,
       "durum": "ilan_var",
       "httpCode": 200,
-      "ozet": "Aktif ilanlar: Sağlık Bakanlığı 29.061 sözleşmeli personel (KPSS-2026/3, İzmir 775 kontenjan, 30 Aralık–7 Ocak), Kıyı Emniyeti 96 daimi işçi (28 Aralık–4 Ocak 2027, Türkiye geneli) ve Ticaret Bakanlığı 245 personel (İzmir 4 kontenjan, 11–22 Ocak 2027). (Ankara Kalkınma Ajansı, Uşak Üni ve Samsun Üni İzmir dışıdır.)",
+      "ozet": "Aktif ilanlar: TCDD Taşımacılık 171 makinist işçi (İzmir 19 kontenjan, 31 Aralık–4 Ocak), Kıyı Emniyeti 96 daimi işçi (4 Ocak), Sağlık Bakanlığı 29.061 sözleşmeli (KPSS-2026/3, İzmir 775 kontenjan, 7 Ocak), İzmir Demokrasi Üni. 8 sözleşmeli 4/B (31 Aralık–14 Ocak), EGM 38 memur (İzmir 1 Elektrik Teknisyeni, 9–17 Ocak) ve Ticaret Bakanlığı 245 personel (İzmir 4 kontenjan, 11–22 Ocak). (Ankara Kalkınma Ajansı ve Bandırma Onyedi Eylül Üni. İzmir dışıdır.)",
       "sonDuyurular": [
-        "ANKARA KALKINMA AJANSI 2 SüREKLİ İŞÇİ ALACAK 25 Aralık - 11 Ocak",
-        "UŞAK ÜNİVERSİTESİ 15 SÖZLEŞMELİ PERSONEL ALACAK 28 Aralık - 11 Ocak",
-        "SAMSUN ÜNİVERSİTESİ 1 SÖZLEŞMELİ PERSONEL ALACAK 24 Aralık - 7 Ocak",
-        "SAĞLIK BAKANLIĞI 29061 SÖZLEŞMELİ PERSONEL ALACAK 30 Aralık - 7 Ocak"
+        "BANDIRMA ONYEDİ EYLÜL ÜNİVERSİTESİ ÖĞRETİM ELEMANI ALIM İLANI (2026.03) - DÜZELTME ( 31 Aralık - 13 Ocak)",
+        "EMNİYET GENEL MÜDÜRLÜĞÜ 5 MEMUR ALACAK 9 Ocak - 17 Ocak",
+        "EMNİYET GENEL MÜDÜRLÜĞÜ 1 MEMUR ALACAK 9 Ocak - 17 Ocak",
+        "ANKARA KALKINMA AJANSI 2 SüREKLİ İŞÇİ ALACAK 25 Aralık - 11 Ocak"
       ],
       "sonTarih": "4 Ocak 2027",
       "bitis": "2027-01-04",
@@ -38,13 +38,14 @@ window.AI_TARAMA = {
       "vip": true,
       "durum": "ilan_var",
       "httpCode": 200,
-      "ozet": "Giriş/bot korumalı; 30 Aralık Resmî Gazete çapraz doğrulamasında Ticaret Bakanlığı 245 personel alımı (İzmir 4 kontenjan: 1 Destek Personeli, 3 Makinist — 11–22 Ocak 2027) tespit edildi.",
+      "ozet": "Giriş/bot korumalı; 30–31 Aralık Resmî Gazete çapraz doğrulamasında İzmir Demokrasi Üni. 8 sözleşmeli 4/B (31 Aralık–14 Ocak), EGM 38 memur (İzmir 1 Elektrik Teknisyeni, 9–17 Ocak) ve Ticaret Bakanlığı 245 personel (İzmir 4 kontenjan, 11–22 Ocak) alımları tespit edildi.",
       "sonDuyurular": [
-        "Ticaret Bakanlığı: 245 Personel Alımı (İzmir 4 Kontenjan: 1 Sözleşmeli Destek Personeli, 3 Kadrolu Makinist) (Son: 22 Ocak 2027)"
+        "Ticaret Bakanlığı: 245 Personel Alımı (İzmir 4 Kontenjan: 1 Sözleşmeli Destek Personeli, 3 Kadrolu Makinist) (Son: 22 Ocak 2027)",
+        "Emniyet Genel Müdürlüğü (EGM): 38 Kadrolu Sivil Memur Alımı (İzmir Özel Harekat Müd. 1 Elektrik Teknisyeni) (Son: 17 Ocak 2027)"
       ],
-      "sonTarih": "22 Ocak 2027",
-      "bitis": "2027-01-22",
-      "baslangic": "2027-01-11",
+      "sonTarih": "14 Ocak 2027",
+      "bitis": "2027-01-14",
+      "baslangic": "2027-01-09",
       "aciliyet": "normal"
     },
     {
@@ -55,7 +56,7 @@ window.AI_TARAMA = {
       "vip": true,
       "durum": "ilan_var",
       "httpCode": 200,
-      "ozet": "Kıyı Emniyeti 96 daimi işçi (28 Aralık–4 Ocak 2027) İŞKUR üzerinden aktif. (Sağlık Bakanlığı 8.939 sürekli işçi başvurusu 28 Aralık'ta sona erdi; Türkşeker 259 işçi alımında İzmir yok.)",
+      "ozet": "TCDD Taşımacılık 171 makinist işçi (İzmir 19 kontenjan, 31 Aralık–4 Ocak) ve Kıyı Emniyeti 96 daimi işçi (28 Aralık–4 Ocak) İŞKUR üzerinden aktif. (Türkşeker 259 işçi alımında İzmir yok.)",
       "sonDuyurular": [
         "Kamu Memur Alım İlanları",
         "Kurumdışı Kamu İşçi Alım ...",
@@ -74,7 +75,7 @@ window.AI_TARAMA = {
       "vip": true,
       "durum": "ilan_var",
       "httpCode": 200,
-      "ozet": "Aktif İzmir İŞKUR Kurum Dışı ilanları: Ödemiş Belediyesi Personel Ltd. Şti. 100 geçici Beden İşçisi (son 31 Aralık), Ödemiş SYDV 3 geçici (31 Aralık 17.00), Tire SYDV 1 geçici büro işçisi (31 Aralık 17.30), TORBEL 1 Video Kurgu (7 Ocak), İZFAŞ 2 daimi personel (4–8 Ocak), Kiraz SYDV 4 aşevi personeli (4–8 Ocak) ve TORBEL 50 Beden İşçisi (23 Ocak). (Buca İmar 1 Afet Müdahale 29 Aralık'ta sona erdi.)",
+      "ozet": "Aktif İzmir İŞKUR Kurum Dışı ilanları: Ödemiş Belediyesi Personel Ltd. Şti. 100 geçici Beden İşçisi (bugün 31 Aralık SON GÜN), Ödemiş SYDV 3 geçici (bugün 17.00), Tire SYDV 1 geçici büro işçisi (bugün 17.30), TORBEL 1 Video Kurgu (7 Ocak), İZFAŞ 2 daimi personel (4–8 Ocak), Kiraz SYDV 4 aşevi personeli (4–8 Ocak) ve TORBEL 50 Beden İşçisi (23 Ocak).",
       "sonDuyurular": [
         "Ödemiş Belediyesi — Ödemiş Belediyesi Personel Ltd. Şti. (Belediye Şirketi): 100 Geçici Beden İşçisi (Genel — 3 Aylık) (Son: 31 Aralık 2026)",
         "Tire Sosyal Yardımlaşma ve Dayanışma Vakfı (SYDV): 1 Geçici Büro İşçisi (9 Ay) (Son: 31 Aralık 2026)",
@@ -94,7 +95,7 @@ window.AI_TARAMA = {
       "vip": false,
       "durum": "ilan_var",
       "httpCode": 200,
-      "ozet": "Aktif SYDV alımları doğrulandı: Ödemiş SYDV 3 geçici personel (son 31 Aralık 17.00), Tire SYDV 1 geçici büro işçisi (son 31 Aralık 17.30) ve Kiraz SYDV 4 geçici aşevi yemek dağıtım personeli (4–8 Ocak 2027, şahsen başvuru).",
+      "ozet": "Aktif SYDV alımları doğrulandı: Ödemiş SYDV 3 geçici personel (bugün 31 Aralık 17.00 SON GÜN), Tire SYDV 1 geçici büro işçisi (bugün 31 Aralık 17.30 SON GÜN) ve Kiraz SYDV 4 geçici aşevi yemek dağıtım personeli (4–8 Ocak 2027, şahsen başvuru).",
       "sonDuyurular": [
         "Önlisans mezunları vakıf ilanlarına başvuruda bulunamamaktadır. Lisans Mezunu olarak olarak girilen KPSS sınavından alınan puan ile başvuru yapılabilmektdir.",
         "Başvurulacak ilanda 'Aynı ilçede oturuyor olma' şartı olup olmadığı kontrol edilmelidir.İlanda bu şart var ise ikamet edilmeyen vakfın ilanına başvuru yapılamamaktadır."
@@ -102,6 +103,24 @@ window.AI_TARAMA = {
       "sonTarih": "31 Aralık 2026",
       "bitis": "2026-12-31",
       "aciliyet": "high"
+    },
+    {
+      "id": "u5",
+      "name": "İzmir Demokrasi Üniversitesi",
+      "cat": "Üniversite",
+      "url": "https://pdb.idu.edu.tr/",
+      "vip": false,
+      "durum": "ilan_var",
+      "httpCode": 200,
+      "ozet": "31 Aralık 2026 Resmî Gazete'de (S2026/4) 8 Sözleşmeli 4/B Personel Alımı yayımlandı (1 Bilgisayar Müh., 3 Büro Personeli, 4 Destek Personeli — mülakatsız, 2026 KPSS). Başvurular 31 Aralık 2026–14 Ocak 2027 (13.00) arasında Kariyer Kapısı'ndan alınır.",
+      "sonDuyurular": [
+        "İzmir Demokrasi Üniversitesi (İDÜ): 8 Sözleşmeli Personel Alımı (4/B, S2026/4 — 1 Bilgisayar Müh., 3 Büro, 4 Destek) (Son: 14 Ocak 2027)",
+        "Personel Daire Başkanlığı"
+      ],
+      "sonTarih": "14 Ocak 2027",
+      "bitis": "2027-01-14",
+      "baslangic": "2026-12-31",
+      "aciliyet": "normal"
     },
     {
       "id": "y11",
@@ -121,7 +140,24 @@ window.AI_TARAMA = {
       "sonTarih": "7 Ocak 2027",
       "bitis": "2027-01-07",
       "baslangic": "2026-12-24",
-      "aciliyet": "normal"
+      "aciliyet": "medium"
+    },
+    {
+      "id": "n7",
+      "name": "TCDD Taşımacılık A.Ş.",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.tcddtasimacilik.gov.tr/tr/ise_alim_ilanlari",
+      "vip": false,
+      "durum": "ilan_var",
+      "httpCode": 200,
+      "ozet": "TCDD Taşımacılık A.Ş. 171 Tren Makinisti (işçi) alımında İzmir için 19 kontenjan (Alsancak 7, Ödemiş 6, Biçerova 4, Tire 2) ayrıldı; başvurular 31 Aralık 2026–4 Ocak 2027 arasında İŞKUR'dan yapılır (ön lisans + KPSS + MYK Seviye 4).",
+      "sonDuyurular": [
+        "TCDD Taşımacılık A.Ş.: 171 Tren Makinisti (İşçi Makinist) Alımı (İzmir 19 Kontenjan: Alsancak 7, Ödemiş 6, Biçerova 4, Tire 2) (Son: 4 Ocak 2027)"
+      ],
+      "sonTarih": "4 Ocak 2027",
+      "bitis": "2027-01-04",
+      "baslangic": "2026-12-31",
+      "aciliyet": "medium"
     },
     {
       "id": "n12",
@@ -134,9 +170,9 @@ window.AI_TARAMA = {
       "ozet": "Aktif ilan: Young-Up Projesi İzmir yerel ofis 3 sözleşmeli personel (1 Yerel Takım Lideri, 2 Operasyon Görevlisi — son 5 Şubat 2027). Ayrıca 30 Aralık'ta KPSS-2026/2 evrak teslim duyurusu yayımlandı.",
       "sonDuyurular": [
         "Sosyal Güvenlik Kurumu (SGK — Young-Up Projesi): İzmir Yerel Ofis 3 Sözleşmeli Personel (1 Yerel Takım Lideri, 2 Operasyon Görevlisi) (Son: 5 Şubat 2027)",
+        "30 Aralık 2026 Kpss-2026/2 Yerleştirme Sonuçlarına Göre Kurumumuza 657 Sayılı Kanun’un 4/B Maddesine Göre Sözleşmeli Olarak Yerleşen Adaylardan İstenen Belgelere İlişkin Duyuru PERSONEL DAİRE BAŞKANLIĞI",
         "30 Aralık 2026 KPSS 2026/2 Yerleştirme Sonuçlarına Göre Kurumumuz Kadrolarına Yerleşen Adaylardan İstenen Belgelere İlişkin Duyuru PERSONEL DAİRE BAŞKANLIĞI",
-        "24 Aralık 2026 2027 Yılı Sosyal Güvenlik Kurumu ile Sağlık Hizmeti Sunucuları Arasında Yapılan Sağlık Hizmeti Satın Alım Sözleşmeleri Hakkında GENEL SAĞLIK SİGORTASI GENEL MÜDÜRLÜĞÜ",
-        "23 Aralık 2026 Young-Up Projesi Sözleşmeli Personel Seçme Sınavı İlanı SİGORTA PRİMLERİ GENEL MÜDÜRLÜĞÜ"
+        "24 Aralık 2026 2027 Yılı Sosyal Güvenlik Kurumu ile Sağlık Hizmeti Sunucuları Arasında Yapılan Sağlık Hizmeti Satın Alım Sözleşmeleri Hakkında GENEL SAĞLIK SİGORTASI GENEL MÜDÜRLÜĞÜ"
       ],
       "sonTarih": "5 Şubat 2027",
       "bitis": "2027-02-05",
@@ -184,11 +220,10 @@ window.AI_TARAMA = {
       "vip": false,
       "durum": "ilan_var",
       "httpCode": 200,
-      "ozet": "Ödemiş Belediyesi Personel Ltd. Şti. bünyesinde 100 geçici Beden İşçisi (3 aylık: 01.01.2027–31.03.2027, Ödemiş ikameti; son gün yarın 31 Aralık 2026, Cumhuriyet Mah. Atatürk Cad. No:14 şahsen) ilanı aktif.",
+      "ozet": "Ödemiş Belediyesi Personel Ltd. Şti. bünyesinde 100 geçici Beden İşçisi (3 aylık: 01.01.2027–31.03.2027, Ödemiş ikameti; bugün 31 Aralık 2026 SON GÜN, Cumhuriyet Mah. Atatürk Cad. No:14 şahsen) ilanı aktif.",
       "sonDuyurular": [],
       "sonTarih": "31 Aralık 2026",
       "bitis": "2026-12-31",
-      "baslangic": "2026-12-29",
       "aciliyet": "high"
     },
     {
@@ -199,7 +234,7 @@ window.AI_TARAMA = {
       "vip": false,
       "durum": "ilan_var",
       "httpCode": 200,
-      "ozet": "Sağlık Bakanlığı 29.061 sözleşmeli personel (İzmir 775 kontenjan) KPSS-2026/3 ÖSYM tercihleri bugün (30 Aralık 2026) 11.00'de başladı ve 7 Ocak 2027 23.59'a kadar ais.osym.gov.tr'den yapılacak. (8.939 sürekli işçi kurası 2 Şubat 2027'de.)",
+      "ozet": "Sağlık Bakanlığı 29.061 sözleşmeli personel (İzmir 775 kontenjan) KPSS-2026/3 ÖSYM tercihleri 30 Aralık 2026'da başladı ve 7 Ocak 2027 23.59'a kadar ais.osym.gov.tr'den yapılacak. (8.939 sürekli işçi kurası 2 Şubat 2027'de.)",
       "sonDuyurular": [
         "Sağlık Bakanlığı (KPSS-2026/3 — ÖSYM Merkezi Yerleştirme): 29.061 Sözleşmeli Personel Alımı (İzmir 775 Kontenjan — 4/B & 45/A) (Son: 7 Ocak 2027)",
         "2026 Yılı 2.Dönem Ataması Kurayla Yapılanlara İlişkin Unvan Değişikliği Kurası (Uzman ... Yerleşenler listesi yayınlanmıştır.",
@@ -209,7 +244,7 @@ window.AI_TARAMA = {
       "sonTarih": "7 Ocak 2027",
       "bitis": "2027-01-07",
       "baslangic": "2026-12-30",
-      "aciliyet": "normal"
+      "aciliyet": "medium"
     },
     {
       "id": "e2",
@@ -219,14 +254,17 @@ window.AI_TARAMA = {
       "vip": false,
       "durum": "ilan_var",
       "httpCode": 200,
-      "ozet": "Sağlık Bakanlığı 29.061 sözleşmeli personel (İzmir 775 kontenjan) KPSS-2026/3 tercihleri bugün (30 Aralık 2026) 11.00'de başladı; 7 Ocak 2027 23.59'a kadar ais.osym.gov.tr'den alınacak. (KPSS-2026/2 sonuçları 28 Aralık'ta açıklandı.)",
+      "ozet": "Sağlık Bakanlığı 29.061 sözleşmeli personel (İzmir 775 kontenjan) KPSS-2026/3 tercihleri 30 Aralık 2026'da başladı; 7 Ocak 2027 23.59'a kadar ais.osym.gov.tr'den alınacak. (KPSS-2026/2 sonuçları 28 Aralık'ta açıklandı.)",
       "sonDuyurular": [
-        "Sağlık Bakanlığı (KPSS-2026/3 — ÖSYM Merkezi Yerleştirme): 29.061 Sözleşmeli Personel Alımı (İzmir 775 Kontenjan — 4/B & 45/A) (Son: 7 Ocak 2027)"
+        "Sağlık Bakanlığı (KPSS-2026/3 — ÖSYM Merkezi Yerleştirme): 29.061 Sözleşmeli Personel Alımı (İzmir 775 Kontenjan — 4/B & 45/A) (Son: 7 Ocak 2027)",
+        "30.12.2026 KPSS-2026/3: Sağlık Bakanlığının Sözleşmeli Personel Pozisyonlarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınması",
+        ". KPSS-2026/3: Sağlık Bakanlığının Sözleşmeli Pozisyonlarına Yerleştirme",
+        "28.12.2026 KPSS-2026/2: Bazı Kamu Kurum ve Kuruluşlarının Kadro ve Pozisyonlarına Yerleştirme Sonuçları Açıklandı"
       ],
       "sonTarih": "7 Ocak 2027",
       "bitis": "2027-01-07",
       "baslangic": "2026-12-30",
-      "aciliyet": "normal"
+      "aciliyet": "medium"
     },
     {
       "id": "h3",
@@ -333,10 +371,10 @@ window.AI_TARAMA = {
       "vip": false,
       "durum": "ilan_yok",
       "httpCode": 200,
-      "ozet": "Yeni idari/4-B alım yok. (Not: 18.12.2026 tarihli 6 öğretim üyesi ilanı son 1 Ocak 2027).",
+      "ozet": "Yeni idari/4-B alım yok. (Not: 31.12.2026 tarihli öğretim elemanı ve 18.12.2026 tarihli öğretim üyesi akademik ilanları mevcut.)",
       "sonDuyurular": [
-        "14.08.2026 Tarihli Sözleşmeli Personel Alımı İlanı Değerlendirme Sonuçlarına Göre Yedek Adayların Çağrılması (Duyuru-2 / 13.10.2026)",
         "Enstitümüz Öğretim Üyesi Alımı İlanı (18.12.2026)",
+        "Enstitümüz Öğretim Elemanı İlanı (31.12.2026)",
         "Enstitümüz Öğretim Elemanı İlanı (09.11.2026)",
         "Resmî Yazışmalarda Uyulacak Kurallar ve Dilekçe/Tutanak Düzenleme Eğitimi"
       ]
@@ -349,25 +387,12 @@ window.AI_TARAMA = {
       "vip": false,
       "durum": "ilan_yok",
       "httpCode": 200,
-      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "ozet": "Yeni idari/4-B alım yok. (Not: 31.12.2026 tarihli öğretim üyesi ve Arş. Gör./Öğr. Gör. akademik ilanları mevcut.)",
       "sonDuyurular": [
+        "Öğretim Üyesi Alımı İlanı 31.12.2026",
+        "Araştırma Görevlisi / Öğretim Görevlisi Alımı İlanı 31.12.2026",
         "Personel Daire Başkanlığımızda 2026 Yılı İç Tetkik Programı Başarıyla Tamamlandı",
-        "İdari Personel Birimi",
-        "Personel Daire Başkanı",
-        "Akademik Personel Birimi"
-      ]
-    },
-    {
-      "id": "u5",
-      "name": "İzmir Demokrasi Üniversitesi",
-      "cat": "Üniversite",
-      "url": "https://pdb.idu.edu.tr/",
-      "vip": false,
-      "durum": "ilan_yok",
-      "httpCode": 200,
-      "ozet": "Yeni idari/4-B alım yok. (Not: 6 öğretim üyesi ve 6 öğretim elemanı ilanı son 4 Ocak 2027).",
-      "sonDuyurular": [
-        "Personel Daire Başkanlığı"
+        "İdari Personel Birimi"
       ]
     },
     {
@@ -378,7 +403,7 @@ window.AI_TARAMA = {
       "vip": false,
       "durum": "ilan_yok",
       "httpCode": 200,
-      "ozet": "Kasım–Aralık 2026'da 4/B yedek yerleştirme sonuçları yayımlandı; yeni açık ilan yok.",
+      "ozet": "Yeni idari/4-B alım yok. (Not: 31 Aralık 2026 Resmî Gazete'de akademik kadro ilanı yayımlandı; Kasım–Aralık 4/B yedek yerleştirme süreci tamamlandı.)",
       "sonDuyurular": [
         "İzmir Bakırçay Üniversitesi Personel Daire Başkanlığı"
       ]
@@ -404,10 +429,10 @@ window.AI_TARAMA = {
       "httpCode": 200,
       "ozet": "1 Daimi Şehir Plancısı ilanı 26 Aralık 2026'da sona erdi; şu an yeni aktif alım ilanı yok. Sitedeki diğer kayıtlar mal/hizmet ihalesidir.",
       "sonDuyurular": [
-        "Mal Alımı SIVAALTI VE SIVAÜSTÜ LED PANEL ALIMI Son: 30 Aralık 2026 1 gün",
         "Hizmet Alımı İş Kamyonu (Katı Atık Sıkıştırma ve Taşıma Makineleri Operatörlük Belgesi Alımı (105.47) Son: Tarih belirtilmedi",
-        "SIVAALTI VE SIVAÜSTÜ LED PANEL ALIMI",
-        "İş Kamyonu (Katı Atık Sıkıştırma ve Taşıma Makineleri Operatörlük Belgesi Alımı (105.47)"
+        "İş Kamyonu (Katı Atık Sıkıştırma ve Taşıma Makineleri Operatörlük Belgesi Alımı (105.47)",
+        "İhaleler Güncel ihale duyuruları İncele",
+        "Duyurular Önemli bilgilendirmeler İncele"
       ]
     },
     {
@@ -420,7 +445,8 @@ window.AI_TARAMA = {
       "httpCode": 200,
       "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
       "sonDuyurular": [
-        "YILBAŞI DUYURUSU 31.12.2026"
+        "YILBAŞI DUYURUSU 31.12.2026",
+        "678, 679, 727, 787, 788, 790, 791, 793, 858, 865 VE 908 NO.LU HATLARIN DUYURUSU"
       ]
     },
     {
@@ -495,10 +521,10 @@ window.AI_TARAMA = {
       "httpCode": 200,
       "ozet": "Sürekli açık CV havuzu — son başvuru tarihli yeni ilan tespit edilmedi.",
       "sonDuyurular": [
+        "Yetenekli Çocuklar 10 Ocak 2027",
+        "Yetenekli Çocuklar Tiyatro Yeri Atatürk Kültür Merkezi Tarih 10 Ocak 2027 Saat 13:00",
         "05 Eylül 2026 4 Adet Kiralama İhale İlanı İhale Belediye Tamamlandı",
-        "23 Kasım 2026 Yeni Yıl Festivali Alanı Kiralama İlanı İhale Belediye Tamamlandı",
-        "Sosyal Yardım Başvuru",
-        "Gaziemir Duyurularımız"
+        "23 Kasım 2026 Yeni Yıl Festivali Alanı Kiralama İlanı İhale Belediye Tamamlandı"
       ]
     },
     {
@@ -513,8 +539,8 @@ window.AI_TARAMA = {
       "sonDuyurular": [
         "Belirsiz Süreli (Daimi) İşçi Alımı Mülakat Sonuçları 11.12.2026",
         "Sözleşmeli Çevre Mühendisi Alımı Mülakat Sonucu İlanı 23.12.2026",
-        "Belirsiz Süreli (Daimi) İşçi Alımı Mülakat Sonuçları",
-        "Sözleşmeli Çevre Mühendisi Alımı Mülakat Sonucu İlanı"
+        "Yaşar Kemal Açık Pazaryeri Kura Sonuçları 31.12.2026",
+        "Belirsiz Süreli (Daimi) İşçi Alımı Mülakat Sonuçları"
       ]
     },
     {
@@ -540,10 +566,10 @@ window.AI_TARAMA = {
       "httpCode": 200,
       "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
       "sonDuyurular": [
-        "Memurlar.Net: Memur ve Kamu Personel Alım İlanları",
         "Daimi İşçi Alım İlanları",
         "Mucur Belediyesi 1 Memur Alım İlanı",
-        "Geçici İşçi İlanları"
+        "TCDD Taşımacılık AŞ 171 Makinist İşçi Alım İlanı",
+        "İnönü Üniversitesi 5 Sözleşmeli Personel Alım İlanı"
       ]
     },
     {
@@ -577,7 +603,9 @@ window.AI_TARAMA = {
       "durum": "ilan_yok",
       "httpCode": 200,
       "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
-      "sonDuyurular": []
+      "sonDuyurular": [
+        "Konak’ta minik ellerden yeni yıl kurabiyeleri!"
+      ]
     },
     {
       "id": "h5",
@@ -589,7 +617,8 @@ window.AI_TARAMA = {
       "httpCode": 200,
       "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
       "sonDuyurular": [
-        "2027 yılında kamuya kaç personel alınacak?"
+        "2027 yılında kamuya kaç personel alınacak?",
+        "İzmir’de yeni yıl gecesi 10 bin personel görevde"
       ]
     },
     {
@@ -601,11 +630,7 @@ window.AI_TARAMA = {
       "durum": "ilan_yok",
       "httpCode": 200,
       "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
-      "sonDuyurular": [
-        "12 Haziran Genel Hastane Kuralları",
-        "12 Haziran Hastane Refakatçi Kuralları",
-        "15 Haziran Ziyaret Saatleri ve Kuralları"
-      ]
+      "sonDuyurular": []
     },
     {
       "id": "s2",
@@ -657,7 +682,7 @@ window.AI_TARAMA = {
       "sonDuyurular": [
         "15 – 16 – 17 Aralık 2026 Aday Memur Temel ve Hazırlayıcı Eğitim Sınav Sonuçları",
         "Aile Hekimliği Ek Yerleştirme İşlemi ve Listeler (15/12/2026)",
-        "2026 Yılı Özel Hastaneler Planlama Artırma İşi İlanı",
+        "MEDİKAL ESTETİK UYGULAMALARI SERTİFİKA TESCİLİ BAŞVURULARI",
         "Kasım Ayı AH ve ASÇ Performans İtiraz Başvuruları Komisyon Sonuçları"
       ]
     },
@@ -778,7 +803,7 @@ window.AI_TARAMA = {
       "vip": false,
       "durum": "ilan_yok",
       "httpCode": 200,
-      "ozet": "Engelli büro işçisi alımı başvuruları Aralık ortasında sona erdi (noter kurası 6/13 Ocak 2027 takvimi takip ediliyor). Sitedeki diğer duyurular toplulaştırma/satış ilanıdır.",
+      "ozet": "Engelli büro işçisi alımı başvuruları Aralık ortasında sona erdi (noter kurası Ocak 2027 takvimi takip ediliyor). Sitedeki diğer duyurular toplulaştırma/satış ilanıdır.",
       "sonDuyurular": []
     },
     {
@@ -789,7 +814,7 @@ window.AI_TARAMA = {
       "vip": false,
       "durum": "ilan_yok",
       "httpCode": 200,
-      "ozet": "Personel alımı yok; güncel duyurular teknik destek (proje/hibe) programlarına aittir (son 30 Aralık 2026).",
+      "ozet": "Personel alımı yok; güncel duyurular teknik destek (proje/hibe) programlarına aittir.",
       "sonDuyurular": []
     },
     {
@@ -816,18 +841,7 @@ window.AI_TARAMA = {
       "vip": false,
       "durum": "ilan_yok",
       "httpCode": 200,
-      "ozet": "77 sürekli işçi alımı (İzmir 3 kontenjan) 25 Aralık 2026'da sona erdi; noter kurası 14 Ocak 2027.",
-      "sonDuyurular": []
-    },
-    {
-      "id": "n7",
-      "name": "TCDD Taşımacılık A.Ş.",
-      "cat": "Yeni Linkler (Kontrol Edilecekler)",
-      "url": "https://www.tcddtasimacilik.gov.tr/tr/ise_alim_ilanlari",
-      "vip": false,
-      "durum": "ilan_yok",
-      "httpCode": 200,
-      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "ozet": "77 sürekli işçi alımı (İzmir 3 kontenjan) 25 Aralık 2026'da sona erdi; noter kurası 14 Ocak 2027. (Not: Yeni 171 makinist işçi alımı TCDD Taşımacılık A.Ş. [n7] üzerindendir.)",
       "sonDuyurular": []
     },
     {
@@ -913,7 +927,7 @@ window.AI_TARAMA = {
       "vip": false,
       "durum": "ilan_yok",
       "httpCode": 200,
-      "ozet": "30 Aralık 2026–6 Ocak 2027 başvurulu 52 ARFF memuru (22 havalimanı) ve 30 Hava Trafik Kontrolörü (11 Asistan, 19 Stajyer) kadrolarının ikisinde de İzmir Adnan Menderes kontenjanı yok.",
+      "ozet": "30 Aralık 2026–6 Ocak 2027 başvurulu 52 ARFF memuru ve 30 Hava Trafik Kontrolörü kadrolarının ikisinde de İzmir Adnan Menderes kontenjanı yok.",
       "sonDuyurular": [
         "KPSS 2026/1 MERKEZİ YERLEŞTİRMESİ ATAMA DUYURUSU",
         "KPSS 2026/2 MERKEZİ YERLEŞTİRMESİ İLE ÖSYM BAŞKANLIĞINCA KURULUŞUMUZ EMRİNE YERLEŞTİRİLEN ADAYLARA İLİŞKİN EVRAK TESLİM DUYURUSU",
@@ -931,10 +945,10 @@ window.AI_TARAMA = {
       "httpCode": 200,
       "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
       "sonDuyurular": [
+        "KPSS 2026/2 Yerleştirme İşlemi Sonuçlarına Göre Taşra Teşkilatı Kadrolarına Yerleştirilenlere İlişkin Duyuru",
         "Bağışçı İlişkileri Dairesi",
         "Afet ve Acil Durum Yönetimi Denetçi Yardımcısı Alımı Kesin Olmayan Başvuru Sonuçları Hakkında",
-        "Afet ve Acil Durum Yönetimi Uzman Yardımcısı Alımı Kesin Olmayan Başvuru Sonuçları Hakkında Duyuru",
-        "Afet ve Acil DurumYönetimi Uzman Yardımcısı Alımı Kesin Başvuru Sonuçları ve Sözlü Sınav Takvimi Hakkında"
+        "Afet ve Acil Durum Yönetimi Uzman Yardımcısı Alımı Kesin Olmayan Başvuru Sonuçları Hakkında Duyuru"
       ]
     },
     {
@@ -963,7 +977,7 @@ window.AI_TARAMA = {
       "httpCode": 200,
       "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
       "sonDuyurular": [
-        "ADAY MEMUR HAZIRLAYICI EĞİTİM SINAVI SONUÇLARI",
+        "Tapu ve Kadastro Genel Müdürlüğü adına Tapu ve Kadastro Çalışanları Derneği arasında İzmir Temsilciliği olarak yapılan anlaşmalar; Duyuru 30 Aralık 2026",
         "2025 YILI ADAY MEMUR TEMEL EĞİTİM SINAVI SONUÇLARI",
         "2025 YILI ADAY MEMUR HAZIRLAYICI EĞİTİM SINAVI SONUÇLARI",
         "Meb 1416 Bursları Başvuru Tanıtım Afişi Duyuru 23 Ekim 2026"
@@ -977,7 +991,7 @@ window.AI_TARAMA = {
       "vip": false,
       "durum": "ilan_yok",
       "httpCode": 0,
-      "ozet": "DÖSİMM 7 sözleşmeli personel alımı yalnızca Ankara ve İstanbul içindir (İzmir kontenjanı yok); sitedeki İzmir duyuruları önceki alımların yedek ve sözlü sınav takvimidir.",
+      "ozet": "Siteye bağlantı zaman aşımına uğradı; web doğrulamasında DÖSİMM 7 sözleşmeli alımının yalnızca Ankara/İstanbul için olduğu, İzmir için yeni aktif ilan bulunmadığı teyit edildi.",
       "sonDuyurular": []
     },
     {
@@ -1290,10 +1304,10 @@ window.AI_TARAMA = {
       "httpCode": 200,
       "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
       "sonDuyurular": [
-        "Beden İşçisi Firma ismi gizlidir. 1 hafta önce",
-        "Kükürt Üretim Beden İşçisi Sulfinova Kimya Yeni",
-        "Beden İşçisi (erkek) Firma ismi gizlidir. 3 gün önce",
-        "Çay Ocakları Personeli Yemekhane İşletmeleri Güncellenmiş ilan"
+        "Beden İşçisi Firma ismi gizlidir. 2 hafta önce",
+        "Beden İşçisi (erkek) Firma ismi gizlidir. 4 gün önce",
+        "Kükürt Üretim Beden İşçisi Sulfinova Kimya 2 gün önce",
+        "Temizlik Personeli Firma ismi gizlidir. 2 gün önce"
       ]
     },
     {
@@ -1423,7 +1437,7 @@ window.AI_TARAMA = {
       "vip": false,
       "durum": "ilan_yok",
       "httpCode": 200,
-      "ozet": "4 memur alımının (2 Memur, 2 Evlendirme Memuru) başvuruları 11 Aralık'ta bitti, sözlü sınav 21 Aralık 2026'da yapıldı; yeni aktif ilan yok.",
+      "ozet": "4 memur alımının başvuruları 11 Aralık'ta bitti, sözlü sınav 21 Aralık 2026'da yapıldı; yeni aktif ilan yok.",
       "sonDuyurular": [
         "16.12.2026 Tarihli İhale İlanı",
         "Sözleşmeli Personel Disiplin Yönergesi",
@@ -1867,10 +1881,10 @@ window.AI_TARAMA = {
       "httpCode": 200,
       "ozet": "Sürekli açık CV havuzu — son başvuru tarihli yeni ilan tespit edilmedi.",
       "sonDuyurular": [
-        "Beden İşçisi Ahmet Yar Soğutma San. Ve Tic. A.Ş.",
-        "Beden İşçisi ENDO ENDÜSTRİYEL DONANIM VE OTOMASYON Sİ...",
-        "CNC Yatay İşlem Operatörü VSM MAKİNA OTO YEDEK SA.VE TİC.LTD.ŞTİ....",
-        "Yurt Dışı Satış Personeli ALİMOĞLU MERMER-GRANİT SANAYİ VE TİCARET..."
+        "CNC Operatörü VSM MAKİNA OTO YEDEK SA.VE TİC.LTD.ŞTİ....",
+        "Mermer Plaka Silim Makinesi Operatörü ALİMOĞLU MERMER-GRANİT SANAYİ VE TİCARET...",
+        "İş ilanları sitesi CVyolla.com",
+        "İzmir İş İlanları ile İş mi Arıyorsunuz?"
       ]
     },
     {
@@ -2076,12 +2090,12 @@ window.AI_TARAMA = {
       "vip": false,
       "durum": "ilan_yok",
       "httpCode": 200,
-      "ozet": "Çapraz doğrulama yapıldı: Ödemiş Belediyesi Personel Ltd. Şti. 100 geçici Beden İşçisi (31 Aralık), Ödemiş SYDV 3 geçici, Tire SYDV 1 geçici büro işçisi (31 Aralık), Kıyı Emniyeti 96 daimi işçi (4 Ocak), TORBEL 1 Video Kurgu (7 Ocak) ve 50 Beden İşçisi (23 Ocak), İZFAŞ 2 daimi personel (4–8 Ocak), Kiraz SYDV 4 aşevi personeli (4–8 Ocak), Ticaret Bakanlığı 245 personel (İzmir 4, 11–22 Ocak) ve SGK Young-Up İzmir 3 sözleşmeli (5 Şubat) Acil İlanlar'da.",
+      "ozet": "Çapraz doğrulama yapıldı: Ödemiş Belediyesi 100 işçi, Ödemiş SYDV 3, Tire SYDV 1 (bugün 31 Aralık SON GÜN), TCDD Taşımacılık 171 makinist (İzmir 19, 4 Ocak), Kıyı Emniyeti 96 işçi (4 Ocak), TORBEL 1 Video Kurgu (7 Ocak) ve 50 Beden İşçisi (23 Ocak), İZFAŞ 2 daimi (4–8 Ocak), Kiraz SYDV 4 aşevi (4–8 Ocak), İDÜ 8 sözleşmeli 4/B (14 Ocak), EGM 38 memur (İzmir 1, 9–17 Ocak), Ticaret Bak. 245 personel (İzmir 4, 11–22 Ocak) ve SGK Young-Up İzmir 3 sözleşmeli (5 Şubat) Acil İlanlar'da.",
       "sonDuyurular": [
+        "Kamu işçi alımlarında kura sistemi nasıl işliyor?",
         "İzmir Memur Alımları",
         "İzmir KPSS'siz Alımlar",
-        "İzmir Kamu İşçi Alımları",
-        "İzmir Sözleşmeli Personel Alımları"
+        "İzmir Kamu İşçi Alımları"
       ]
     },
     {
@@ -2092,12 +2106,12 @@ window.AI_TARAMA = {
       "vip": false,
       "durum": "ilan_yok",
       "httpCode": 200,
-      "ozet": "Çapraz doğrulama yapıldı; İZFAŞ 2 daimi personel (4–8 Ocak 2027) Acil İlanlar'a eklendi. Diğer İBB iştiraklerinde yeni aktif ilan yok.",
+      "ozet": "Çapraz doğrulama yapıldı; İZFAŞ 2 daimi personel (4–8 Ocak 2027) Acil İlanlar'da. Diğer İBB iştiraklerinde yeni aktif ilan yok.",
       "sonDuyurular": [
         "Kamu işçi alımlarında kura sistemi nasıl işliyor?",
         "Kamu işçi alımlarında ikamet şartı nedir?",
         "İzmir Metro A.Ş. 1 Daimi Bakım Onarım İşçisi Alımı",
-        "admin — Merhaba, İŞKUR’da yayımlanan resmî İSPER ilan formuna göre başvurular İBB Kariyer sitesindeki Genel Başvuru bölümü… İstanbul İSPER 15 Daimi Şoför Alacak (25 Aralık)"
+        "Velat Gümüş — beden işçisi olarak kızıltepe belediyesi ne atanmak istiyorum yüzde 40 engelli raporum vardır Mardin Kızıltepe Belediyesi Personel A.Ş. 1 Daimi Beden İşçisi Alacak"
       ]
     },
     {
@@ -2108,12 +2122,12 @@ window.AI_TARAMA = {
       "vip": false,
       "durum": "ilan_yok",
       "httpCode": 200,
-      "ozet": "Çapraz doğrulama yapıldı; aktif İzmir ilanları Acil İlanlar sekmesine işlendi.",
+      "ozet": "Çapraz doğrulama yapıldı; İzmir Demokrasi Üniversitesi 8 sözleşmeli 4/B personel (31 Aralık–14 Ocak) dahil tüm aktif İzmir ilanları Acil İlanlar sekmesine işlendi.",
       "sonDuyurular": [
+        "☆ İzmir Demokrasi Üniversitesi: 8 Sözleşmeli Personel Alacak Turkiye - Strateji ve Bütçe Başkanlığı Kamu İlan - 30.12.2026",
         "Akademik Personel Alımı",
         "DUYURU (TYP PERSONEL ALIMI)",
-        "İzmir Kamu Personel Alımı İlanları",
-        "☆ DUYURU (TYP PERSONEL ALIMI) İzmir - Karabağlar Kaymakamlığı (İzmir) - 24.11.2025"
+        "İzmir Kamu Personel Alımı İlanları"
       ]
     },
     {
@@ -2124,10 +2138,10 @@ window.AI_TARAMA = {
       "vip": false,
       "durum": "ilan_yok",
       "httpCode": 200,
-      "ozet": "Yerel haber ve 30 Aralık Resmî Gazete tarandı; Ticaret Bakanlığı (İzmir 4), İZFAŞ (2 daimi) ve Kiraz SYDV (4 geçici) Acil İlanlar sekmesine eklendi.",
+      "ozet": "Yerel haber ve 31 Aralık Resmî Gazete tarandı; İDÜ 8 sözleşmeli 4/B, TCDD Taşımacılık 171 makinist (İzmir 19) ve EGM (İzmir 1) Acil İlanlar sekmesine eklendi.",
       "sonDuyurular": [
         "Topluluk Kuralları | Ege'de Son Söz",
-        "AK Partili Bursalı Aksoy: 2027 İzmir için proje ve eser yılı olacak!",
+        "Konaklı minik ellerden “Yılbaşı Kurabiyeleri”",
         "Kooperatif davasının şifreleri: Bir dönem değil, bir ideoloji yargılanıyor!",
         "Av. Murat Aydın Kooperatif davasının şifreleri: Bir dönem değil, bir ideoloji yargılanıyor!"
       ]
@@ -2142,10 +2156,9 @@ window.AI_TARAMA = {
       "httpCode": 200,
       "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
       "sonDuyurular": [
-        "Hastalığı yeni bir işin kapısını açtı! Işın Karaca kendi markasını kuracak",
-        "Yeni yıl ruhunu mutfağınıza taşıyın! Rengarenk süslemeli yılbaşı kurabiyesi nasıl yapılır?",
-        "RESMİ İLANDIR Örnek No:55* T.C. İZMİR GAYRİMENKUL SATIŞ İCRA DAİRESİ 2026/643 TLMT. TAŞINMAZIN GAZETE VEYA İNTERNET HABER SİTESİ İLANI",
-        "İnsanlığın yeni sınavı mı?"
+        "Başkan Tugay’dan İzmir Kız Lisesi öğrencilerine teklif: “Siz tasarlayın biz yapalım”",
+        "Sendikadan hükümete geçim tepkisi! “Memurlarımızın yaşam sevincini de elinden aldınız”",
+        "Meşhur un kurabiyesi için bile gidiliyor! İzmir'de hafta sonu rotası arayanlar bu balıkçı kasabasına koşuyor"
       ]
     },
     {
@@ -2158,10 +2171,10 @@ window.AI_TARAMA = {
       "httpCode": 200,
       "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
       "sonDuyurular": [
-        "Zonguldak'ta maden ocağında göçük: 1 işçi hayatını kaybetti",
         "Özgür Özel'i İzmir'de bekleyen en büyük sınav",
-        "Yılbaşı günü 310 bin 548 güvenlik personeli görev yapacak",
-        "Hasta Hakları Yönetmeliği değişti: Dijital başvuru sistemi ve yeni birimler geliyor"
+        "Başkan Okuroğlu, belediye personelinin yeni yılını kutladı",
+        "Aliağa FK'da Furkan gitti 2'nci Lig Beyaz Grup ekiplerinden Aliağa FK sezon başında kadrosuna kattığı Furkan Yöntem'le yollarını ayırdı.",
+        "Başkan Okuroğlu, belediye personelinin yeni yılını kutladı Tire Belediyesi tarafından düzenlenen yeni yıl kutlama programında Belediye Başkanı Hayati Okuroğlu ve ekibi, belediye personeliyle bir araya geldi."
       ]
     },
     {
@@ -2172,7 +2185,7 @@ window.AI_TARAMA = {
       "vip": false,
       "durum": "ilan_yok",
       "httpCode": 200,
-      "ozet": "KKK 2026/3 Dönem Sözleşmeli Er Temini başvuruları ve sınav ücreti ödemesi 29 Aralık 2026'da tamamlandı. (Not: MSÜ 61 akademik personel ilanında İzmir Teknik İngilizce Eğitim Merkezi 2 Öğretim Görevlisi kadrosu 8 Ocak 2027'ye kadar açık; YDS ≥ 85, şahsen başvuru.)",
+      "ozet": "KKK 2026/3 Dönem Sözleşmeli Er Temini başvuruları 29 Aralık 2026'da tamamlandı. (Not: MSÜ 61 akademik personel ilanında İzmir Teknik İngilizce Eğitim Merkezi 2 Öğretim Görevlisi kadrosu 8 Ocak 2027'ye kadar açık; YDS ≥ 85, şahsen başvuru.)",
       "sonDuyurular": []
     },
     {
@@ -2271,10 +2284,10 @@ window.AI_TARAMA = {
       "httpCode": 200,
       "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
       "sonDuyurular": [
-        "KPSS 2026/1 Yerleştirme Döneminde Kurumumuza Yerleşen Adayların Dikkatine 24-07-2026",
-        "Buğday Alım Fiyatı 16.500 TL 16-07-2026",
-        "Hububat Alım Ödemeleri Başladı 16-07-2026",
-        "TMO Haftada 6 Gün Alım Yapacak 16-07-2026"
+        "Hububat Alımında Tarihi Rekora Ulaştık 31-12-2026",
+        "Personel İşçi Personel Vefat Duyurusu Memur Sendikaları Emekli Olanlar",
+        "Hububat Alımında Tarihi Rekora Ulaştık",
+        "Haşhaş Ekim Başvuru İşlemleri 02-10-2026"
       ]
     },
     {
@@ -2287,10 +2300,10 @@ window.AI_TARAMA = {
       "httpCode": 200,
       "ozet": "4857 sayılı Kanun kapsamındaki 15 sürekli işçi başvurusu ve belge değerlendirme itiraz süreci tamamlandı (kura 6 Ocak 2027); yeni aktif ilan yok.",
       "sonDuyurular": [
-        "2027 Yılı İthal Besilik Sığır Satışları 2027_10 ve 2027_11 Numaralı Sözleşmeye Davet Listeleri Hakkında Duyuru",
+        "KPSS-2026/2 İle Et ve Süt Kurumu Genel Müdürlüğüne Atanmak Üzere ÖSYM Tarafından Yerleştirilen ve 28.12.2026 Tarihinde Açıklanan Sözleşmeli Personel Adayları İçin Duyuru",
+        "4857 Sayılı Kanuna Tabi Sürekli İşçi Alımı Hakkında Duyuru (Noter Kurası)",
         "4857 Sayılı Kanuna Tabi Sürekli İşçi Alımı Hakkında Duyuru (Evrak Kontrolü)",
-        "4857 Sayılı Kanuna Tâbi Sürekli İşçi Alımı Belge Değerlendirme ve İtiraz İşlemleri Hakkında Duyuru",
-        "2027 Yılı İthal Besilik Sığır Satışı ve Kesimlik Sığır Temini 2027_12 Numaralı Sözleşmeye Davet Listesi Hakkında Duyuru"
+        "4857 Sayılı Kanuna Tâbi Sürekli İşçi Alımı Belge Değerlendirme ve İtiraz İşlemleri Hakkında Duyuru"
       ]
     },
     {
@@ -2525,8 +2538,7 @@ window.AI_TARAMA = {
       "httpCode": 200,
       "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
       "sonDuyurular": [
-        "Hastanemizde İŞKUR İşgücü Uyum Programı (İUP) Kapsamında Personel Alım Sonuçları",
-        "İŞGÜCÜ UYUM PROGRAMI (İUP) MÜLAKAT ..."
+        "Hastanemizde İŞKUR İşgücü Uyum Programı (İUP) Kapsamında Personel Alım Sonuçları"
       ]
     },
     {
@@ -2599,12 +2611,12 @@ window.AI_TARAMA = {
       "vip": false,
       "durum": "ilan_yok",
       "httpCode": 200,
-      "ozet": "Sağlık Bakanlığı 29.061 sözleşmeli (KPSS-2026/3, İzmir 775 kontenjan, 30 Aralık–7 Ocak), Ticaret Bakanlığı 245 personel (İzmir 4, 11–22 Ocak) ve Kıyı Emniyeti 96 daimi işçi (4 Ocak) Acil İlanlar'da. Soma Termik Santrali 960 işçi (Manisa), Türkşeker 259 işçi, SBB 38 Uzman Yrd. (Ankara) ve DHMİ 82 kadro İzmir dışıdır.",
+      "ozet": "Sağlık Bakanlığı 29.061 sözleşmeli (İzmir 775, 7 Ocak), TCDD Taşımacılık 171 makinist (İzmir 19, 4 Ocak), İDÜ 8 sözleşmeli 4/B (14 Ocak), EGM 38 memur (İzmir 1, 9–17 Ocak), Ticaret Bak. 245 personel (İzmir 4, 11–22 Ocak) ve Kıyı Emniyeti 96 işçi (4 Ocak) Acil İlanlar'da. Türkşeker 259 işçi, SBB 38 Uzman Yrd. ve DHMİ 82 kadro İzmir dışıdır.",
       "sonDuyurular": [
-        "Memur Alımı KPSS ile Yerleşemeyen 1,5 Milyon Aday İçin 2027’de Yeni Memur Personel Alımları!",
         "Memur Alımı Türk Patent 70 KPSS Puanı ile 18 Memur Alımı Yapacak! ( Sınai Mülkiyet Uzman Yardımcısı )",
+        "Kamu İŞKUR Alımı TCDD Taşımacılık 222 İşçi Alımı Yapacak!",
         "KPSS ile Yerleşemeyen 1,5 Milyon Aday İçin 2027’de Yeni Memur Personel Alımları!",
-        "Personel Alımı 32 Üniversite 1149 Personel Alımı İçin İlan Yayımladı: 30 Aralık 2026"
+        "2026 Düşük KPSS Puanı İle ( 50-55-60-65-70 ) Memur Personel Alımı! Lise, Ön Lisans ve Lisans"
       ]
     },
     {
@@ -2654,6 +2666,22 @@ window.AI_TARAMA = {
       "sonDuyurular": [
         "Claude 101 | Herkes İçin Yapay Zeka 15 Aralık 2026 18:00 16 Aralık 2026 11:43 Claude 101 | Herkes İçin Yapay Zeka 👾 Yapay zekâ ile hayatımızı kolaylaştıralım!Yapay zekâya soru sormak iyi bir başlangıç.... Detaylı Bilgi",
         "Var Mısın? 9 Aralık 2026 13:00 7 Aralık 2026 14:05 Var Mısın? Kariyerinizi şekillendirmeye var mısınız?Geleceğinize yön verecek fikirler, ilham veren konuşmacılar ve yeni... Detaylı Bilgi"
+      ]
+    },
+    {
+      "id": "e42",
+      "name": "GDZ Elektrik (Gediz)",
+      "cat": "Yeni Linkler (Kontrol Edilecekler)",
+      "url": "https://www.gdzelektrik.com.tr/",
+      "vip": false,
+      "durum": "ilan_yok",
+      "httpCode": 200,
+      "ozet": "Sayfa tarandı, aktif yeni alım ilanı tespit edilmedi.",
+      "sonDuyurular": [
+        "Kariyer Fırsatları",
+        "Şikayet Talep Başvuru",
+        "İlgili Kişi Başvuru Formu",
+        "Planlı Kesinti Başvuru Talepleri"
       ]
     },
     {
@@ -2727,8 +2755,8 @@ window.AI_TARAMA = {
       "ozet": "Giriş veya bot koruması nedeniyle doğrudan okunamadı; toplayıcı siteler ve web aramasıyla çapraz kontrol edilir.",
       "sonDuyurular": [
         "Beden İşçisi (Genel)",
+        "Mobilya Döşeme İşçisi",
         "Son Başvuru Tarihi",
-        "Diğer Sağlık Personeli",
         "Baktıklarınıza Benzer İlanlar"
       ]
     },
@@ -2837,6 +2865,7 @@ window.AI_TARAMA = {
       "httpCode": 200,
       "ozet": "Giriş veya bot koruması nedeniyle doğrudan okunamadı; toplayıcı siteler ve web aramasıyla çapraz kontrol edilir.",
       "sonDuyurular": [
+        "Otokoç Parça Bursa - Satış Danışmanı - TYP",
         "Koç Kariyerim bu tarayıcı ile çalışamıyor.",
         "Bilgisayarının özellikleri Koç Kariyerim için yeterli değil",
         "TR English Türkçe İş İlanları Şirketler İçinde Koç Var Giriş"
@@ -2906,9 +2935,11 @@ window.AI_TARAMA = {
       "url": "https://www.eleman.net/marka/izban",
       "vip": false,
       "durum": "korumali",
-      "httpCode": 403,
+      "httpCode": 200,
       "ozet": "Giriş veya bot koruması nedeniyle doğrudan okunamadı; toplayıcı siteler ve web aramasıyla çapraz kontrol edilir.",
-      "sonDuyurular": []
+      "sonDuyurular": [
+        "Üniversite Öğrencilerine Ücretsiz Sertifikalı Eğitim! YASED Akademi 2027 Başvuruları Başladı..."
+      ]
     },
     {
       "id": "e52",
@@ -2917,14 +2948,9 @@ window.AI_TARAMA = {
       "url": "https://www.linkedin.com/jobs/search/?location=%C4%B0zmir%2C%20T%C3%BCrkiye",
       "vip": false,
       "durum": "korumali",
-      "httpCode": 200,
+      "httpCode": 429,
       "ozet": "Giriş/bot korumalı; web araması ile İzmir IT Support / Help Desk / Bilgi İşlem arama bağlantıları çapraz kontrol edildi.",
-      "sonDuyurular": [
-        "Kalite Mühendisi Kalite Mühendisi İnka Tuzla Aktif Olarak İşe Alım Yapıyor 1 hafta önce",
-        "Marka Yöneticisi Marka Yöneticisi IPEKYOL GROUP Şişli Aktif Olarak İşe Alım Yapıyor 2 gün önce",
-        "Çevre Mühendisi Çevre Mühendisi Kalyon İnşaat Iğdır Aktif Olarak İşe Alım Yapıyor 1 hafta önce",
-        "Methods Engineer Methods Engineer Johnson Controls İzmir Aktif Olarak İşe Alım Yapıyor 1 hafta önce"
-      ]
+      "sonDuyurular": []
     },
     {
       "id": "e53",
@@ -2933,14 +2959,9 @@ window.AI_TARAMA = {
       "url": "https://www.kariyer.net/is-ilanlari/izmir",
       "vip": false,
       "durum": "korumali",
-      "httpCode": 200,
+      "httpCode": 403,
       "ozet": "Giriş/bot korumalı; web dizininde Kardemir Çelik, IKEA Bornova, Özdilek Holding, Probel (HBYS), Amerikan Hastanesi, Medical Point ve Acıbadem Kent IT/ofis/sağlık ilanları görüldü.",
-      "sonDuyurular": [
-        "Aliağa İş İlanları",
-        "Ödemiş İş İlanları",
-        "Amazon İş İlanları",
-        "Torbalı İş İlanları"
-      ]
+      "sonDuyurular": []
     },
     {
       "id": "e54",
@@ -2949,9 +2970,14 @@ window.AI_TARAMA = {
       "url": "https://www.eleman.net/is-ilanlari/izmir",
       "vip": false,
       "durum": "korumali",
-      "httpCode": 403,
+      "httpCode": 200,
       "ozet": "Doğrudan bot korumalı; web aramasında İzmir'de Biolab (Hasta Kayıt/Tıbbi Sekreter), Novar Poliklinik ve kurumsal bilgi işlem ilanları görüldü.",
-      "sonDuyurular": []
+      "sonDuyurular": [
+        "Temizlik Görevlisi ZİTAŞ YAPI TEMİZLİK İzmir - Bornova İZMİR FORUM BORNOVA AVM'DE ÇALIŞACAK PART TIME TEMİZLİK PERSONELİ ARANMAKTADIR. MOP PASPAS TOZ ALIMI AYNA SİLİMİ SAATLER: 09.00-10.00 ( 1 SA...",
+        "Depo Personeli - İzmir Martaş Otomotiv İzmir - Kemalpaşa İş İlanı Hakkında Otomotiv yedek parça sektöründe 45 yıldır toptancı olarak faaliyet gösteren ve sektörün öncüsü konumunda olan şirketimizin...",
+        "Favori İş İlanları",
+        "Mağaza Personeli ,"
+      ]
     },
     {
       "id": "e55",
@@ -3011,17 +3037,6 @@ window.AI_TARAMA = {
       "durum": "hata",
       "httpCode": 0,
       "ozet": "Sayfaya ulaşılamadı: SSL bağlantı hatası.",
-      "sonDuyurular": []
-    },
-    {
-      "id": "e42",
-      "name": "GDZ Elektrik (Gediz)",
-      "cat": "Yeni Linkler (Kontrol Edilecekler)",
-      "url": "https://www.gdzelektrik.com.tr/",
-      "vip": false,
-      "durum": "hata",
-      "httpCode": 0,
-      "ozet": "Sayfaya ulaşılamadı: Bağlantı zaman aşımına uğradı.",
       "sonDuyurular": []
     },
     {

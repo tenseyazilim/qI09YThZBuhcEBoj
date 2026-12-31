@@ -7,7 +7,7 @@ window.ILANLAR_2 = [
         sonTarih: "31 Aralık 2026",
         baslangic: "2026-12-29",
         bitis: "2026-12-31",
-        sartlar: "Belediye şirketi geçici işçi alımıdır (3 ay: 01.01.2027–31.03.2027, hafta içi 08.00–17.00, KPSS şartsız). Ödemiş ilçe sınırlarında ikamet, 18 yaşını doldurmuş olma, emeklilik/yaşlılık/malullük aylığı almama ve adli sicil şartı aranır. Başvurular 29 Aralık'ta başladı; yarın (31 Aralık 2026) mesai bitimine kadar dilekçe, kimlik fotokopisi, ikametgâh, diploma ve adli sicil kaydıyla Cumhuriyet Mah. Atatürk Cad. No:14 Ödemiş / İzmir adresine şahsen yapılır.",
+        sartlar: "Belediye şirketi geçici işçi alımıdır (3 ay: 01.01.2027–31.03.2027, hafta içi 08.00–17.00, KPSS şartsız). Ödemiş ilçe sınırlarında ikamet, 18 yaşını doldurmuş olma, emeklilik/yaşlılık/malullük aylığı almama ve adli sicil şartı aranır. Başvurular 29 Aralık'ta başladı; bugün (31 Aralık 2026 — SON GÜN) mesai bitimine kadar dilekçe, kimlik fotokopisi, ikametgâh, diploma ve adli sicil kaydıyla Cumhuriyet Mah. Atatürk Cad. No:14 Ödemiş / İzmir adresine şahsen yapılır.",
         link: "https://www.iskur.gov.tr/ilanlar/kurumdisi-kamu-isci-alim-ilanlari/?il=izmir&idId=izmir",
         aciliyet: "high"
     },
@@ -21,7 +21,7 @@ window.ILANLAR_2 = [
         bitis: "2027-01-07",
         sartlar: "Belediye şirketi daimi işçi alımıdır (haftalık 45 saat). Kamera, gimbal, drone ile Adobe Premiere Pro, After Effects ve CapCut bilgisi aranır. Başvurular 7 Ocak 2027'ye kadar Torbalı Belediyesi İK Müdürlüğü Kat:1'e şahsen yapılır; mülakat 8 Ocak 2027'dedir.",
         link: "https://www.iskur.gov.tr/ilanlar/kurumdisi-kamu-isci-alim-ilanlari/?il=izmir&idId=izmir",
-        aciliyet: "normal"
+        aciliyet: "medium"
     },
     {
         id: "p2_3",

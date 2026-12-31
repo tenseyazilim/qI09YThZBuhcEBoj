@@ -1,4 +1,4 @@
-window.SON_GUNCELLEME = "30 Aralık 2026";
+window.SON_GUNCELLEME = "31 Aralık 2026";
 
 window.ILANLAR_1 = [
     {
@@ -9,7 +9,7 @@ window.ILANLAR_1 = [
         sonTarih: "31 Aralık 2026",
         baslangic: "2026-12-25",
         bitis: "2026-12-31",
-        sartlar: "KPSS şartsız, 18–45 yaş ve Ödemiş ikameti şartlı geçici alımdır (Ocak–Aralık 2027; 2 Temizlik Görevlisi [VEFA] için en az ilkokul, 1 Yardımcı Hizmet Görevlisi [Sosyal Market] için en az lise, erkek adaylarda askerlikle ilişiği olmayan ve B sınıfı ehliyet). Başvurular yarın (31 Aralık 2026) saat 17.00'ye kadar Ödemiş SYDV'ye (Atatürk Mah. Yarbay Cad. No: 38A-40A) şahsen yapılır; mülakat 6 Ocak 2027'dedir (Temizlik 14.00, Yardımcı Hizmet 15.00).",
+        sartlar: "KPSS şartsız, 18–45 yaş ve Ödemiş ikameti şartlı geçici alımdır (Ocak–Aralık 2027; 2 Temizlik Görevlisi [VEFA] için en az ilkokul, 1 Yardımcı Hizmet Görevlisi [Sosyal Market] için en az lise, erkek adaylarda askerlikle ilişiği olmayan ve B sınıfı ehliyet). Başvurular bugün (31 Aralık 2026 — SON GÜN) saat 17.00'ye kadar Ödemiş SYDV'ye (Atatürk Mah. Yarbay Cad. No: 38A-40A) şahsen yapılır; mülakat 6 Ocak 2027'dedir (Temizlik 14.00, Yardımcı Hizmet 15.00).",
         link: "https://www.iskur.gov.tr/ilanlar/kurumdisi-kamu-isci-alim-ilanlari/?il=izmir&idId=izmir",
         aciliyet: "high"
     },
@@ -21,12 +21,24 @@ window.ILANLAR_1 = [
         sonTarih: "31 Aralık 2026",
         baslangic: "2026-12-29",
         bitis: "2026-12-31",
-        sartlar: "KPSS şartsız, 9 ay süreli geçici alımdır (21–49 yaş, en az lise mezunu, Tire ilçesinde en az 6 aydır ikamet, en az B sınıfı ehliyet ve aktif araç kullanımı, Office/grafik/internet bilgisi, erkeklerde askerlikle ilişiği olmayan). Başvurular 29 Aralık'ta başladı; yarın (31 Aralık 2026) saat 17.30'a kadar Kurtuluş Mah. Adnan Menderes Cad. No:33/1 Hükümet Konağı Tire / İzmir adresindeki Tire SYDV'ye şahsen yapılır; posta veya e-posta kabul edilmez.",
+        sartlar: "KPSS şartsız, 9 ay süreli geçici alımdır (21–49 yaş, en az lise mezunu, Tire ilçesinde en az 6 aydır ikamet, en az B sınıfı ehliyet ve aktif araç kullanımı, Office/grafik/internet bilgisi, erkeklerde askerlikle ilişiği olmayan). Başvurular 29 Aralık'ta başladı; bugün (31 Aralık 2026 — SON GÜN) saat 17.30'a kadar Kurtuluş Mah. Adnan Menderes Cad. No:33/1 Hükümet Konağı Tire / İzmir adresindeki Tire SYDV'ye şahsen yapılır; posta veya e-posta kabul edilmez.",
         link: "https://www.iskur.gov.tr/ilanlar/kurumdisi-kamu-isci-alim-ilanlari/?il=izmir&idId=izmir",
         aciliyet: "high"
     },
     {
         id: "p1_3",
+        kurum: "TCDD Taşımacılık A.Ş.",
+        pozisyon: "171 Tren Makinisti (İşçi Makinist) Alımı (İzmir 19 Kontenjan: Alsancak 7, Ödemiş 6, Biçerova 4, Tire 2)",
+        kanalLabel: "🚆 TCDD Taşımacılık / İŞKUR",
+        sonTarih: "4 Ocak 2027",
+        baslangic: "2026-12-31",
+        bitis: "2027-01-04",
+        sartlar: "31 Aralık 2026'da yayımlanan 171 sürekli işçi makinist alımında İzmir işyerlerine toplam 19 kontenjan ayrılmıştır (Alsancak Lojistik Müd. 7, Ödemiş Yolcu Hizm. Şefliği 6, Biçerova Lojistik Müd. 4, Tire Yolcu Hizm. Şefliği 2). İlgili ön lisans bölümleri (Elektrik, Elektronik Teknolojisi, Otomotiv Teknolojisi, Mekatronik, Makine, Raylı Sistemler vb.), 30 Ekim 2026 açıklama tarihli KPSS sonuç belgesi, MYK 11UY0035-4 Tren Makinisti (Seviye 4) belgesi ve 'Tren Makinist olarak çalışır' ibareli sağlık kurulu raporu şarttır. Başvurular 31 Aralık 2026–4 Ocak 2027 arasında yalnız İŞKUR (esube.iskur.gov.tr) üzerinden tek ilana yapılır.",
+        link: "https://www.tcddtasimacilik.gov.tr/tr/ise_alim_ilanlari",
+        aciliyet: "medium"
+    },
+    {
+        id: "p1_4",
         kurum: "Kıyı Emniyeti Genel Müdürlüğü",
         pozisyon: "96 Daimi İşçi Alımı (24 İkinci Kaptan, 24 İkinci Mühendis, 24 Gemici, 24 Yağcı — Türkiye Geneli)",
         kanalLabel: "⚓ Kıyı Emniyeti / İŞKUR",
@@ -38,7 +50,7 @@ window.ILANLAR_1 = [
         aciliyet: "medium"
     },
     {
-        id: "p1_4",
+        id: "p1_5",
         kurum: "Kiraz Sosyal Yardımlaşma ve Dayanışma Vakfı (SYDV)",
         pozisyon: "4 Geçici Yemek Dağıtım Personeli (Aşevi — 2 Erkek, 2 Kadın)",
         kanalLabel: "🤝 SYDV / İŞKUR Kurum Dışı",
@@ -50,7 +62,19 @@ window.ILANLAR_1 = [
         aciliyet: "normal"
     },
     {
-        id: "p1_5",
+        id: "p1_6",
+        kurum: "Emniyet Genel Müdürlüğü (EGM)",
+        pozisyon: "38 Kadrolu Sivil Memur Alımı (İzmir Özel Harekat Müd. 1 Elektrik Teknisyeni)",
+        kanalLabel: "🏛️ Emniyet Genel Müd. / Kariyer Kapısı",
+        sonTarih: "17 Ocak 2027",
+        baslangic: "2027-01-09",
+        bitis: "2027-01-17",
+        sartlar: "EGM merkez ve taşra teşkilatı için toplam 38 kadrolu sivil memur alımı kapsamında İzmir Özel Harekat Müdürlüğü'ne 1 Elektrik Teknisyeni kontenjanı ayrılmıştır (ortaöğretim mezunu, 2026 KPSS P94 ≥ 60). Başvurular 9 Ocak 2027–17 Ocak 2027 (23.59) arasında yalnız e-Devlet / Kariyer Kapısı (kariyerkapisi.gov.tr) üzerinden alınır; şahsen veya posta yoluyla başvuru kabul edilmez.",
+        link: "https://kariyerkapisi.gov.tr/Ilanlar/UyeIlanlar",
+        aciliyet: "normal"
+    },
+    {
+        id: "p1_7",
         kurum: "Ticaret Bakanlığı",
         pozisyon: "245 Personel Alımı (İzmir 4 Kontenjan: 1 Sözleşmeli Destek Personeli, 3 Kadrolu Makinist)",
         kanalLabel: "🏛️ Ticaret Bakanlığı / Kariyer Kapısı",
@@ -62,7 +86,7 @@ window.ILANLAR_1 = [
         aciliyet: "normal"
     },
     {
-        id: "p1_6",
+        id: "p1_8",
         kurum: "Sosyal Güvenlik Kurumu (SGK — Young-Up Projesi)",
         pozisyon: "İzmir Yerel Ofis 3 Sözleşmeli Personel (1 Yerel Takım Lideri, 2 Operasyon Görevlisi)",
         kanalLabel: "🏛️ SGK Proje Alımı",
@@ -76,7 +100,7 @@ window.ILANLAR_1 = [
 ];
 
 window.YAKLASAN_BEKLENTI = {
-    metin: "Sağlık Bakanlığı 29.061 sözleşmeli personel (İzmir 775 kontenjan) KPSS-2026/3 ÖSYM tercihleri bugün (30 Aralık 2026) 11.00'de başladı ve 7 Ocak 2027 23.59'a kadar sürecek (Acil İlanlar'da). 30 Aralık Resmî Gazete'de yayımlanan Ticaret Bakanlığı 245 personel (İzmir 4 kontenjan: 1 Destek Personeli, 3 Makinist) başvuruları 11–22 Ocak 2027'de, İZFAŞ 2 daimi personel ve Kiraz SYDV 4 aşevi personeli başvuruları 4–8 Ocak 2027'de alınacak (Acil İlanlar'da). Sağlık Bakanlığı 8.939 sürekli işçi (İzmir 96 kontenjan) noter kurası 2 Şubat 2027'de; 34. Dönem POMEM duyurusu bekleniyor. KPSS-2026/2 sonuçlarına göre Ege Üni. ve SGK evrak teslimleri 30 Aralık itibarıyla başladı. İçişleri Bakanlığı 4/B sözlü sınavları 4–19 Ocak 2027'de, İBB 90 Zabıta sınavları 11 Ocak 2027'de başlayacak. Dikili Belediyesi 3 memur alımı (2 İnşaat Müh., 1 Mimar, KPSS P3 ≥ 70) 8–10 Şubat 2027'de; İçişleri Bakanlığı İl Planlama Uzman Yrd. (İzmir 1 kadro, KPSSP33) başvuruları 29 Mart–2 Nisan 2027'de açılacak.",
+    metin: "31 Aralık 2026 Resmî Gazete'de yeni ilanlar yayımlandı: İzmir Demokrasi Üniversitesi 8 sözleşmeli 4/B personel (mülakatsız, 31 Aralık–14 Ocak), TCDD Taşımacılık 171 makinist işçi (İzmir 19 kontenjan, 31 Aralık–4 Ocak) ve EGM 38 sivil memur (İzmir 1 Elektrik Teknisyeni, 9–17 Ocak) Acil İlanlar'a eklendi. Sağlık Bakanlığı 29.061 sözleşmeli personel (İzmir 775 kontenjan) KPSS-2026/3 ÖSYM tercihleri 7 Ocak 2027 23.59'a kadar sürüyor. Ödemiş Belediyesi (100 işçi), Ödemiş SYDV (3) ve Tire SYDV (1) için bugün (31 Aralık) SON GÜN. İZFAŞ (2 daimi) ve Kiraz SYDV (4 aşevi) başvuruları 4–8 Ocak'ta, Ticaret Bakanlığı (İzmir 4 kontenjan) başvuruları 11–22 Ocak'ta alınacak. Sağlık Bakanlığı 8.939 sürekli işçi (İzmir 96 kontenjan) noter kurası 2 Şubat 2027'de; İçişleri 4/B sözlü sınavları 4–19 Ocak'ta, İBB 90 Zabıta sınavları 11 Ocak'ta başlayacak. Dikili Belediyesi 3 memur alımı (2 İnşaat Müh., 1 Mimar, KPSS P3 ≥ 70) 8–10 Şubat 2027'de; İçişleri İl Planlama Uzman Yrd. (İzmir 1 kadro, KPSSP33) başvuruları 29 Mart–2 Nisan 2027'de açılacak.",
     link: "https://www.seriq.com.tr/kamu-ilanlari/alim/izmir/",
     linkMetni: "SeriQ Takvimi ↗"
 };
