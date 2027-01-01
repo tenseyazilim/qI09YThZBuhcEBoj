@@ -1,13 +1,13 @@
 window.ILANLAR_2 = [
     {
         id: "p2_1",
-        kurum: "Ödemiş Belediyesi — Ödemiş Belediyesi Personel Ltd. Şti. (Belediye Şirketi)",
-        pozisyon: "100 Geçici Beden İşçisi (Genel — 3 Aylık)",
+        kurum: "Foça Belediyesi — Bağ-Kent Ltd. Şti. (Belediye Şirketi)",
+        pozisyon: "1 Daimi İnşaat Mühendisi",
         kanalLabel: "🏢 Belediye Şirketi / İŞKUR",
-        sonTarih: "31 Aralık 2026",
-        baslangic: "2026-12-29",
-        bitis: "2026-12-31",
-        sartlar: "Belediye şirketi geçici işçi alımıdır (3 ay: 01.01.2027–31.03.2027, hafta içi 08.00–17.00, KPSS şartsız). Ödemiş ilçe sınırlarında ikamet, 18 yaşını doldurmuş olma, emeklilik/yaşlılık/malullük aylığı almama ve adli sicil şartı aranır. Başvurular 29 Aralık'ta başladı; bugün (31 Aralık 2026 — SON GÜN) mesai bitimine kadar dilekçe, kimlik fotokopisi, ikametgâh, diploma ve adli sicil kaydıyla Cumhuriyet Mah. Atatürk Cad. No:14 Ödemiş / İzmir adresine şahsen yapılır.",
+        sonTarih: "4 Ocak 2027",
+        baslangic: "2026-12-31",
+        bitis: "2027-01-04",
+        sartlar: "Belediye şirketi daimi işçi alımıdır (haftalık 45 saat, 08.30–17.30, KPSS şartsız). 20–50 yaş aralığında olmak, Foça ilçe sınırlarında ikamet etmek, İnşaat Mühendisliği lisans mezunu olmak ve ilan formunda belirtilen deneyim şartını (5 yıl) taşımak gerekir. Başvurular 31 Aralık 2026–4 Ocak 2027 arasında adli sicil belgesi, ikametgâh ve özgeçmiş (CV) ile yalnız cv@foca.bel.tr adresine e-posta ile yapılır; elden başvuru kabul edilmez.",
         link: "https://www.iskur.gov.tr/ilanlar/kurumdisi-kamu-isci-alim-ilanlari/?il=izmir&idId=izmir",
         aciliyet: "high"
     },
@@ -33,7 +33,7 @@ window.ILANLAR_2 = [
         bitis: "2027-01-08",
         sartlar: "İBB iştiraki belediye şirketi daimi/tam zamanlı alımıdır (KPSS şartsız, Gaziemir / İZFAŞ Genel Müdürlüğü). Lisans veya yüksek lisans mezunu, iyi derecede İngilizce bilen, MS Office uygulamalarına hâkim ve esnek çalışma saatlerine uyumlu adaylar başvurabilir. Başvurular 4–8 Ocak 2027 (08.00–18.00) arasında yalnız ikuser@izmirfair.com.tr adresine 1 sayfalık fotoğraflı özgeçmiş göndererek e-posta ile yapılır; fiziki evrak kabul edilmez.",
         link: "https://www.iskur.gov.tr/ilanlar/kurumdisi-kamu-isci-alim-ilanlari/?il=izmir&idId=izmir",
-        aciliyet: "normal"
+        aciliyet: "medium"
     },
     {
         id: "p2_4",
