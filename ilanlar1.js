@@ -1,4 +1,4 @@
-window.SON_GUNCELLEME = "1 Ocak 2027";
+window.SON_GUNCELLEME = "2 Ocak 2027";
 
 window.ILANLAR_1 = [
     {
@@ -51,6 +51,18 @@ window.ILANLAR_1 = [
     },
     {
         id: "p1_5",
+        kurum: "BOTAŞ (Boru Hatları ile Petrol Taşıma A.Ş.)",
+        pozisyon: "152 Daimi İşçi Alımı (Türkiye Geneli — İl ve Kadro Dağılımı 4 Ocak'ta İŞKUR'da)",
+        kanalLabel: "⚡ BOTAŞ / İŞKUR",
+        sonTarih: "8 Ocak 2027",
+        baslangic: "2027-01-04",
+        bitis: "2027-01-08",
+        sartlar: "Enerji ve Tabii Kaynaklar Bakanlığı tarafından duyurulan 152 daimi işçi alımının başvuruları 4–8 Ocak 2027 arasında yalnız İŞKUR (esube.iskur.gov.tr) üzerinden alınacaktır. İzmir / Aliağa LNG dahil il, unvan, mezuniyet ve KPSS/kura detayları 4 Ocak 2027 Pazartesi günü İŞKUR ilan ekranında yayımlanacaktır.",
+        link: "https://www.botas.gov.tr/",
+        aciliyet: "medium"
+    },
+    {
+        id: "p1_6",
         kurum: "Emniyet Genel Müdürlüğü (EGM)",
         pozisyon: "38 Kadrolu Sivil Memur Alımı (İzmir Özel Harekat Müd. 1 Elektrik Teknisyeni)",
         kanalLabel: "🏛️ Emniyet Genel Müd. / Kariyer Kapısı",
@@ -62,7 +74,7 @@ window.ILANLAR_1 = [
         aciliyet: "normal"
     },
     {
-        id: "p1_6",
+        id: "p1_7",
         kurum: "Ticaret Bakanlığı",
         pozisyon: "245 Personel Alımı (İzmir 4 Kontenjan: 1 Sözleşmeli Destek Personeli, 3 Kadrolu Makinist)",
         kanalLabel: "🏛️ Ticaret Bakanlığı / Kariyer Kapısı",
@@ -74,7 +86,7 @@ window.ILANLAR_1 = [
         aciliyet: "normal"
     },
     {
-        id: "p1_7",
+        id: "p1_8",
         kurum: "Millî Savunma Bakanlığı (MSB — Kara Kuvvetleri Komutanlığı)",
         pozisyon: "50.000 Askerî Personel Alımı (25.000 Uzman Erbaş, 25.000 Sözleşmeli Er — İzmir Sınav Merkezi)",
         kanalLabel: "🎖️ MSB Personel Temin",
@@ -86,7 +98,7 @@ window.ILANLAR_1 = [
         aciliyet: "normal"
     },
     {
-        id: "p1_8",
+        id: "p1_9",
         kurum: "Sosyal Güvenlik Kurumu (SGK — Young-Up Projesi)",
         pozisyon: "İzmir Yerel Ofis 3 Sözleşmeli Personel (1 Yerel Takım Lideri, 2 Operasyon Görevlisi)",
         kanalLabel: "🏛️ SGK Proje Alımı",
@@ -100,7 +112,7 @@ window.ILANLAR_1 = [
 ];
 
 window.YAKLASAN_BEKLENTI = {
-    metin: "1 Ocak 2027 (Resmî Tatil): 31 Aralık 2026'da sona eren Ödemiş Belediyesi (100 işçi), Ödemiş SYDV (3) ve Tire SYDV (1) ilanları listeden çıkarıldı. Yeni eklenenler: Foça Belediyesi Bağ-Kent 1 Daimi İnşaat Mühendisi (31 Aralık–4 Ocak), TCDD Taşımacılık İzmir 3 Eski Hükümlü Daimi İşçi (31 Aralık–4 Ocak) ve MSB KKK 50.000 Uzman Erbaş/Sözleşmeli Er (İzmir sınav merkezi, 4–28 Ocak). TCDD Taşımacılık 171 makinist (İzmir 19) ve Kıyı Emniyeti 96 işçi için son gün 4 Ocak! Sağlık Bakanlığı 29.061 sözleşmeli personel (İzmir 775 kontenjan) KPSS-2026/3 ÖSYM tercihleri 7 Ocak 2027 23.59'a, İzmir Demokrasi Üniversitesi 8 sözleşmeli 4/B (mülakatsız) başvuruları 14 Ocak 13.00'e kadar sürüyor. İZFAŞ (2 daimi) ve Kiraz SYDV (4 aşevi) 4–8 Ocak'ta, EGM (İzmir 1 teknisyen) 9–17 Ocak'ta, Ticaret Bakanlığı (İzmir 4 kontenjan) 11–22 Ocak'ta açılacak. Kura & Sınav Takvimi: İçişleri 4/B sözlü sınavları 4–19 Ocak, İBB 90 Zabıta sınavları 11 Ocak, DSİ 2. Bölge (Bornova) engelli işçi kurası 13 Ocak, TCDD 77 işçi kurası 14 Ocak, Sağlık Bakanlığı 8.939 işçi (İzmir 96) kurası 2 Şubat 2027. Dikili Belediyesi 3 memur alımı (8–10 Şubat) ve İçişleri İl Planlama Uzman Yrd. (İzmir 1 kadro, 29 Mart–2 Nisan) yakında açılacak.",
+    metin: "2 Ocak 2027: Yeni eklenen BOTAŞ 152 daimi işçi alımı (4–8 Ocak, il/kadro dağılımı 4 Ocak'ta İŞKUR'da açıklanacak) listeye alındı. Son 2 gün uyarısı (4 Ocak): TCDD Taşımacılık 171 makinist (İzmir 19) + 3 eski hükümlü, Kıyı Emniyeti 96 işçi ve Foça Bağ-Kent 1 İnşaat Müh.! Sağlık Bakanlığı 29.061 sözleşmeli personel (İzmir 775 kontenjan) KPSS-2026/3 ÖSYM tercihleri 7 Ocak 23.59'a, TORBEL Video Kurgu 7 Ocak'a, İzmir Demokrasi Üniversitesi 8 sözleşmeli 4/B (mülakatsız) başvuruları 14 Ocak 13.00'e kadar sürüyor. 4 Ocak Pazartesi açılanlar: BOTAŞ (152), İZFAŞ (2 daimi, 4–8 Ocak), Kiraz SYDV (4 aşevi, 4–8 Ocak) ve MSB KKK (50.000, İzmir sınav merkezi, 4–28 Ocak). EGM (İzmir 1 teknisyen) 9–17 Ocak'ta, Ticaret Bakanlığı (İzmir 4 kontenjan) 11–22 Ocak'ta açılacak. Meclis & Takvim: Bornova Belediyesi 181 geçici işçi önergesi Ocak meclis gündeminde (henüz ilan açılmadı); İçişleri 4/B sözlü sınavları 4–19 Ocak, İBB 90 Zabıta sınavları 11 Ocak, DSİ 2. Bölge (Bornova) engelli işçi kurası 13 Ocak, TCDD 77 işçi kurası 14 Ocak, Sağlık Bakanlığı 8.939 işçi (İzmir 96) kurası 2 Şubat 2027. Dikili Belediyesi 3 memur (8–10 Şubat) ve İçişleri İl Planlama Uzman Yrd. (İzmir 1, 29 Mart–2 Nisan) yakında açılacak.",
     link: "https://www.seriq.com.tr/kamu-ilanlari/alim/izmir/",
     linkMetni: "SeriQ Takvimi ↗"
 };
